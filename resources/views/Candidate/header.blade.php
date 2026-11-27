@@ -13,7 +13,15 @@
     <div class="container-fluid">
         <div class="row align-items-center">
             <div class="site-logo col-6">
-                <a href="{{ route('home') }}" class="site-brand" aria-label="VIEJOB — Trang chủ">VIE<span class="site-brand-accent">JOB</span></a>
+                <a href="{{ route('home') }}" class="site-brand" aria-label="VIEJOB — Trang chủ">
+                    <img
+                        src="{{ asset('jobboard/images/viejob-logo.png') }}"
+                        alt="VIEJOB — Kỉ nguyên vươn mình"
+                        class="site-brand-logo"
+                        width="184"
+                        height="51"
+                    >
+                </a>
             </div>
 
             <nav class="mx-auto site-navigation" aria-label="Điều hướng chính">

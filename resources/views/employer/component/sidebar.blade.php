@@ -1,7 +1,12 @@
 <aside class="sidebar-wrapper" id="sidebar" aria-label="Điều hướng nhà tuyển dụng">
-    <a href="{{ route('recruiter.dashboard') }}" class="sidebar-brand">
-        <i class="bi bi-asterisk" aria-hidden="true"></i>
-        <span>VIEJOB</span>
+    <a href="{{ route('recruiter.dashboard') }}" class="sidebar-brand" aria-label="VIEJOB — Tổng quan nhà tuyển dụng">
+        <img
+            src="{{ asset('jobboard/images/viejob-logo.png') }}"
+            alt="VIEJOB"
+            class="recruiter-brand-logo"
+            width="184"
+            height="51"
+        >
     </a>
     <div class="flex-grow-1 overflow-y-auto">
         <div class="sidebar-menu-section">

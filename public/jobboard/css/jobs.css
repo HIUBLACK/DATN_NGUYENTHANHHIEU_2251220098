@@ -126,6 +126,7 @@
 }
 
 .search-job-card {
+    position: relative;
     display: flex;
     flex-direction: column;
     padding: 20px;
@@ -133,6 +134,23 @@
     border-radius: 7px;
     background: #fff;
     transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-job-card-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+}
+
+.search-job-card-top,
+.search-job-salary,
+.search-job-meta,
+.search-job-skills,
+.search-job-status,
+.search-job-card-save {
+    position: relative;
+    z-index: 2;
 }
 
 .search-job-card:hover,
@@ -146,6 +164,11 @@
     align-items: flex-start;
     gap: 12px;
     margin-bottom: 16px;
+}
+
+.search-job-card-save {
+    flex: 0 0 auto;
+    margin-left: auto;
 }
 
 .search-job-logo {

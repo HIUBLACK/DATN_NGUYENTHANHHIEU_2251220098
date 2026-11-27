@@ -82,6 +82,64 @@
     display: none;
 }
 
+.candidate-announcement {
+    position: relative;
+    width: 100%;
+    margin-top: 18px;
+    overflow: hidden;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(0, 48, 105, 0.3);
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+.candidate-announcement-track {
+    display: flex;
+    width: max-content;
+    padding: 9px 0;
+    color: #ffffff;
+    font-size: 0.875rem;
+    white-space: nowrap;
+    animation: candidate-announcement-scroll 34s linear infinite;
+}
+
+.candidate-announcement-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    padding-right: 32px;
+}
+
+.candidate-announcement-icon {
+    color: #ffb21c;
+    font-size: 1.1rem;
+    text-shadow: 0 0 8px rgba(255, 178, 28, 0.55);
+}
+
+.candidate-announcement-item + .candidate-announcement-item {
+    margin-left: 32px;
+}
+
+@keyframes candidate-announcement-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .candidate-announcement-track {
+        animation: none;
+        width: 100%;
+        white-space: normal;
+    }
+}
+
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,

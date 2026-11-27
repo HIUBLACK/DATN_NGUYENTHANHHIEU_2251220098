@@ -101,6 +101,7 @@ class PublicJobService
         return [
             'real' => true, 'id' => $job->id, 'title' => $version->title,
             'company' => $job->company->name, 'company_url' => route('companies.show', $job->company->public_id),
+            'published_at' => $job->published_at,
             'logo_url' => $company['logo_url'], 'status' => 'open',
             'salary_min' => rtrim(rtrim(bcdiv($version->salary_min, '1000000', 2), '0'), '.'),
             'salary_max' => rtrim(rtrim(bcdiv($version->salary_max, '1000000', 2), '0'), '.'),

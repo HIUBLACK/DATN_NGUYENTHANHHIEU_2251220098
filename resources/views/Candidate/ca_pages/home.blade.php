@@ -80,6 +80,18 @@
                                         </a>
                                     </li>
                                 </ul>
+                                <div class="candidate-announcement" role="region" aria-label="Thông tin đồ án">
+                                    <div class="candidate-announcement-track">
+                                        <span class="candidate-announcement-item">
+                                            <span class="icon-fire candidate-announcement-icon" aria-hidden="true"></span>
+                                            Đồ án tốt nghiệp khóa 2022 - Nguyễn Thanh Hiếu - 2251220098 - Xây dựng Website tìm kiếm và đề xuất việc làm thông minh ứng dụng AI
+                                        </span>
+                                        <span class="candidate-announcement-item" aria-hidden="true">
+                                            <span class="icon-fire candidate-announcement-icon"></span>
+                                            Đồ án tốt nghiệp khóa 2022 - Nguyễn Thanh Hiếu - 2251220098 - Xây dựng Website tìm kiếm và đề xuất việc làm thông minh ứng dụng AI
+                                        </span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </form>

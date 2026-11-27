@@ -19,6 +19,10 @@
         @endif
         <link rel="stylesheet" href="{{ asset('css/company-profile.css') }}">
         <link rel="stylesheet" href="{{ asset('jobboard/css/job-menu.css') }}">
+        <link rel="stylesheet" href="{{ asset('jobboard/css/candidate-typography.css') }}">
+        @if (($page ?? '') === 'job')
+            <link rel="stylesheet" href="{{ asset('jobboard/css/job-detail.css') }}">
+        @endif
     </head>
     <body id="top" class="{{ ($page ?? '') === 'job' ? 'job-detail-layout' : (($page ?? '') === 'jobs' ? 'jobs-list-layout' : '') }}">
         <a class="sr-only sr-only-focusable" href="#main-content">Chuyển đến nội dung</a>

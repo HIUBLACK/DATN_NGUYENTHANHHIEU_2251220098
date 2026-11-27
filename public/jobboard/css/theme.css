@@ -17,6 +17,7 @@ a:hover {
     color: #004b96;
 }
 
+
 .table-primary,
 .table-primary>td,
 .table-primary>th {
@@ -773,6 +774,16 @@ textarea:focus-visible {
     color: #0069d1;
 }
 
+.site-brand-logo {
+    display: inline-block;
+    width: 184px;
+    max-width: 100%;
+    height: 51px;
+    object-fit: contain;
+    object-position: left center;
+    vertical-align: middle;
+}
+
 .site-navbar .site-navigation .site-menu > li > a {
     color: rgba(255, 255, 255, 0.9);
     font-size: 17px;
@@ -1119,4 +1130,57 @@ textarea:focus-visible {
     color: #0069d1;
     font-size: 14px;
     text-align: center;
+}
+
+/* Blue-on-blue finish: layered highlights keep the brand color lively. */
+.site-navbar,
+.home-section.candidate-home-hero,
+.jobs-search-section {
+    background-color: #0755a7;
+    background-image:
+        radial-gradient(circle at 16% 18%, rgba(91, 207, 255, 0.28), transparent 32%),
+        linear-gradient(118deg, #063c82 0%, #0069d1 48%, #159dea 100%);
+}
+
+.btn-primary,
+.btn-success,
+.btn-search {
+    background-image: linear-gradient(135deg, #0756ad 0%, #007de1 55%, #19a6ed 100%);
+    border-color: #0069d1;
+    box-shadow: 0 7px 18px rgba(0, 82, 163, 0.22);
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-search:hover,
+.btn-primary:focus,
+.btn-success:focus,
+.btn-search:focus {
+    background-image: linear-gradient(135deg, #004b96 0%, #0069d1 55%, #0d8fd8 100%);
+    border-color: #004b96;
+    box-shadow: 0 9px 22px rgba(0, 75, 150, 0.3);
+}
+
+.candidate-shortcut,
+.search-job-card,
+.job-detail-card,
+.company-profile {
+    box-shadow: 0 8px 24px rgba(0, 64, 128, 0.08);
+}
+
+.candidate-shortcut:hover,
+.search-job-card:hover,
+.search-job-card:focus-within {
+    border-color: #32aef0;
+    box-shadow: 0 10px 28px rgba(0, 105, 209, 0.16);
+}
+
+.candidate-shortcut > [aria-hidden="true"],
+.job-detail-icon {
+    color: #078fe1;
+}
+
+.job-detail-summary {
+    border-top-color: #149dea;
+    box-shadow: 0 9px 26px rgba(0, 82, 163, 0.12);
 }

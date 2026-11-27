@@ -63,13 +63,14 @@ class CandidatePageController extends Controller
         ]);
     }
 
-    public function job(int $id): View
+    public function job(int $id, CompanyService $companies): View
     {
         $job = $this->publicJobs->query()->findOrFail($id);
 
         return view('Candidate.ca_pages.job', $this->sharedData() + [
             'page' => 'job', 'title' => $job->publishedVersion->title,
             'job' => $this->publicJobs->card($job),
+            'jobCompany' => $companies->publicData($job->company),
             'applicationResumes' => auth()->check() && auth()->user()->can('viewAny', Resume::class)
                 ? Resume::forCandidate(auth()->id())->orderByDesc('is_primary')->get() : collect(),
             'applicationEligibility' => auth()->check() && auth()->user()->can('viewAny', Resume::class)

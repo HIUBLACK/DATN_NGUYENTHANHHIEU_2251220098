@@ -26,6 +26,9 @@
                     <p class="small mb-1">{{ $job['position'] }}</p>
                 @endif
                 <p class="small mb-1">Hạn: {{ $job['deadline']->format('d/m/Y') }}</p>
+                @if (! empty($job['published_at']))
+                    <p class="small mb-1">Đăng: {{ \App\Support\DisplayDate::format($job['published_at'], 'd/m/Y H:i') }}</p>
+                @endif
             @endunless
         </div>
         <div class="job-listing-location mb-3 mb-sm-0 custom-width w-25">
