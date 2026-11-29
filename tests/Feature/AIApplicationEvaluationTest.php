@@ -156,6 +156,15 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
 
     public function test_snapshot_fallback_preserves_historical_revision_and_job_version(): void
     {
+        config(['ai.ocr.enabled' => true]);
+        $scan = $this->pdf([null])->getContent();
+        Storage::disk('local')->put($this->application->resume_snapshot_path, $scan);
+        $this->application->forceFill([
+            'resume_snapshot_hash' => hash('sha256', $scan),
+            'resume_snapshot_size' => strlen($scan),
+        ])->save();
+        $this->mock(\App\Services\AICvOcrService::class)->shouldReceive('readPages')->once()
+            ->with($scan, [1], 1)->andReturn([1 => 'Kỹ năng PHP và Laravel. Backend Developer.']);
         $revision = $this->application->resumeRevisionQuery()->firstOrFail();
         $revision->forceFill(['analysis_result' => null, 'parsing_status' => 'pending'])->save();
         $original = $revision->getAttributes();

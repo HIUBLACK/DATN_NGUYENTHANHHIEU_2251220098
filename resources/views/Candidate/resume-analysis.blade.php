@@ -6,7 +6,12 @@
         </span>
     </p>
     @if ($analysis->parsing_status->value === 'failed')
-        <p class="small">{{ $analysis->error_code === 'no_extractable_text' ? 'Không đọc được văn bản. Hãy dùng PDF có văn bản chọn được; hệ thống không xử lý ảnh scan.' : 'Chưa phân tích được CV. Bạn vẫn có thể dùng CV để ứng tuyển.' }}</p>
+        <p class="small">
+            {{ \App\Services\AICvOcrService::ERROR_MESSAGES[$analysis->error_code]
+                ?? ($analysis->error_code === 'no_extractable_text'
+                    ? 'Không đọc được văn bản. Hãy tải PDF có chữ hoặc bản scan rõ hơn.'
+                    : 'Chưa phân tích được CV. Bạn vẫn có thể dùng CV để ứng tuyển.') }}
+        </p>
         <form method="post" action="{{ route('candidate.analysis-retry', $resume->public_id) }}" class="mb-3">
             @csrf
             <button class="btn btn-outline-primary" type="submit">Phân tích lại</button>

@@ -1,6 +1,13 @@
 <?php
 
 return [
+    'ocr' => [
+        'enabled' => env('AI_CV_OCR_ENABLED', true),
+        'pdfinfo' => env('AI_CV_PDFINFO'),
+        'pdftoppm' => env('AI_CV_PDFTOPPM'),
+        'tesseract' => env('AI_CV_TESSERACT'),
+        'tessdata' => env('AI_CV_TESSDATA'),
+    ],
     'recommendation' => [
         'max_jobs' => 20,
         'page_size' => 10,

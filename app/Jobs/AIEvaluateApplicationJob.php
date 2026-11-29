@@ -15,7 +15,7 @@ class AIEvaluateApplicationJob implements ShouldQueue
 
     public int $tries = 3;
 
-    public int $timeout = 300;
+    public int $timeout = 330;
 
     public bool $failOnTimeout = true;
 

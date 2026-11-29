@@ -110,7 +110,8 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         $this->assertSame('completed', $page['recommendationState']);
         $this->assertSame([$jobs[0]->id, $jobs[1]->id], $page['recommendations']->pluck('job.id')->all());
         $this->assertSame(['88.00', '68.00'], $page['recommendations']->pluck('score')->all());
-        $this->get(route('candidate.recommendations'))->assertOk()->assertSee('88.00/100')->assertDontSee('minh họa');
+        $this->get(route('candidate.recommendations'))->assertOk()
+            ->assertSee('Điểm phù hợp 88.00 phần trăm')->assertDontSee('minh họa');
     }
 
     public function test_duplicate_retry_token_and_partial_results_are_safe(): void
@@ -190,7 +191,7 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         $this->assertCount(0, $service->page($candidate)['recommendations']);
         $this->loginDemoUser(UserRole::Candidate);
         $this->assertSame('no_resume', $service->page(auth()->user())['recommendationState']);
-        $this->get(route('candidate.recommendations'))->assertOk()->assertDontSee('88.00/100');
+        $this->get(route('candidate.recommendations'))->assertOk()->assertDontSee('Điểm phù hợp 88.00 phần trăm');
         $this->flushSession();
         $this->loginDemoUser(UserRole::Recruiter);
         $this->getJson(route('candidate.recommendations'))->assertForbidden();

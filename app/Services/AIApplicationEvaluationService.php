@@ -176,7 +176,7 @@ class AIApplicationEvaluationService
     }
 
     /** Mở đúng snapshot private, kiểm tra namespace, kích thước và hash trước khi dùng bất kỳ phân tích nào. */
-    private function snapshotText(Application $application): string
+    private function snapshotPath(Application $application): string
     {
         $path = $application->resume_snapshot_path;
         if (! preg_match('#^application-snapshots/'.$application->candidate_id.'/[a-f0-9-]+\.pdf$#i', $path)
@@ -185,7 +185,7 @@ class AIApplicationEvaluationService
             throw new RuntimeException('invalid_application_snapshot');
         }
 
-        return $this->resumeAnalysis->extractPrivatePdf($path, $application->resume_snapshot_hash);
+        return $path;
     }
 
     public function process(int $id, string $token, int $actorId): string
@@ -201,7 +201,7 @@ class AIApplicationEvaluationService
             }
             $evaluation->forceFill([
                 'evaluation_status' => 'processing', 'attempt_count' => $evaluation->attempt_count + 1,
-                'started_at' => now(), 'lease_expires_at' => now()->addSeconds(320), 'next_retry_at' => null,
+                'started_at' => now(), 'lease_expires_at' => now()->addSeconds(345), 'next_retry_at' => null,
             ])->save();
 
             return $evaluation;
@@ -226,7 +226,9 @@ class AIApplicationEvaluationService
                 || ! $this->matching->hasAnalysis($version->ai_analysis_result, array_keys(AIOllamaService::JOB_SECTIONS))) {
                 throw new RuntimeException('historical_job_analysis_missing');
             }
-            $text = $this->snapshotText($application);
+            $text = $this->resumeAnalysis->extractPrivatePdf(
+                $this->snapshotPath($application), $application->resume_snapshot_hash
+            );
             $revision = $application->resumeRevisionQuery()->first();
             $analysis = null;
             if ($revision && $revision->file_hash === $application->resume_snapshot_hash
@@ -262,7 +264,8 @@ class AIApplicationEvaluationService
                 || $semantic['model_digest'] !== $digest) {
                 throw new RuntimeException('stale_inputs');
             }
-            $this->snapshotText($fresh);
+            // Kiểm tra lại hash trước khi lưu, không render/OCR snapshot lần thứ hai.
+            $this->resumeAnalysis->verifiedPrivatePdf($this->snapshotPath($fresh), $fresh->resume_snapshot_hash);
             $explanation = implode("\n", $scores['reasons'])."\n60% ngữ nghĩa + 40% kỹ năng; không phải xác suất trúng tuyển."
                 ."\nCV snapshot revision ".$application->resume_revision.'; JobVersion '.$version->id
                 .'; '.$semantic['model_version'];
@@ -282,6 +285,7 @@ class AIApplicationEvaluationService
                 'no_extractable_text', 'historical_job_analysis_missing', 'invalid_skill_catalog',
                 'embedding_input_missing', 'embedding_input_too_long', 'embedding_invalid_vectors',
                 'embedding_zero_vector', 'embedding_dimension_mismatch', 'invalid_local_endpoint'];
+            $permanent = array_merge($permanent, array_keys(AICvOcrService::ERROR_MESSAGES));
             $terminal = in_array($exception->getMessage(), $permanent, true)
                 || $exception instanceof AuthorizationException
                 || $evaluation->attempt_count >= 3;

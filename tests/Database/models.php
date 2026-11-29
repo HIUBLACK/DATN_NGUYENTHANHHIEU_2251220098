@@ -155,6 +155,9 @@ try {
     if (in_array('--evaluation', $argv, true)) {
         $testArguments = ['--filter', 'AIApplicationEvaluationTest|RecruiterApplicationsTest|AIMatchingTest|AIRecommendationTest|ResumeAnalysisTest'];
     }
+    if (in_array('--cv-ocr', $argv, true)) {
+        $testArguments = ['--filter', 'ResumeAnalysisTest|AIMatchingTest|AIApplicationEvaluationTest'];
+    }
     if (in_array('--address', $argv, true)) {
         $testArguments = ['--filter', 'VietnamAddressTest|CompanyProfileTest|RecruiterJobTest|JobModerationTest|PoliciesTest'];
     }
