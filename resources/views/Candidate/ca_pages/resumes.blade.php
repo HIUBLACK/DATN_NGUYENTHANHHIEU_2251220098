@@ -1,9 +1,10 @@
 @extends('Candidate.master')
 
 @section('content')
-    <section class="site-section">
+    <section class="site-section candidate-account-page resume-page">
         <div class="container">
-            <form action="{{ route('candidate.upload') }}" method="post" enctype="multipart/form-data" class="p-4 rounded candidate-dropzone mb-5" id="resume-dropzone">
+            <div class="account-page-heading"><span class="icon-file-text" aria-hidden="true"></span><div><h2>CV của tôi</h2><p>Quản lý và cập nhật hồ sơ của bạn</p></div></div>
+            <form action="{{ route('candidate.upload') }}" method="post" enctype="multipart/form-data" class="p-4 rounded candidate-dropzone resume-upload-card mb-5" id="resume-dropzone">
                 @csrf
                 <h2 class="h4">Tải CV PDF</h2>
                 <p>PDF riêng tư · Tối đa 5 MB/tệp · Tối đa 10 CV. CV đầu tiên tự động là CV chính.</p>
@@ -14,7 +15,7 @@
             </form>
             <h2 class="h4 mb-4">CV của bạn ({{ $resumes->count() }}/10)</h2>
             @forelse ($resumes as $resume)
-                <article class="p-4 border rounded mb-4">
+                <article class="account-item-card resume-item-card mb-4">
                     <h3 class="h5">
                         {{ $resume->display_name }}
                         @if ($resume->is_primary)

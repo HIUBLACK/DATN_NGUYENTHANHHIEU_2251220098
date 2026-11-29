@@ -1,15 +1,24 @@
 @extends('Candidate.master')
 
 @section('content')
-    <section class="site-section">
+    <section class="site-section candidate-account-page">
         <div class="container">
-            <p>{{ $applications->total() }} lượt ứng tuyển</p>
+            <div class="account-page-heading">
+                <span class="icon-paper-plane" aria-hidden="true"></span>
+                <div><h2>Việc đã ứng tuyển</h2><p>{{ $applications->total() }} hồ sơ đang được theo dõi</p></div>
+            </div>
             @forelse ($applications as $application)
-                <article class="p-4 border rounded mb-4" id="application-{{ $application->public_id }}">
-                    <h2 class="h5">{{ $application->jobVersion->title }}</h2>
-                    <p>{{ $application->job->company->name }} · Lượt {{ $application->attempt_no }}/2</p>
-                    <p>{{ \App\Support\DisplayDate::format($application->applied_at) }} · {{ $statusLabels[$application->status->value] }}</p>
-                    <a href="{{ route('candidate.application-detail', $application->public_id) }}" class="btn btn-outline-primary">Xem hồ sơ đã nộp</a>
+                <article class="account-item-card application-item-card" id="application-{{ $application->public_id }}">
+                    <a class="application-card-link" href="{{ route('candidate.application-detail', $application->public_id) }}" aria-label="Xem hồ sơ ứng tuyển {{ $application->jobVersion->title }}"></a>
+                    <div class="account-item-icon"><span class="icon-file-text" aria-hidden="true"></span></div>
+                    <div class="account-item-content">
+                        <h3>{{ $application->jobVersion->title }}</h3>
+                        <p class="account-item-subtitle">{{ $application->job->company->name }}</p>
+                        <div class="account-item-meta"><span>{{ \App\Support\DisplayDate::format($application->applied_at) }}</span><span>Lượt {{ $application->attempt_no }}/2</span></div>
+                    </div>
+                    <div class="account-item-actions">
+                        <span class="account-status">{{ $statusLabels[$application->status->value] }}</span>
+                    </div>
                 </article>
             @empty
                 @include('Candidate.empty-state', ['emptyTitle' => 'Chưa có hồ sơ ứng tuyển'])

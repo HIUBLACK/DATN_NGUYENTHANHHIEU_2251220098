@@ -81,7 +81,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const showPassword = input.type === 'password';
             input.type = showPassword ? 'text' : 'password';
-            button.textContent = showPassword ? 'Ẩn' : 'Hiện';
+            const icon = button.querySelector('span');
+            button.setAttribute('aria-label', showPassword ? 'Ẩn mật khẩu' : 'Hiện mật khẩu');
+            button.setAttribute('title', showPassword ? 'Ẩn mật khẩu' : 'Hiện mật khẩu');
+            if (icon) {
+                icon.className = showPassword ? 'icon-eye-slash' : 'icon-eye';
+            }
             button.setAttribute('aria-pressed', String(showPassword));
         });
     });

@@ -89,6 +89,39 @@ small,
     font-size: 0.875rem;
 }
 
+.home-register-cta {
+    background-color: rgba(0, 45, 92, 0.56);
+    background-blend-mode: multiply;
+}
+
+.home-register-cta .btn-primary {
+    background-color: #087fe0;
+    border-color: #087fe0;
+}
+
+.home-register-cta .btn-primary:hover,
+.home-register-cta .btn-primary:focus {
+    background-color: #0069d1;
+    border-color: #0069d1;
+}
+
+.home-statistics-section {
+    position: relative;
+    isolation: isolate;
+}
+
+.home-statistics-section::after {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 400' preserveAspectRatio='none'%3E%3Cpath d='M-80 115 C170 15 280 205 520 105 S850 10 1080 110 S1330 210 1520 80' fill='none' stroke='white' stroke-opacity='.82' stroke-width='4'/%3E%3Cpath d='M-80 155 C170 55 280 245 520 145 S850 50 1080 150 S1330 250 1520 120' fill='none' stroke='white' stroke-opacity='.62' stroke-width='3'/%3E%3Cpath d='M-80 315 C170 215 280 405 520 305 S850 210 1080 310 S1330 410 1520 280' fill='none' stroke='white' stroke-opacity='.72' stroke-width='4'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    filter: drop-shadow(0 1px 2px rgba(0, 39, 94, 0.35));
+    content: '';
+    pointer-events: none;
+}
+
+
 .site-mobile-menu .site-nav-wrap > li > a,
 .home-section .search-jobs-form .form-control,
 .home-section .search-jobs-form .btn {
@@ -241,5 +274,117 @@ small,
     .jobs-search-section h1,
     .job-detail-title {
         font-size: 1.5rem;
+    }
+}
+.site-navbar .recruiter-entry-button {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 50px;
+    box-sizing: border-box;
+    justify-content: center;
+    gap: 2px;
+    padding: 7px 18px 7px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    text-align: left;
+    text-decoration: none;
+    line-height: 1.25;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.site-navbar .header-login-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    box-sizing: border-box;
+    padding: 7px 18px;
+    border-radius: 9px;
+    white-space: nowrap;
+}
+
+.site-navbar .recruiter-entry-button:hover,
+.site-navbar .recruiter-entry-button:focus-visible {
+    background: rgba(255, 255, 255, 0.26);
+    color: #fff;
+}
+
+.recruiter-entry-caption {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.recruiter-entry-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.recruiter-entry-icon {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 10px;
+}
+.site-wrap {
+    background-image: var(--site-hero-image);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.site-footer {
+    background: rgba(8, 24, 40, 0.55);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    color: #e4eaf0;
+}
+
+.site-footer ul li a,
+.site-footer .copyright {
+    color: #d5dfe9;
+}
+
+.site-footer ul li a:hover {
+    color: #fff;
+}
+.site-footer.candidate-footer {
+    padding: 4rem 0 2rem;
+}
+
+.candidate-footer .footer-brand {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.candidate-footer .footer-brand img {
+    display: block;
+    height: auto;
+}
+
+.candidate-footer .footer-description {
+    max-width: 280px;
+    margin-top: 12px;
+    color: #d5dfe9;
+}
+
+.candidate-footer h3 {
+    margin-bottom: 1rem;
+}
+
+.candidate-footer ul li {
+    margin-bottom: 0.4rem;
+}
+
+@media (max-width: 991.98px) {
+    .site-footer.candidate-footer {
+        padding: 3rem 0 1.5rem;
     }
 }

@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>{{ $title }} — VIEJOB Admin</title>
+        <title>{{ $title }} — VIEJOB</title>
         <link rel="icon" href="{{ asset('admin-assets/images/favicon.ico') }}">
         <link rel="stylesheet" href="{{ asset('admin-assets/libs/bootstrap/css/bootstrap.min.css') }}">
         <link rel="stylesheet" href="{{ asset('admin-assets/libs/bootstrap-icons/bootstrap-icons.css') }}">

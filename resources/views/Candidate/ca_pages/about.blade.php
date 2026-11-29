@@ -26,15 +26,15 @@
         </div>
     </section>
 
-    <section class="py-5 jobboard-hero-image bg-image overlay-primary fixed overlay" id="next-section">
+    <section class="py-5 jobboard-hero-image bg-image overlay-primary fixed overlay home-statistics-section" id="next-section">
         <div class="container">
             <div class="row mb-5 justify-content-center">
                 <div class="col-md-7 text-center">
                     <h2 class="section-title mb-2 text-white">
-                        VIEJOB AI — Số liệu minh họa
+                        VIEJOB — Số liệu minh họa
                     </h2>
                     <p class="lead text-white">
-                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                     </p>
                 </div>
             </div>
@@ -158,7 +158,7 @@
                         Giám đốc sáng tạo
                     </p>
                     <p>
-                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                     </p>
                     <div class="social mt-4">
                         <a href="{{ route('jobs') }}">
@@ -190,7 +190,7 @@
                         Giám đốc sáng tạo
                     </p>
                     <p>
-                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                     </p>
                     <div class="social mt-4">
                         <a href="{{ route('jobs') }}">

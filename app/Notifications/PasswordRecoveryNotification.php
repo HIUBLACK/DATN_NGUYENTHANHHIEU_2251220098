@@ -17,12 +17,12 @@ class PasswordRecoveryNotification extends ResetPassword
 
         return (new MailMessage)
             ->mailer('smtp')
-            ->subject('Đặt lại mật khẩu VIEJOB AI')
+            ->subject('Đặt lại mật khẩu VIEJOB')
             ->greeting('Xin chào!')
-            ->line('Chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản VIEJOB AI của bạn.')
+            ->line('Chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản VIEJOB của bạn.')
             ->action('Đặt lại mật khẩu', $url)
             ->line('Liên kết có hiệu lực trong '.config('auth.passwords.users.expire').' phút và chỉ sử dụng được một lần.')
             ->line('Nếu bạn không yêu cầu thay đổi này, hãy bỏ qua email. Mật khẩu của bạn sẽ không thay đổi.')
-            ->salutation('VIEJOB AI');
+            ->salutation('VIEJOB');
     }
 }

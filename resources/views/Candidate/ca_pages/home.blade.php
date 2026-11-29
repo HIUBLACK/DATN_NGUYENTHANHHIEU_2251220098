@@ -10,7 +10,7 @@
                             Tìm công việc mơ ước của bạn
                         </h1>
                         <p>
-                            Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                            Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                         </p>
                     </div>
                     <form action="{{ route('jobs') }}" class="search-jobs-form" method="get">
@@ -104,15 +104,15 @@
         </a>
     </section>
 
-    <section class="py-5 jobboard-hero-image bg-image overlay-primary fixed overlay" id="next">
+    <section class="py-5 jobboard-hero-image bg-image overlay-primary fixed overlay home-statistics-section" id="next">
         <div class="container">
             <div class="row mb-5 justify-content-center">
                 <div class="col-md-7 text-center">
                     <h2 class="section-title mb-2 text-white">
-                        VIEJOB AI — Số liệu minh họa
+                        VIEJOB — Số liệu minh họa
                     </h2>
                     <p class="lead text-white">
-                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                     </p>
                 </div>
             </div>
@@ -203,7 +203,7 @@
         </div>
     </section>
 
-    <section class="py-5 jobboard-hero-image bg-image overlay-primary fixed overlay">
+    <section class="py-5 jobboard-hero-image bg-image overlay-primary fixed overlay home-register-cta">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-8">
@@ -211,11 +211,11 @@
                         Bạn đang tìm việc làm?
                     </h2>
                     <p class="mb-0 text-white lead">
-                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                     </p>
                 </div>
                 <div class="col-md-3 ml-auto">
-                    <a class="btn btn-warning btn-block btn-lg" href="{{ route('register') }}">
+                    <a class="btn btn-primary btn-block btn-lg" href="{{ route('register') }}">
                         Đăng ký
                     </a>
                 </div>
@@ -233,7 +233,7 @@
                                 Các công ty trong giao diện mẫu
                             </h2>
                             <p class="lead">
-                                Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                                Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                             </p>
                         </div>
                     </div>
@@ -273,7 +273,7 @@
                     <div class="col-lg-6 align-self-center text-center text-lg-left">
                         <blockquote>
                             <p>
-                                Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                                Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                             </p>
                             <p>
                                 <cite>
@@ -292,7 +292,7 @@
                     <div class="col-lg-6 align-self-center text-center text-lg-left">
                         <blockquote>
                             <p>
-                                Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
+                                Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB.
                             </p>
                             <p>
                                 <cite>
@@ -309,33 +309,4 @@
         </div>
     </section>
 
-    <section class="pt-5 jobboard-hero-image bg-image overlay-primary fixed overlay">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 align-self-center text-center text-md-left mb-5 mb-md-0">
-                    <h2 class="text-white">
-                        Khám phá cơ hội mọi lúc
-                    </h2>
-                    <p class="mb-5 lead text-white">
-                        Khám phá cơ hội nghề nghiệp phù hợp với kỹ năng và định hướng của bạn. Nội dung minh họa cho giao diện VIEJOB AI.
-                    </p>
-                    <p class="mb-0">
-                        <a class="btn btn-dark btn-md px-4 border-width-2" href="{{ route('jobs') }}">
-                            <span class="icon-apple mr-3">
-                            </span>
-                            Tìm việc làm
-                        </a>
-                        <a class="btn btn-dark btn-md px-4 border-width-2" href="{{ route('candidate.resumes') }}">
-                            <span class="icon-android mr-3">
-                            </span>
-                            Quản lý CV
-                        </a>
-                    </p>
-                </div>
-                <div class="col-md-6 ml-auto align-self-end">
-                    <img alt="Hình ảnh từ template JobBoard" class="img-fluid" src="{{ asset('jobboard/images/apps.png') }}"/>
-                </div>
-            </div>
-        </div>
-    </section>
 @endsection

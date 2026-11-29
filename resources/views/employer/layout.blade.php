@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>{{ $title }} — VIEJOB Recruiter</title>
+        <title>{{ $title }} — VIEJOB</title>
         <link rel="icon" href="{{ asset('recruiter/images/favicon.ico') }}">
         <link rel="stylesheet" href="{{ asset('recruiter/libs/bootstrap/css/bootstrap.min.css') }}">
         <link rel="stylesheet" href="{{ asset('recruiter/libs/bootstrap-icons/bootstrap-icons.css') }}">

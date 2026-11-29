@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <title>{{ $title ?? 'Việc làm dành cho bạn' }} — VIEJOB AI</title>
+        <title>{{ $title ?? 'Việc làm dành cho bạn' }} — VIEJOB</title>
         <link rel="stylesheet" href="{{ asset('jobboard/css/custom-bs.css') }}">
         <link rel="stylesheet" href="{{ asset('jobboard/css/jquery.fancybox.min.css') }}">
         <link rel="stylesheet" href="{{ asset('jobboard/css/bootstrap-select.min.css') }}">
@@ -20,11 +20,17 @@
         <link rel="stylesheet" href="{{ asset('css/company-profile.css') }}">
         <link rel="stylesheet" href="{{ asset('jobboard/css/job-menu.css') }}">
         <link rel="stylesheet" href="{{ asset('jobboard/css/candidate-typography.css') }}">
+        @if (in_array($page ?? '', ['login', 'register']))
+            <link rel="stylesheet" href="{{ asset('jobboard/css/auth.css') }}">
+        @endif
+        @if (in_array($page ?? '', ['applications', 'saved', 'recommendations', 'resumes', 'application-detail']))
+            <link rel="stylesheet" href="{{ asset('jobboard/css/candidate-account.css') }}">
+        @endif
         @if (($page ?? '') === 'job')
             <link rel="stylesheet" href="{{ asset('jobboard/css/job-detail.css') }}">
         @endif
     </head>
-    <body id="top" class="{{ ($page ?? '') === 'job' ? 'job-detail-layout' : (($page ?? '') === 'jobs' ? 'jobs-list-layout' : '') }}">
+    <body id="top" class="{{ ($page ?? '') === 'job' ? 'job-detail-layout' : (($page ?? '') === 'jobs' ? 'jobs-list-layout' : (in_array($page ?? '', ['login', 'register']) ? 'auth-layout-page' : '')) }}">
         <a class="sr-only sr-only-focusable" href="#main-content">Chuyển đến nội dung</a>
         <div id="overlayer"></div>
         <div class="loader">

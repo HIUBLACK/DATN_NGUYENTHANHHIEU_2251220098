@@ -55,10 +55,14 @@
                         </li>
                     @else
                         <li class="d-xl-none">
-                            <a href="{{ route('login') }}">Đăng nhập</a>
+                            <a href="{{ route('register') }}">
+                                <span class="icon-user-plus mr-2" aria-hidden="true"></span>Đăng ký
+                            </a>
                         </li>
                         <li class="d-xl-none">
-                            <a href="{{ route('register') }}">Đăng ký</a>
+                            <a href="{{ route('login') }}">
+                                <span class="icon-sign-in mr-2" aria-hidden="true"></span>Đăng nhập
+                            </a>
                         </li>
                     @endif
                     <li class="d-xl-none">
@@ -83,10 +87,18 @@
                     @elseif (auth()->check())
                         <a href="{{ route(app(\App\Services\AuthService::class)->destination(auth()->user())) }}" class="text-white mr-3">{{ auth()->user()->name }}</a>
                     @else
-                        <a href="{{ route('login') }}" class="text-white mr-3">Đăng nhập</a>
-                        <a href="{{ route('register') }}" class="btn btn-primary border-width-2 mr-2">Đăng ký</a>
+                        <a href="{{ route('register') }}" class="text-white mr-3">
+                            <span class="icon-user-plus mr-2" aria-hidden="true"></span>Đăng ký
+                        </a>
+                        <a href="{{ route('login') }}" class="btn btn-primary border-width-2 mr-2 header-login-button">
+                            <span class="icon-sign-in mr-2" aria-hidden="true"></span>Đăng nhập
+                        </a>
                     @endif
-                    <a href="{{ route('employer') }}" class="btn btn-outline-white border-width-2">Nhà tuyển dụng</a>
+                    <a href="{{ route('employer') }}" class="recruiter-entry-button">
+                        <span class="recruiter-entry-caption">Dành cho</span>
+                        <span class="recruiter-entry-title">Nhà Tuyển Dụng</span>
+                        <span class="icon-external-link recruiter-entry-icon" aria-hidden="true"></span>
+                    </a>
                 </div>
                 <a href="#" class="site-menu-toggle js-menu-toggle d-inline-block d-xl-none mt-lg-2 ml-auto" aria-label="Mở danh mục">
                     <span class="icon-menu h3 m-0 p-0 mt-2" aria-hidden="true"></span>

@@ -17,6 +17,7 @@
                     <option value="candidate" @selected(old('role') === 'candidate')>Ứng viên</option>
                     <option value="recruiter" @selected(old('role') === 'recruiter')>Nhà tuyển dụng</option>
                 </select>
+                <small class="form-text text-muted">Ứng viên tìm việc và quản lý ứng tuyển; nhà tuyển dụng đăng tin, quản lý công ty và hồ sơ ứng viên.</small>
             </div>
         @endif
         @if (in_array($mode, ['login', 'register']))

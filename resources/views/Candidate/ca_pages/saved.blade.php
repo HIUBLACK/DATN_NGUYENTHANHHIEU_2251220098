@@ -1,21 +1,17 @@
 @extends('Candidate.master')
 
 @section('content')
-    <section class="site-section">
+    <section class="site-section candidate-account-page">
         <div class="container">
+            <div class="account-page-heading"><span class="icon-heart" aria-hidden="true"></span><div><h2>Việc làm đã lưu</h2><p>Các cơ hội bạn muốn xem lại</p></div></div>
             @forelse ($savedJobs as $savedJob)
-                <p class="small text-muted">Đã lưu: {{ \App\Support\DisplayDate::format($savedJob['saved_at']) }}</p>
                 @if ($savedJob['card'])
-                    <ul class="job-listings mb-3">
-                        @include('Candidate.job-row', ['job' => $savedJob['card']])
+                    <ul class="job-listings saved-job-list mb-2">
+                        @include('Candidate.job-row', ['job' => $savedJob['card'], 'recommendationView' => true, 'savedView' => true])
                     </ul>
-                    @if ($savedJob['card']['can_view'])
-                        <a href="{{ route('jobs.show', $savedJob['job_id']) }}" class="btn btn-primary text-white mb-4">Xem và ứng tuyển</a>
-                    @else
-                        <button class="btn btn-light mb-4" disabled>Không nhận ứng tuyển</button>
-                    @endif
+                    <p class="saved-date">Đã lưu ngày {{ \App\Support\DisplayDate::format($savedJob['saved_at']) }}</p>
                 @else
-                    <div class="bg-light p-4 border rounded mb-3">
+                    <div class="account-item-card saved-unavailable-card mb-3">
                         <h2 class="h5">Công việc không khả dụng</h2>
                         <p>Tin đã được ẩn. Nội dung chi tiết không được công khai.</p>
                         <form action="{{ route('candidate.unsave', $savedJob['job_id']) }}" method="post">
