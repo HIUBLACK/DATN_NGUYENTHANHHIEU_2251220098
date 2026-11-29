@@ -88,5 +88,11 @@
         <script type="application/json" id="job-menu-data">{!! Illuminate\Support\Js::encode(['categories' => $jobCategories, 'occupations' => $occupationOptions, 'specialties' => $specialtyOptions, 'filters' => $filterOptions, 'url' => route('jobs')]) !!}</script>
         <script src="{{ asset('jobboard/js/job-menu.js') }}"></script>
         @include('shared.form-validation')
+        @if ($demo['active'])
+            <script src="{{ asset('js/messaging.js') }}" defer></script>
+        @endif
+        @if (($page ?? '') === 'messages')
+            <link rel="stylesheet" href="{{ asset('css/messaging.css') }}">
+        @endif
     </body>
 </html>

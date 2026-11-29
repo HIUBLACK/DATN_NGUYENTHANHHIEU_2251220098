@@ -22,6 +22,7 @@
                         <div><strong>CV đã nộp</strong><p>{{ $application->resume_snapshot_filename }} · Phiên bản {{ $application->resume_revision }}</p></div>
                     </div>
                     <div class="application-detail-actions">
+                        @include('shared.messaging-start', ['messageRoute' => 'candidate'])
                         <a href="{{ route('candidate.snapshot', $application->public_id) }}" target="_blank" rel="noopener" class="btn btn-primary text-white"><span class="icon-eye mr-2" aria-hidden="true"></span>Xem CV đã nộp</a>
                         <a href="{{ route('candidate.snapshot', [$application->public_id, 'download' => 1]) }}" class="btn btn-outline-primary"><span class="icon-download mr-2" aria-hidden="true"></span>Tải CV</a>
                     </div>

@@ -11,6 +11,7 @@
                     <p>Ứng tuyển: {{ $application->jobVersion->title }} · {{ \App\Support\DisplayDate::format($application->applied_at) }}</p>
                     <p>Lượt {{ $application->attempt_no }}/2 · Phiên bản tin V{{ $application->jobVersion->version_number }}</p>
                     @include('employer.application-status-actions')
+                    @include('shared.messaging-start', ['messageRoute' => 'recruiter'])
                     @if ($application->cover_letter)
                         <h3 class="h5 mt-4">Thư giới thiệu</h3>
                         <p class="recruiter-content-text">{{ $application->cover_letter }}</p>

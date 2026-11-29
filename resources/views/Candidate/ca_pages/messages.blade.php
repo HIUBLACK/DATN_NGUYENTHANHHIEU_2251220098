@@ -3,10 +3,7 @@
 @section('content')
     <section class="site-section">
         <div class="container">
-            @include('Candidate.empty-state', [
-                'emptyTitle' => 'Chưa có tin nhắn',
-                'emptyDescription' => 'Kênh nhắn tin chưa được kết nối trong giai đoạn giao diện này.',
-            ])
+            @include('shared.messaging-inbox', ['routePrefix' => 'candidate.messages'])
         </div>
     </section>
 @endsection

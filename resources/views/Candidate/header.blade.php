@@ -41,7 +41,10 @@
                             <a href="{{ route('candidate.notifications') }}">Thông báo</a>
                         </li>
                         <li class="d-xl-none">
-                            <a href="{{ route('candidate.messages') }}">Tin nhắn</a>
+                            <a href="{{ route('candidate.messages') }}">
+                                Tin nhắn
+                                <span class="badge badge-primary" data-message-badge="{{ route('candidate.messages.unread') }}" hidden></span>
+                            </a>
                         </li>
                         <li class="has-children d-xl-none">
                             <a href="{{ route('candidate.profile') }}">Hồ sơ ứng viên</a>
@@ -77,6 +80,7 @@
                         @include('Candidate.notification-panel')
                         <a class="text-white mr-3" href="{{ route('candidate.messages') }}" aria-label="Tin nhắn">
                             <span class="icon-envelope" aria-hidden="true"></span>
+                            <span class="badge badge-primary" data-message-badge="{{ route('candidate.messages.unread') }}" hidden></span>
                         </a>
                         <div class="dropdown candidate-account mr-3">
                             <button class="btn btn-light rounded-circle p-0 candidate-avatar" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Tài khoản ứng viên">

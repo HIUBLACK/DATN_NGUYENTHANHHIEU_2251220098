@@ -77,6 +77,12 @@ try {
         $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
         $migrationOptions['--path'] = array_values(array_diff($paths, [$evaluationMigration]));
     }
+    $messagingMigration = 'database/migrations/2026_11_29_140000_create_messaging_tables.php';
+    $pendingMessaging = ! $original->table('migrations')->where('migration', basename($messagingMigration, '.php'))->exists();
+    if ($pendingMessaging) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$messagingMigration]));
+    }
     if (Artisan::call('migrate', $migrationOptions) !== 0) {
         throw new RuntimeException('Cannot prepare model test schema.');
     }
@@ -136,6 +142,9 @@ try {
     if ($pendingEvaluation && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$evaluationMigration], '--force' => true]) !== 0) {
         throw new RuntimeException('Cannot apply evaluation settings migration on isolated database.');
     }
+    if ($pendingMessaging && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$messagingMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply messaging migration on isolated database.');
+    }
     if ($pendingAddress && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$addressMigration], '--force' => true]) !== 0) {
         throw new RuntimeException('Cannot apply address migration on isolated database.');
     }
@@ -175,6 +184,9 @@ try {
     }
     if (in_array('--screening', $argv, true)) {
         $testArguments = ['--filter', 'AIApplicationEvaluationTest|RecruiterApplicationsTest|CandidateApplicationsTest|RecruiterPageTest|PoliciesTest'];
+    }
+    if (in_array('--messaging', $argv, true)) {
+        $testArguments = ['--filter', 'MessagingTest|CandidateApplicationsTest|RecruiterApplicationsTest|PoliciesTest'];
     }
     if (in_array('--cv-ocr', $argv, true)) {
         $testArguments = ['--filter', 'ResumeAnalysisTest|AIMatchingTest|AIApplicationEvaluationTest'];

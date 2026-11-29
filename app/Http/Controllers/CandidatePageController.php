@@ -12,6 +12,7 @@ use App\Services\CandidateApplicationService;
 use App\Services\CandidateDemo;
 use App\Services\CandidateProfileService;
 use App\Services\CompanyService;
+use App\Services\MessageService;
 use App\Services\PublicJobService;
 use App\Services\SavedJobService;
 use App\Support\CandidateCatalog;
@@ -135,6 +136,11 @@ class CandidatePageController extends Controller
             $data['savedJobs'] = app(SavedJobService::class)->listing($request->user());
         }
 
+        if ($page === 'messages') {
+            $request->validate(['conversation' => ['nullable', 'integer', 'min:1']]);
+            $data += app(MessageService::class)->inbox($request->user(), $request->integer('conversation') ?: null);
+        }
+
         if ($page === 'recommendations') {
             $filters = $request->validate([
                 'location' => ['nullable', 'string', 'max:100'],
@@ -246,7 +252,8 @@ class CandidatePageController extends Controller
 
     public function applicationDetail(string $id): View
     {
-        $application = Application::with(['jobVersion', 'job.company', 'statusHistories'])->where('candidate_id', auth()->id())->where('public_id', $id)->firstOrFail();
+        $application = Application::with(['jobVersion', 'job.company.recruiter', 'statusHistories', 'conversation', 'candidate'])
+            ->where('candidate_id', auth()->id())->where('public_id', $id)->firstOrFail();
         Gate::authorize('view', $application);
 
         return view('Candidate.ca_pages.application-detail', $this->sharedData() + [

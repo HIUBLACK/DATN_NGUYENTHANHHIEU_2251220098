@@ -1,0 +1,14 @@
+.messaging-history {
+    max-height: 52vh;
+    overflow-y: auto;
+}
+
+.messaging-entry {
+    padding: 0.65rem 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.messaging-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}

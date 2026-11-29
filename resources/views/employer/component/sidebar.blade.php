@@ -43,6 +43,13 @@
                     </a>
                 </li>
                 <li class="sidebar-menu-item">
+                    <a href="{{ route('recruiter.messages') }}" @class(['sidebar-menu-link', 'active' => $section === 'messages'])>
+                        <i class="bi bi-envelope" aria-hidden="true"></i>
+                        <span>Tin nhắn</span>
+                        <span class="badge bg-primary" data-message-badge="{{ route('recruiter.messages.unread') }}" hidden></span>
+                    </a>
+                </li>
+                <li class="sidebar-menu-item">
                     <a href="{{ route('recruiter.account') }}" @class(['sidebar-menu-link', 'active' => $section === 'account'])>
                         <i class="bi bi-gear" aria-hidden="true"></i>
                         <span>Cài đặt</span>

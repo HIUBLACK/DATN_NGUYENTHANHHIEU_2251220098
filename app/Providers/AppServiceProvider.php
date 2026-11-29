@@ -48,6 +48,9 @@ class AppServiceProvider extends ServiceProvider
             ];
         });
         RateLimiter::for('register', fn (Request $request) => Limit::perMinute(5)->by($request->ip()));
+        RateLimiter::for('message-start', fn (Request $request) => Limit::perMinute(15)->by($request->user()->id));
+        RateLimiter::for('message-send', fn (Request $request) => Limit::perMinute(30)->by($request->user()->id));
+        RateLimiter::for('message-read', fn (Request $request) => Limit::perMinute(90)->by($request->user()->id));
         RateLimiter::for('password-setup-start', fn (Request $request) => Limit::perMinute(5)->by('setup-start:'.$request->user()->id));
         RateLimiter::for('password-setup-complete', fn (Request $request) => Limit::perMinute(5)->by('setup-complete:'.$request->user()->id));
         RateLimiter::for('password-email', function (Request $request) {

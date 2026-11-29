@@ -78,5 +78,9 @@
         @endif
         <script src="{{ asset('js/auth-session.js') }}" data-logout-url="{{ route('logout') }}"></script>
         @include('shared.form-validation')
+        <script src="{{ asset('js/messaging.js') }}" defer></script>
+        @if ($page === 'messages')
+            <link rel="stylesheet" href="{{ asset('css/messaging.css') }}">
+        @endif
     </body>
 </html>

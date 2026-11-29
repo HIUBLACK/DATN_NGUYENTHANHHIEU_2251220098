@@ -1,15 +1,14 @@
 # Giai đoạn 3.7 — Tin nhắn theo hồ sơ ứng tuyển
 
-Trạng thái: phương án chờ duyệt. Khảo sát đọc trực tiếp xác nhận `db_job` dùng MariaDB 11.5.2, có 27 bảng và chưa có bảng hội thoại hay tin nhắn. Hai bảng đề xuất nâng tổng số bảng lên 29. Migration và chức năng chưa được triển khai.
+Đã triển khai nhắn tin hai chiều Candidate và Recruiter trên MariaDB 11.5.2. Migration `2026_11_29_140000_create_messaging_tables.php` đã được kiểm thử trên database riêng và áp dụng vào `db_job`. Kiểm tra sau migration xác nhận 29 bảng, bốn FK mới dùng RESTRICT, hai bảng mới trống và số tài khoản, hồ sơ ứng tuyển được giữ nguyên.
 
 ## Hiện trạng và điểm tích hợp
 
-- Candidate đã có route `candidate.messages`, liên kết Tin nhắn ở header và view `resources/views/Candidate/ca_pages/messages.blade.php` với trạng thái trống. Tận dụng view, header và layout này.
-- Recruiter hiện có trang Thông báo. Thêm mục Tin nhắn vào sidebar Recruiter hiện tại, giữ giao diện Thông báo riêng. Dùng các thành phần Blade/Bootstrap chung cho hộp thư của hai vai trò.
+- Candidate dùng route `candidate.messages`, liên kết Tin nhắn và layout sẵn có. Recruiter có mục Tin nhắn trong sidebar. Hai hộp thư dùng chung phần nội dung Blade và giữ bố cục riêng của từng vai trò.
 - Thêm nút **Nhắn tin** vào hai trang chi tiết hồ sơ ứng tuyển. Dùng `applications.public_id` để nhận diện hồ sơ trên URL. `applications.id`, `users.id` và các khóa doanh nghiệp/tin liên quan là `BIGINT UNSIGNED`. `public_id` là UUID lưu dạng `CHAR(36)`.
 - `ApplicationPolicy::view` cho phép Admin xem nghiệp vụ hồ sơ. ConversationPolicy sẽ giới hạn riêng quyền đọc tin nhắn cho hai bên của hội thoại đã xác thực.
 
-## Schema và migration đề xuất
+## Schema và migration
 
 Một migration Laravel tạo `conversations` trước và `messages` sau. Cả hai dùng InnoDB, `utf8mb4` và thời gian `DATETIME(6)` theo UTC.
 
@@ -28,12 +27,12 @@ Một migration Laravel tạo `conversations` trước và `messages` sau. Cả 
 | messages | read_at | DATETIME(6), NULL cho đến khi đối phương đọc |
 | messages | created_at, updated_at | DATETIME(6), bắt buộc |
 
-Hai trường bổ sung cần duyệt cùng migration:
+Hai trường bổ sung đã duyệt:
 
 - `conversations.recruiter_id` ghi nhận người nhận ban đầu do backend xác định từ `application → job → company`. Candidate được xác định từ chính application. Nếu sau này thay người quản lý doanh nghiệp, Recruiter mới không tự nhận quyền xem cuộc trò chuyện cũ.
 - `messages.client_message_id` giữ nguyên khi thử lại gửi cùng một tin. UNIQUE theo `(conversation_id, sender_id, client_message_id)` bảo vệ trước request trùng, kể cả khi mạng mất phản hồi sau lúc đã lưu.
 
-Các khóa và index dự kiến:
+Các khóa và index:
 
 | Bảng | Khóa hoặc index | Truy vấn phục vụ |
 | --- | --- | --- |
@@ -79,15 +78,29 @@ erDiagram
 5. Lịch sử lấy theo ID trước mốc hiện tại, phân trang có giới hạn. Polling lấy tin mới sau ID đã nhận theo thứ tự tăng dần. Đánh dấu đã đọc qua POST tới ID cuối đã hiển thị, sau khi xác minh ID thuộc hội thoại. Chỉ cập nhật các tin từ đối phương chưa đọc tới mốc đó, tránh đánh dấu nhầm tin vừa đến. Tin đã có `read_at` giữ nguyên thời điểm đọc.
 6. Fetch API tự gửi văn bản, giữ nội dung nhập khi lỗi và thử lại bằng UUID cũ. Dùng Blade escape và `textContent` ở JavaScript. Polling mỗi 3 giây khi mở hội thoại, tạm dừng khi ẩn tab và chỉ chạy một request mỗi lượt. Endpoint đếm chưa đọc trả số liệu theo quyền người đang đăng nhập để làm mới badge. Tin nhắn và lịch sử không dùng định danh người nhận do client cung cấp.
 
-## File và routes dự kiến
+## File và routes
 
-- `Conversation`, `Message`, quan hệ với `Application` và `User`.
-- `ConversationPolicy`, `MessageService`, `MessageController` và Form Request cho gửi tin.
-- Route GET hộp thư ở `/ung-vien/tin-nhan` và `/nha-tuyen-dung/quan-ly/tin-nhan`. Bên dưới mỗi nhóm route theo vai trò có GET lịch sử, polling và số chưa đọc. POST từ application để mở hội thoại, POST gửi tin và POST đánh dấu đã đọc. Dùng chung service và controller trên hai nhóm.
-- Blade hộp thư dùng lại layout Candidate và Recruiter. Thêm liên kết từ chi tiết application, hiển thị tên công việc theo JobVersion đã nộp, thông tin công khai cần thiết của đối phương và badge tin chưa đọc. JavaScript chat nằm trong file riêng.
+- `app/Models/Conversation.php`, `Message.php` và quan hệ `Application::conversation()`.
+- `app/Policies/ConversationPolicy.php`, `app/Services/MessageService.php`, `app/Http/Controllers/MessageController.php` và `SendMessageRequest.php`.
+- `routes/messaging.php` đăng ký cùng nhóm endpoint bên dưới `/ung-vien/tin-nhan` và `/nha-tuyen-dung/quan-ly/tin-nhan`. Hai nhóm giữ middleware theo vai trò.
+- `resources/views/shared/messaging-inbox.blade.php` và `messaging-start.blade.php` dùng chung. Hai layout nối `public/js/messaging.js` và CSS hộp thư. Thông tin hiển thị gồm tên đối phương và công việc theo JobVersion đã nộp.
+
+| Phương thức | Đường dẫn tương đối bên dưới mỗi hộp thư |
+| --- | --- |
+| GET | `/` hoặc `/?conversation={id}` mở hộp thư hoặc chọn hội thoại |
+| POST | `/tu-ho-so/{application-public-id}` mở hội thoại từ hồ sơ |
+| GET | `/{id}/lich-su?before_id={cursor}` lấy tin cũ |
+| GET | `/{id}/moi?after_id={cursor}` lấy tin mới |
+| POST | `/{id}/gui` gửi nội dung và UUID |
+| POST | `/{id}/da-doc` đánh dấu đọc tới `through_id` |
+| GET | `/chua-doc` đếm tin chưa đọc |
+
+Hộp thư phân trang 15 hội thoại, lịch sử và polling lấy tối đa 30 tin mỗi lượt. Giới hạn mỗi tài khoản là 15 lượt mở hội thoại, 30 lượt gửi và 90 lượt đọc/polling mỗi phút. Quyền gửi được kiểm tra lại trong transaction.
 
 ## Kiểm thử và sử dụng
 
-Chưa chạy kiểm thử chức năng ở bước khảo sát. Sau phê duyệt sẽ chạy trên MariaDB riêng theo năm nhóm: chống trùng hội thoại, lịch sử và thứ tự, quyền và tài khoản khóa, unread/CSRF/throttle/XSS, và kiểm tra polling cùng retry lỗi mạng trên trình duyệt. AI, Ollama, Queue, Matching và SMTP giữ luồng hiện tại.
+`php tests/Database/models.php --auth --messaging` đạt **20 test, 321 assertions** trên MariaDB riêng. Bộ kiểm thử gồm 5 ca nhắn tin mới và hồi quy hồ sơ ứng tuyển, phân quyền. Các ca mới kiểm tra chống trùng, hai phía truy cập, thứ tự và cursor, tài khoản khóa và thay người quản lý, đọc tới đúng ID, escape Blade, throttle và thử lại cùng UUID.
 
-Khi hoàn thành, hai vai trò mở **Nhắn tin** từ chi tiết hồ sơ đủ điều kiện hoặc tiếp tục cuộc trò chuyện ở trang **Tin nhắn**. Giai đoạn này hỗ trợ văn bản, lịch sử và trạng thái chưa đọc.
+`node tests/messaging-browser.cjs` đạt trên Edge headless với máy chủ HTTP giả lập cục bộ. Ca kiểm tra dùng JavaScript thực tế để kiểm chứng cursor, tạm dừng khi ẩn tab, giữ nội dung nhập, chống XSS, gửi CSRF, đánh dấu đọc, gửi thất bại rồi thử lại cùng UUID và hiển thị một bản tin. Hai endpoint Laravel và trình duyệt được kiểm thử riêng.
+
+Hai vai trò mở **Nhắn tin** từ chi tiết hồ sơ đủ điều kiện hoặc tiếp tục cuộc trò chuyện ở trang **Tin nhắn**. Khi mở hội thoại, tin mới được lấy mỗi ba giây và badge được cập nhật. Hộp thư tải lại khi chuyển sang hội thoại khác. UUID thử lại được giữ trong trang hiện tại. Giai đoạn này hỗ trợ văn bản, lịch sử và trạng thái chưa đọc.

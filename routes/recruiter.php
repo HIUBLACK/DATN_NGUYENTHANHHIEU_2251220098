@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\CompanyProfileController;
+use App\Http\Controllers\MessageController;
 use App\Http\Controllers\RecruiterApplicationController;
 use App\Http\Controllers\RecruiterJobController;
 use App\Http\Controllers\RecruiterPageController;
@@ -11,6 +12,9 @@ $recruiterPages = [
     '/thong-bao' => ['notifications', 'Thông báo tuyển dụng', 'notifications'],
     '/tai-khoan' => ['account', 'Cài đặt', 'account'],
 ];
+
+Route::get('/nha-tuyen-dung/quan-ly/tin-nhan', [MessageController::class, 'recruiterInbox'])->name('recruiter.messages');
+(require __DIR__.'/messaging.php')('/nha-tuyen-dung/quan-ly/tin-nhan', 'recruiter');
 
 Route::get('/nha-tuyen-dung/quan-ly/cai-dat/ho-tro', [RecruiterPageController::class, 'show'])
     ->defaults('page', 'account')->defaults('title', 'Cài đặt')->defaults('section', 'account')

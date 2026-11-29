@@ -48,7 +48,8 @@ class RecruiterApplicationController extends Controller
     public function show(Request $request)
     {
         $application = $this->applications->owned($request->user())->where('public_id', (string) $request->query('id'))
-            ->with(['candidate.candidateProfile', 'jobVersion', 'statusHistories.actor', 'notes.recruiter'])->firstOrFail();
+            ->with(['candidate.candidateProfile', 'jobVersion', 'statusHistories.actor', 'notes.recruiter', 'job.company.recruiter', 'conversation'])
+            ->firstOrFail();
         Gate::authorize('view', $application);
         Gate::authorize('viewNotes', $application);
 
