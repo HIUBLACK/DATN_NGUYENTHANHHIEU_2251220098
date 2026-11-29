@@ -44,8 +44,8 @@
                 </li>
                 <li class="sidebar-menu-item">
                     <a href="{{ route('recruiter.account') }}" @class(['sidebar-menu-link', 'active' => $section === 'account'])>
-                        <i class="bi bi-person-circle" aria-hidden="true"></i>
-                        <span>Tài khoản</span>
+                        <i class="bi bi-gear" aria-hidden="true"></i>
+                        <span>Cài đặt</span>
                     </a>
                 </li>
                 <li class="sidebar-menu-item">

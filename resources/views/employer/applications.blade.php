@@ -82,7 +82,7 @@
                                 <p class="small mb-0">Lượt {{ $application->attempt_no }}/2</p>
                             </td>
                             <td>
-                                <span class="badge-table {{ $statusTones[$application->status->value] }}">{{ $statusLabels[$application->status->value] }}</span>
+                                @include('employer.application-status-badge')
                             </td>
                             <td>
                                 @include('employer.ai-evaluation-cell', ['ai' => $aiSummaries[$application->id]])

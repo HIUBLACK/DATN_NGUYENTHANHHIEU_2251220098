@@ -4,10 +4,12 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\RecruiterApplicationRequest;
 use App\Models\Job;
+use App\Models\User;
 use App\Services\RecruiterApplicationService;
 use App\Services\AIApplicationEvaluationService;
 use App\Support\CandidateCatalog;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Storage;
 
@@ -94,15 +96,33 @@ class RecruiterApplicationController extends Controller
             'ids' => ['required', 'array', 'min:1', 'max:15'],
             'ids.*' => ['required', 'uuid', 'distinct'],
         ])['ids'];
-        $applications = $this->applications->owned($request->user())
+
+        // Điểm và trạng thái đơn phải cùng ảnh chụp dữ liệu, vì completed sẽ dừng polling.
+        return DB::transaction(fn () => $this->evaluationFragments($request->user(), $ids, $id !== null));
+    }
+
+    private function evaluationFragments(User $actor, array $ids, bool $detail)
+    {
+        $applications = $this->applications->owned($actor)
             ->whereIn('public_id', $ids)->with(['candidate', 'job.company', 'jobVersion'])->get();
         abort_unless($applications->count() === count($ids), 404);
-        $summaries = $this->evaluations->summaries($request->user(), $applications, storedOnly: true);
+        $summaries = $this->evaluations->summaries($actor, $applications, storedOnly: true);
         $fragments = [];
+        $layout = $this->layout('applications', 'Hồ sơ ứng tuyển');
         foreach ($applications as $application) {
             $fragments['evaluation-'.$application->public_id] = view(
-                $id ? 'employer.ai-evaluation-detail' : 'employer.ai-evaluation-cell',
+                $detail ? 'employer.ai-evaluation-detail' : 'employer.ai-evaluation-cell',
                 ['application' => $application, 'ai' => $summaries[$application->id]]
+            )->render();
+            $data = ['application' => $application] + $layout;
+            if ($detail) {
+                $application->load('statusHistories.actor');
+                $data['nextStatuses'] = RecruiterApplicationService::TRANSITIONS[$application->status->value];
+                $fragments['application-history-'.$application->public_id] =
+                    view('employer.application-status-history', $data)->render();
+            }
+            $fragments['application-status-'.$application->public_id] = view(
+                $detail ? 'employer.application-status-actions' : 'employer.application-status-badge', $data
             )->render();
         }
 

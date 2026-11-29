@@ -10,28 +10,28 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('recruiter-confirm-title').textContent = 'Xác nhận cập nhật hồ sơ';
     confirmButton.textContent = 'Xác nhận';
 
-    document.querySelectorAll('form[data-application-confirm]').forEach(function (form) {
-        form.addEventListener('submit', function (event) {
-            if (event.defaultPrevented) {
-                return;
-            }
-            if (form.dataset.submitting === 'true') {
-                event.preventDefault();
-                return;
-            }
-            if (form.dataset.confirmed === 'true') {
-                form.dataset.submitting = 'true';
-                form.querySelector('button[type="submit"]').disabled = true;
-                return;
-            }
+    document.addEventListener('submit', function (event) {
+        const form = event.target;
+        if (event.defaultPrevented || !form.matches('form[data-application-confirm]')) {
+            return;
+        }
+        if (form.dataset.submitting === 'true') {
             event.preventDefault();
-            pendingForm = form;
-            message.textContent = form.dataset.applicationConfirm;
-            modal.show();
-        });
+            return;
+        }
+        if (form.dataset.confirmed === 'true') {
+            form.dataset.submitting = 'true';
+            form.querySelector('button[type="submit"]').disabled = true;
+            return;
+        }
+        event.preventDefault();
+        pendingForm = form;
+        message.textContent = form.dataset.applicationConfirm;
+        modal.show();
     });
     confirmButton.addEventListener('click', function () {
-        if (!pendingForm) {
+        if (!pendingForm?.isConnected) {
+            modal.hide();
             return;
         }
         pendingForm.dataset.confirmed = 'true';

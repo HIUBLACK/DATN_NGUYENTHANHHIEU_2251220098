@@ -983,3 +983,61 @@
 [2026-11-29 05:53:51] testing.INFO: CV analysis not executed. {"revision_id":46,"outcome":"failed"} 
 [2026-11-29 05:53:51] testing.WARNING: CV analysis attempt failed. {"revision_id":47,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
 [2026-11-29 05:53:52] testing.WARNING: CV analysis attempt failed. {"revision_id":49,"stage":"pdf","error_code":"no_extractable_text","attempt":1} 
+[2026-11-29 07:51:37] local.ERROR: Writing to C:/Users/ADMIN/AppData/Roaming/PsySH/psysh_history is not allowed. {"exception":"[object] (ErrorException(code: 0): Writing to C:/Users/ADMIN/AppData/Roaming/PsySH/psysh_history is not allowed. at D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/psy/psysh/src/ConfigPaths.php:480)
+[stacktrace]
+#0 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(262): Illuminate/Foundation/Bootstrap/HandleExceptions->handleError(1024, 'Writing to C:/U...', 'D:///xC4/x90/xE1/xBB/x92 /xC3/x81N T/xE1...', 480)
+#1 [internal function]: Illuminate/Foundation/Bootstrap/HandleExceptions->Illuminate/Foundation/Bootstrap/{closure}(1024, 'Writing to C:/U...', 'D:///xC4/x90/xE1/xBB/x92 /xC3/x81N T/xE1...', 480)
+#2 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/psy/psysh/src/ConfigPaths.php(480): trigger_error('Writing to C:/U...', 1024)
+#3 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/psy/psysh/src/Configuration.php(1068): Psy/ConfigPaths::touchFileWithMkdir('C:/Users/ADMIN/...')
+#4 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/psy/psysh/src/Configuration.php(1106): Psy/Configuration->setHistoryFile('C:/Users/ADMIN/...')
+#5 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/psy/psysh/src/Configuration.php(1285): Psy/Configuration->getHistoryFile()
+#6 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/psy/psysh/src/Shell.php(192): Psy/Configuration->getReadline()
+#7 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/psy/psysh/src/Shell.php(2213): Psy/Shell->boot()
+#8 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/tinker/src/Console/TinkerCommand.php(77): Psy/Shell->execute('dump(DB::select...')
+#9 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Laravel/Tinker/Console/TinkerCommand->handle()
+#10 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::Illuminate/Container/{closure}()
+#11 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#12 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#13 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Container/Container.php(799): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#14 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate/Container/Container->call(Array)
+#15 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#16 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#17 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/symfony/console/Application.php(1127): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#18 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/symfony/console/Application.php(357): Symfony/Component/Console/Application->doRunCommand(Object(Laravel/Tinker/Console/TinkerCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#19 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#20 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(198): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#21 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#22 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#23 {main}
+"} 
+[2026-11-29 08:00:54] testing.WARNING: Application status email delivery failed. {"application_id":26} 
+[2026-11-29 08:01:41] testing.WARNING: Automatic application evaluation unavailable. {"application_id":11} 
+[2026-11-29 08:01:51] testing.WARNING: Application email delivery failed. {"application_id":24,"status":"withdrawn"} 
+[2026-11-29 08:01:55] testing.WARNING: Application status email delivery failed. {"application_id":30} 
+[2026-11-29 08:02:55] testing.WARNING: Automatic application evaluation unavailable. {"application_id":11} 
+[2026-11-29 08:03:06] testing.WARNING: Application email delivery failed. {"application_id":24,"status":"withdrawn"} 
+[2026-11-29 08:03:11] testing.WARNING: Application status email delivery failed. {"application_id":30} 
+[2026-11-29 08:14:47] testing.WARNING: Automatic application evaluation unavailable. {"application_id":15} 
+[2026-11-29 08:14:57] testing.WARNING: Application email delivery failed. {"application_id":28,"status":"withdrawn"} 
+[2026-11-29 08:15:01] testing.WARNING: Application status email delivery failed. {"application_id":34} 
+[2026-11-29 08:16:26] testing.WARNING: Automatic application evaluation unavailable. {"application_id":15} 
+[2026-11-29 08:16:37] testing.WARNING: Application email delivery failed. {"application_id":28,"status":"withdrawn"} 
+[2026-11-29 08:16:41] testing.WARNING: Application status email delivery failed. {"application_id":34} 
+[2026-11-29 11:19:02] testing.WARNING: Automatic application evaluation unavailable. {"application_id":15} 
+[2026-11-29 11:19:14] testing.WARNING: Application email delivery failed. {"application_id":28,"status":"withdrawn"} 
+[2026-11-29 11:19:19] testing.WARNING: Application status email delivery failed. {"application_id":34} 
+[2026-11-29 11:35:14] testing.WARNING: Automatic application evaluation unavailable. {"application_id":22} 
+[2026-11-29 11:35:25] testing.WARNING: Application email delivery failed. {"application_id":35,"status":"withdrawn"} 
+[2026-11-29 11:35:29] testing.WARNING: Application status email delivery failed. {"application_id":41} 
+[2026-11-29 11:36:05] testing.WARNING: Automatic application evaluation unavailable. {"application_id":22} 
+[2026-11-29 11:36:20] testing.WARNING: Recommendation processing failed. {"run_id":3,"job_version_id":45,"error_code":"embedding_request_failed","exception_class":"RuntimeException"} 
+[2026-11-29 11:36:27] testing.WARNING: Application status email delivery failed. {"application_id":36} 
+[2026-11-29 11:36:29] testing.INFO: CV analysis not executed. {"revision_id":45,"outcome":"completed"} 
+[2026-11-29 11:36:30] testing.WARNING: CV analysis attempt failed. {"revision_id":51,"stage":"pdf","error_code":"ocr_timeout","attempt":1} 
+[2026-11-29 11:36:30] testing.INFO: CV analysis not executed. {"revision_id":51,"outcome":"failed"} 
+[2026-11-29 11:36:31] testing.WARNING: CV analysis attempt failed. {"revision_id":53,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 11:36:31] testing.WARNING: CV analysis attempt failed. {"revision_id":53,"stage":"ollama","error_code":"ollama_response_failed","attempt":2} 
+[2026-11-29 11:36:31] testing.WARNING: CV analysis attempt failed. {"revision_id":53,"stage":"ollama","error_code":"ollama_response_failed","attempt":3} 
+[2026-11-29 11:36:31] testing.INFO: CV analysis not executed. {"revision_id":53,"outcome":"failed"} 
+[2026-11-29 11:36:31] testing.WARNING: CV analysis attempt failed. {"revision_id":54,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 11:36:32] testing.WARNING: CV analysis attempt failed. {"revision_id":56,"stage":"pdf","error_code":"no_extractable_text","attempt":1} 

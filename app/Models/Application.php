@@ -57,11 +57,17 @@ class Application extends Model
             'resume_snapshot_size' => 'integer',
             'job_version_id' => 'integer',
             'status' => ApplicationStatus::class,
+            'ai_screening_enrolled' => 'boolean',
             'applied_at' => 'datetime',
             'withdrawn_at' => 'datetime',
             'created_at' => 'datetime',
             'updated_at' => 'datetime',
         ];
+    }
+
+    public function isInProgress(): bool
+    {
+        return in_array($this->status, [ApplicationStatus::Applied, ApplicationStatus::Reviewing, ApplicationStatus::Interview], true);
     }
 
     public function uniqueIds(): array

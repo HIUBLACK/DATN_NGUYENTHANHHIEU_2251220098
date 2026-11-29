@@ -3,15 +3,16 @@
 namespace Tests\Feature;
 
 use App\Enums\UserRole;
-use App\Jobs\SendApplicationReceipt;
+use App\Jobs\AIEvaluateApplicationJob;
 use App\Models\Application;
 use App\Models\Resume;
 use App\Models\User;
 use App\Services\CandidateApplicationService;
 use App\Services\RecruiterJobService;
+use Illuminate\Foundation\Testing\DatabaseTransactionsManager;
 use Illuminate\Http\UploadedFile;
-use Illuminate\Support\Facades\Bus;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Queue;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
@@ -27,6 +28,11 @@ class CandidateApplicationsTest extends AuthenticatedDemoTestCase
     protected function setUp(): void
     {
         parent::setUp();
+        $connection = DB::connection();
+        $manager = new DatabaseTransactionsManager([$connection->getName()]);
+        $this->app->instance('db.transactions', $manager);
+        $connection->setTransactionManager($manager);
+        $manager->begin($connection->getName(), 1);
         Storage::fake('local');
         Queue::fake();
     }
@@ -41,7 +47,8 @@ class CandidateApplicationsTest extends AuthenticatedDemoTestCase
     private function job()
     {
         $owner = new User;
-        $owner->forceFill(['name' => 'Recruiter', 'email' => Str::uuid().'@test.invalid', 'password' => 'Password123', 'role' => UserRole::Recruiter, 'status' => 'active'])->save();
+        $owner->forceFill(['name' => 'Recruiter', 'email' => Str::uuid().'@test.invalid', 'password' => 'Password123',
+            'role' => UserRole::Recruiter, 'status' => 'active', 'ai_evaluation_enabled' => false])->save();
         $this->companyFixture($owner->id);
         $job = app(RecruiterJobService::class)->create($owner, $this->completeInput());
         $this->publishFixture($job);
@@ -98,6 +105,9 @@ class CandidateApplicationsTest extends AuthenticatedDemoTestCase
         $resume = $this->upload();
         $job = $this->job();
         $this->get(route('jobs.show', $job->id))->assertOk()->assertSee('apply-real-modal');
+        Mail::shouldReceive('mailer')->andReturnSelf();
+        Mail::shouldReceive('send')->once()->andReturnNull();
+        app(\Illuminate\Notifications\ChannelManager::class)->forgetDrivers();
         $this->post(route('candidate.apply', $job->id), $this->input($job, $resume))->assertSessionHasNoErrors();
         $application = Application::firstOrFail();
         $revision = $resume->currentRevision()->first();
@@ -107,7 +117,7 @@ class CandidateApplicationsTest extends AuthenticatedDemoTestCase
         Storage::disk('local')->assertExists($application->resume_snapshot_path);
         $this->assertSame(1, $application->statusHistories()->count());
         $this->assertSame(1, auth()->user()->notifications()->count());
-        Queue::assertPushed(SendApplicationReceipt::class, 1);
+        Queue::assertNotPushed(AIEvaluateApplicationJob::class);
         $this->post(route('candidate.apply', $job->id), $this->input($job, $resume))->assertSessionHasErrors('application');
         $this->assertSame(1, Application::count());
         $this->get(route('candidate.application-detail', $application->public_id))->assertOk();
@@ -181,7 +191,9 @@ class CandidateApplicationsTest extends AuthenticatedDemoTestCase
         $this->assertSame($snapshot, Storage::disk('local')->get($application->resume_snapshot_path));
         $this->get(route('candidate.pdf', $resume->public_id))->assertNotFound();
         $this->get(route('candidate.snapshot', $application->public_id))->assertOk();
-        Bus::shouldReceive('dispatch')->once()->andThrow(new \RuntimeException('Queue unavailable'));
+        Mail::shouldReceive('mailer')->andReturnSelf();
+        Mail::shouldReceive('send')->once()->andThrow(new \RuntimeException('SMTP unavailable'));
+        app(\Illuminate\Notifications\ChannelManager::class)->forgetDrivers();
         $this->post(route('candidate.withdraw', $application->public_id))->assertSessionHasNoErrors();
         $this->assertSame('withdrawn', $application->fresh()->status->value);
         $this->assertSame(2, auth()->user()->notifications()->count());

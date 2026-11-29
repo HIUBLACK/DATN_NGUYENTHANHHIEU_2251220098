@@ -46,6 +46,7 @@ class RecruiterApplicationsTest extends AuthenticatedDemoTestCase
         $this->owner->forceFill([
             'name' => 'Recruiter owner', 'email' => Str::uuid().'@test.invalid',
             'password' => 'Password123', 'role' => 'recruiter', 'status' => 'active',
+            'ai_evaluation_enabled' => false,
         ])->save();
         $this->companyFixture($this->owner->id);
         $job = app(RecruiterJobService::class)->create($this->owner, $this->completeInput());

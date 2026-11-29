@@ -2,7 +2,6 @@
 
 namespace App\Policies;
 
-use App\Enums\ApplicationStatus;
 use App\Enums\CompanyStatus;
 use App\Enums\UserRole;
 use App\Enums\UserStatus;
@@ -42,13 +41,13 @@ class ApplicationPolicy
     public function withdraw(User $user, Application $application): bool
     {
         return $user->status === UserStatus::Active && $this->candidateOwns($user, $application)
-            && $this->isInProgress($application);
+            && $application->isInProgress();
     }
 
     public function changeStatus(User $user, Application $application): bool
     {
         return $user->status === UserStatus::Active && $this->recruiterOwns($user, $application)
-            && $this->isInProgress($application);
+            && $application->isInProgress();
     }
 
     private function candidateOwns(User $user, Application $application): bool
@@ -63,8 +62,4 @@ class ApplicationPolicy
             && $application->job->company->status === CompanyStatus::Active;
     }
 
-    private function isInProgress(Application $application): bool
-    {
-        return in_array($application->status, [ApplicationStatus::Applied, ApplicationStatus::Reviewing, ApplicationStatus::Interview], true);
-    }
 }

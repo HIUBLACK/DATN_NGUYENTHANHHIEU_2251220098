@@ -10,23 +10,7 @@
                     <p>{{ $application->candidate->email }} · {{ $application->candidate->candidateProfile?->phone ?: 'Chưa cung cấp số điện thoại' }}</p>
                     <p>Ứng tuyển: {{ $application->jobVersion->title }} · {{ \App\Support\DisplayDate::format($application->applied_at) }}</p>
                     <p>Lượt {{ $application->attempt_no }}/2 · Phiên bản tin V{{ $application->jobVersion->version_number }}</p>
-                    <div class="mb-3">
-                        <span class="badge-table {{ $statusTones[$application->status->value] }}">{{ $statusLabels[$application->status->value] }}</span>
-                    </div>
-                    <div class="recruiter-actions">
-                        @foreach ($nextStatuses as $status)
-                            <form method="post" action="{{ route('recruiter.application-status', $application->public_id) }}" data-application-confirm="Chuyển hồ sơ sang {{ $statusLabels[$status] }}?">
-                                @csrf
-                                <input type="hidden" name="status" value="{{ $status }}">
-                                <input type="hidden" name="expected_status" value="{{ $application->status->value }}">
-                                <input type="hidden" name="updated_at" value="{{ $application->updated_at->format('Y-m-d H:i:s.u') }}">
-                                <button type="submit" class="btn btn-outline-dark">{{ $statusLabels[$status] }}</button>
-                            </form>
-                        @endforeach
-                        @if (empty($nextStatuses))
-                            <span class="text-muted-green">Trạng thái kết thúc; không thể chuyển tiếp.</span>
-                        @endif
-                    </div>
+                    @include('employer.application-status-actions')
                     @if ($application->cover_letter)
                         <h3 class="h5 mt-4">Thư giới thiệu</h3>
                         <p class="recruiter-content-text">{{ $application->cover_letter }}</p>
@@ -47,17 +31,7 @@
                 </div>
             </div>
             <aside class="col-lg-4">
-                <div class="card p-4">
-                    <h2 class="h5 mb-4">Lịch sử xử lý</h2>
-                    <ol class="recruiter-timeline">
-                        @foreach ($application->statusHistories->sortBy('id') as $event)
-                            <li>
-                                <strong>{{ $statusLabels[$event->new_status->value] }}</strong>
-                                <p class="small mb-0">{{ \App\Support\DisplayDate::format($event->created_at) }} · {{ $event->actor->name }}</p>
-                            </li>
-                        @endforeach
-                    </ol>
-                </div>
+                @include('employer.application-status-history')
             </aside>
         </div>
     </div>

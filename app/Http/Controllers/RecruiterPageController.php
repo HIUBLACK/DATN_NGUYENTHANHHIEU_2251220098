@@ -3,8 +3,10 @@
 namespace App\Http\Controllers;
 
 use App\Notifications\RecruiterApplicationNotice;
+use App\Services\AIApplicationEvaluationService;
 use App\Services\RecruiterDashboardService;
 use App\Support\RecruiterCatalog;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
@@ -55,5 +57,20 @@ class RecruiterPageController extends Controller
         }
 
         return back()->with('job_notice', 'Đã đánh dấu thông báo đã đọc.');
+    }
+
+    public function updateScreening(Request $request, AIApplicationEvaluationService $evaluation): RedirectResponse
+    {
+        $data = $request->validate([
+            'ai_evaluation_enabled' => ['required', 'boolean'],
+            'ai_screening_enabled' => ['required', 'boolean'],
+            'ai_screening_threshold' => ['required', 'integer', 'between:0,100'],
+        ]);
+        $evaluation->updateSettings(
+            $request->user(), (bool) $data['ai_evaluation_enabled'],
+            (bool) $data['ai_screening_enabled'], (int) $data['ai_screening_threshold']
+        );
+
+        return redirect()->route('recruiter.settings-support')->with('job_notice', 'Đã lưu cấu hình sàng lọc AI.');
     }
 }

@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Enums\ApplicationStatus;
 use App\Models\Application;
 use App\Models\ApplicationNote;
 use App\Models\ApplicationStatusHistory;
@@ -45,21 +46,51 @@ class RecruiterApplicationService
                 || ! in_array($input['status'], self::TRANSITIONS[$oldStatus], true)) {
                 throw ValidationException::withMessages(['status' => 'Trạng thái đã thay đổi hoặc thao tác không hợp lệ. Hãy tải lại hồ sơ.']);
             }
-            $application->status = $input['status'];
-            $application->save();
-            $history = new ApplicationStatusHistory;
-            $history->forceFill([
-                'application_id' => $application->id,
-                'actor_id' => $actor->id,
-                'old_status' => $oldStatus,
-                'new_status' => $input['status'],
-            ])->save();
-
-            $receipt = new ApplicationReceipt($application->public_id, $application->jobVersion->title, $input['status'], $application->job->company->name);
-            DB::afterCommit(function () use ($application, $receipt) {
-                $this->notifyCandidate($application, $receipt);
-            });
+            $this->recordStatus($actor, $application, $input['status']);
         });
+    }
+
+    /**
+     * Lưu điểm và quyết định trong một transaction. Recruiter hoặc Candidate đã xử lý đơn thì giữ kết quả của họ.
+     */
+    public function completeScreening(User $actor, string $publicId, float $score, callable $persistEvaluation): bool
+    {
+        return DB::transaction(function () use ($actor, $publicId, $score, $persistEvaluation) {
+            $application = $this->lockOwned($actor, $publicId);
+            $owner = User::lockForUpdate()->findOrFail($actor->id);
+            Gate::forUser($owner)->authorize('viewNotes', $application);
+            if (! $owner->ai_evaluation_enabled || ! $persistEvaluation($application)) {
+                return false;
+            }
+            if ($owner->ai_screening_enabled && $application->ai_screening_enrolled
+                && $application->status === ApplicationStatus::Applied
+                && $score <= $owner->ai_screening_threshold
+                && Gate::forUser($owner)->allows('changeStatus', $application)) {
+                $note = sprintf('AI tự động từ chối theo cấu hình của nhà tuyển dụng. Điểm %.2f/100, ngưỡng %d/100.',
+                    $score, $owner->ai_screening_threshold);
+                $this->recordStatus($owner, $application, 'rejected', $note);
+            }
+
+            return true;
+        });
+    }
+
+    private function recordStatus(User $actor, Application $application, string $status, ?string $note = null): void
+    {
+        $oldStatus = $application->status->value;
+        $application->status = $status;
+        $application->save();
+        $history = new ApplicationStatusHistory;
+        $history->forceFill([
+            'application_id' => $application->id,
+            'actor_id' => $actor->id,
+            'old_status' => $oldStatus,
+            'new_status' => $status,
+            'note' => $note,
+        ])->save();
+
+        $receipt = new ApplicationReceipt($application->public_id, $application->jobVersion->title, $status, $application->job->company->name);
+        DB::afterCommit(fn () => $this->notifyCandidate($application, $receipt));
     }
 
     public function saveNote(User $actor, string $publicId, array $input): void

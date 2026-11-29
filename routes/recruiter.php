@@ -9,11 +9,17 @@ use Illuminate\Support\Facades\Route;
 $recruiterPages = [
     '' => ['dashboard', 'Tổng quan tuyển dụng', 'dashboard'],
     '/thong-bao' => ['notifications', 'Thông báo tuyển dụng', 'notifications'],
-    '/tai-khoan' => ['account', 'Tài khoản nhà tuyển dụng', 'account'],
+    '/tai-khoan' => ['account', 'Cài đặt', 'account'],
 ];
+
+Route::get('/nha-tuyen-dung/quan-ly/cai-dat/ho-tro', [RecruiterPageController::class, 'show'])
+    ->defaults('page', 'account')->defaults('title', 'Cài đặt')->defaults('section', 'account')
+    ->name('recruiter.settings-support');
 
 Route::post('/nha-tuyen-dung/quan-ly/thong-bao/{id}/da-doc', [RecruiterPageController::class, 'readNotification'])
     ->where('id', 'all|[a-fA-F0-9-]{36}')->name('recruiter.notification-read');
+Route::patch('/nha-tuyen-dung/quan-ly/tai-khoan/sang-loc-ai', [RecruiterPageController::class, 'updateScreening'])
+    ->middleware('throttle:15,1')->name('recruiter.screening-update');
 
 Route::get('/nha-tuyen-dung/quan-ly/ho-so', [RecruiterApplicationController::class, 'index'])->name('recruiter.applications');
 Route::get('/nha-tuyen-dung/quan-ly/ho-so/chi-tiet', [RecruiterApplicationController::class, 'show'])->name('recruiter.application-detail');

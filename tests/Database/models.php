@@ -65,6 +65,18 @@ try {
         }
         $migrationOptions['--path'] = array_values(array_filter(glob('database/migrations/*.php'), fn ($path) => $path !== $catalogMigration));
     }
+    $screeningMigration = 'database/migrations/2026_11_29_120000_add_ai_screening_settings.php';
+    $pendingScreening = ! $original->table('migrations')->where('migration', basename($screeningMigration, '.php'))->exists();
+    if ($pendingScreening) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$screeningMigration]));
+    }
+    $evaluationMigration = 'database/migrations/2026_11_29_130000_add_ai_evaluation_enabled_to_users.php';
+    $pendingEvaluation = ! $original->table('migrations')->where('migration', basename($evaluationMigration, '.php'))->exists();
+    if ($pendingEvaluation) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$evaluationMigration]));
+    }
     if (Artisan::call('migrate', $migrationOptions) !== 0) {
         throw new RuntimeException('Cannot prepare model test schema.');
     }
@@ -118,6 +130,12 @@ try {
     if (schemaDefinitions($testConnection) !== $before) {
         throw new RuntimeException('Live schema differs from migrations; report drift before testing models.');
     }
+    if ($pendingScreening && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$screeningMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply screening migration on isolated database.');
+    }
+    if ($pendingEvaluation && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$evaluationMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply evaluation settings migration on isolated database.');
+    }
     if ($pendingAddress && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$addressMigration], '--force' => true]) !== 0) {
         throw new RuntimeException('Cannot apply address migration on isolated database.');
     }
@@ -154,6 +172,9 @@ try {
     }
     if (in_array('--evaluation', $argv, true)) {
         $testArguments = ['--filter', 'AIApplicationEvaluationTest|RecruiterApplicationsTest|AIMatchingTest|AIRecommendationTest|ResumeAnalysisTest'];
+    }
+    if (in_array('--screening', $argv, true)) {
+        $testArguments = ['--filter', 'AIApplicationEvaluationTest|RecruiterApplicationsTest|CandidateApplicationsTest|RecruiterPageTest|PoliciesTest'];
     }
     if (in_array('--cv-ocr', $argv, true)) {
         $testArguments = ['--filter', 'ResumeAnalysisTest|AIMatchingTest|AIApplicationEvaluationTest'];

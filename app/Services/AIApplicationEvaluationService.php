@@ -6,6 +6,8 @@ use App\Jobs\AIEvaluateApplicationJob;
 use App\Models\Application;
 use App\Models\ApplicationAiEvaluation;
 use App\Models\User;
+use App\Enums\UserRole;
+use App\Enums\UserStatus;
 use App\Support\JobCatalog;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Database\Eloquent\Builder;
@@ -28,33 +30,84 @@ class AIApplicationEvaluationService
         private AIOllamaService $ollama
     ) {}
 
-    /** Chỉ Recruiter sở hữu được yêu cầu; không phụ thuộc trạng thái tuyển dụng cuối cùng. */
-    public function request(User $actor, string $publicId): ApplicationAiEvaluation
+    private const DISABLED_MESSAGE = 'Nhà tuyển dụng đã tắt AI chấm điểm hồ sơ.';
+
+    /** Khóa cùng tài khoản với worker để việc tắt và lưu kết quả có thứ tự nhất quán. */
+    public function updateSettings(User $actor, bool $enabled, bool $screening, int $threshold): void
+    {
+        DB::transaction(function () use ($actor, $enabled, $screening, $threshold) {
+            $owner = User::lockForUpdate()->findOrFail($actor->id);
+            abort_unless($owner->role === UserRole::Recruiter && $owner->status === UserStatus::Active, 403);
+            $owner->forceFill([
+                'ai_evaluation_enabled' => $enabled,
+                'ai_screening_enabled' => $enabled && $screening,
+                'ai_screening_threshold' => $threshold,
+            ])->save();
+            if (! $enabled) {
+                // Hủy token để tiến trình OCR/Ollama đang chạy không thể ghi sau khi bật lại.
+                $this->stopPendingEvaluations(ApplicationAiEvaluation::query()
+                    ->whereHas('application.job.company', fn (Builder $company) => $company->where('recruiter_id', $owner->id)));
+            }
+        });
+    }
+
+    private function stopPendingEvaluations(Builder $query): void
+    {
+        $query->whereIn('evaluation_status', ['pending', 'processing'])->update([
+            'evaluation_status' => 'failed', 'processing_token' => null,
+            'error_code' => 'evaluation_disabled', 'error_message' => self::DISABLED_MESSAGE,
+            'lease_expires_at' => null, 'next_retry_at' => null,
+        ]);
+    }
+
+    private function canRequest(User $actor, Application $application, bool $automatic): bool
+    {
+        if (! $actor->ai_evaluation_enabled) {
+            if ($automatic) {
+                return false;
+            }
+            throw ValidationException::withMessages(['ai' => self::DISABLED_MESSAGE]);
+        }
+
+        return ! $automatic || $application->isInProgress();
+    }
+
+    /** Chỉ tự động đánh giá hồ sơ được ghi nhận lúc nộp và còn trong quy trình xử lý. */
+    public function request(User $actor, string $publicId, bool $automatic = false): ?ApplicationAiEvaluation
     {
         $application = app(RecruiterApplicationService::class)->owned($actor)->where('public_id', $publicId)->firstOrFail();
         Gate::forUser($actor)->authorize('viewNotes', $application);
         Gate::forUser($actor)->authorize('viewSnapshot', $application);
+        if (! $this->canRequest($actor, $application, $automatic)) {
+            return null;
+        }
         try {
             $digest = $this->digest();
         } catch (Throwable) {
             throw ValidationException::withMessages(['ai' => 'Dịch vụ AI chưa sẵn sàng. Hãy thử lại sau.']);
         }
 
-        return DB::transaction(function () use ($actor, $application, $digest) {
+        return DB::transaction(function () use ($actor, $application, $digest, $automatic) {
+            // Auto screening khóa tài khoản trước đơn để đọc công tắc mới nhất, cùng thứ tự với xử lý hồ sơ.
+            $currentActor = User::lockForUpdate()->findOrFail($actor->id);
             $application = Application::lockForUpdate()->findOrFail($application->id);
-            Gate::forUser($actor->fresh())->authorize('viewNotes', $application);
+            Gate::forUser($currentActor)->authorize('viewNotes', $application);
+            if (! $this->canRequest($currentActor, $application, $automatic)) {
+                return null;
+            }
             $identity = $this->identity($application, $digest);
             $evaluation = $application->aiEvaluations()->where('model_version', $identity)
                 ->where('job_version_id', $application->job_version_id)
                 ->where('formula_version', config('ai.matching.formula_version'))->lockForUpdate()->first();
-            if ($evaluation) {
+            if ($evaluation && $evaluation->error_code !== 'evaluation_disabled') {
                 if ($evaluation->evaluation_status->value === 'completed'
                     || $evaluation->evaluation_status->value === 'pending'
                     || $evaluation->lease_expires_at?->isFuture()
                     || $evaluation->updated_at->gt(now()->subMinute())) {
                     return $evaluation;
                 }
-            } else {
+            }
+            if (! $evaluation) {
                 $evaluation = new ApplicationAiEvaluation;
                 $evaluation->forceFill([
                     'application_id' => $application->id, 'job_id' => $application->job_id,
@@ -68,9 +121,9 @@ class AIApplicationEvaluationService
                 'attempt_count' => 0, 'error_code' => null, 'error_message' => null,
                 'started_at' => null, 'lease_expires_at' => null, 'next_retry_at' => null,
             ])->save();
-            DB::afterCommit(function () use ($evaluation, $actor) {
+            DB::afterCommit(function () use ($evaluation, $actor, $automatic) {
                 try {
-                    AIEvaluateApplicationJob::dispatch($evaluation->id, $evaluation->processing_token, $actor->id);
+                    AIEvaluateApplicationJob::dispatch($evaluation->id, $evaluation->processing_token, $actor->id, $automatic);
                 } catch (Throwable) {
                     // Queue lỗi sau commit: giữ hồ sơ, cho phép yêu cầu lại; không để pending vô hạn.
                     $this->queueFailed($evaluation->id, $evaluation->processing_token);
@@ -82,10 +135,16 @@ class AIApplicationEvaluationService
     }
 
     /** Định danh <=100 ký tự chứa hash của model, thuật toán và nguồn lịch sử; không dùng CV chính. */
-    private function identity(Application $application, string $digest): string
+    private function identity(Application $application, string $digest, bool $lockSources = false): string
     {
-        $version = $application->jobVersionQuery()->with('skillRequirements')->firstOrFail();
-        $revision = $application->resumeRevisionQuery()->first();
+        $versionQuery = $application->jobVersionQuery()->with('skillRequirements');
+        $revisionQuery = $application->resumeRevisionQuery();
+        if ($lockSources) {
+            $versionQuery->lockForUpdate();
+            $revisionQuery->lockForUpdate();
+        }
+        $version = $versionQuery->firstOrFail();
+        $revision = $revisionQuery->first();
 
         return 'application-v1:'.hash('sha256', json_encode([
             $application->candidate_id, $application->resume_id, $application->resume_revision,
@@ -133,6 +192,8 @@ class AIApplicationEvaluationService
     /** Hiển thị chỉ kiểm tra metadata, không gọi Qwen/embedding; unavailable là trạng thái UI, không thêm enum DB. */
     public function summaries(User $actor, iterable $applications, bool $storedOnly = false): array
     {
+        $enabled = $actor->ai_evaluation_enabled;
+        $storedOnly = $storedOnly || ! $enabled;
         $applications = collect($applications instanceof AbstractPaginator
             ? $applications->items() : $applications);
         $latest = ApplicationAiEvaluation::whereIn('id', ApplicationAiEvaluation::query()
@@ -153,7 +214,10 @@ class AIApplicationEvaluationService
                 $evaluation = $current ?? $evaluation;
             }
             $state = $evaluation?->evaluation_status->value ?? 'not_evaluated';
-            if ($evaluation && $storedOnly) {
+            if ((! $enabled && (! $evaluation || in_array($state, ['pending', 'processing'], true)))
+                || $evaluation?->error_code === 'evaluation_disabled') {
+                $state = 'disabled';
+            } elseif ($evaluation && $storedOnly) {
                 $state = $this->storedState($application, $evaluation, $state);
             } elseif ($evaluation && $digest === null) {
                 $state = 'unavailable';
@@ -166,17 +230,33 @@ class AIApplicationEvaluationService
                 'not_evaluated' => 'Chưa đánh giá', 'pending' => 'Chờ đánh giá', 'processing' => 'Đang đánh giá',
                 'completed' => 'Đã đánh giá', 'failed' => 'Đánh giá thất bại',
                 'stale' => 'Kết quả cũ, cần đánh giá lại', 'unavailable' => 'AI tạm thời chưa sẵn sàng',
+                'disabled' => 'Đã dừng chấm điểm AI',
             ];
             $results[$application->id] = [
                 'state' => $state, 'label' => $labels[$state],
                 'result' => $state === 'completed' ? $evaluation : null,
-                'message' => $state === 'failed' && $evaluation->error_code === 'historical_job_analysis_missing'
-                    ? 'Phiên bản tin lúc ứng tuyển chưa có phân tích AI hợp lệ. Cần hoàn tất phân tích phiên bản đó trước.'
-                    : null,
+                'message' => match (true) {
+                    $state === 'disabled' => $enabled
+                        ? 'Lượt đánh giá đã dừng khi cài đặt AI bị tắt. Bạn có thể yêu cầu đánh giá lại.'
+                        : self::DISABLED_MESSAGE,
+                    $state === 'failed' && $evaluation->error_code === 'historical_job_analysis_missing'
+                        => 'Phiên bản tin lúc ứng tuyển chưa có phân tích AI hợp lệ. Cần hoàn tất phân tích phiên bản đó trước.',
+                    default => null,
+                },
+                'evaluation_enabled' => $enabled,
+                'screening_threshold' => $this->screeningApplies($actor, $application)
+                    ? $actor->ai_screening_threshold : null,
             ];
         }
 
         return $results;
+    }
+
+    /** Tính theo cài đặt hiện hành, không gắn nhãn cho đơn cũ hay hồ sơ đã kết thúc. */
+    private function screeningApplies(User $actor, Application $application): bool
+    {
+        return $actor->ai_evaluation_enabled && $actor->ai_screening_enabled
+            && $application->ai_screening_enrolled && $application->isInProgress();
     }
 
     /** Polling kiểm chứng dấu vân tay bằng digest đã lưu trong kết quả hoàn tất. */
@@ -217,12 +297,18 @@ class AIApplicationEvaluationService
         return $path;
     }
 
-    public function process(int $id, string $token, int $actorId): string
+    public function process(int $id, string $token, int $actorId, bool $automatic = false): string
     {
-        $evaluation = DB::transaction(function () use ($id, $token) {
+        $evaluation = DB::transaction(function () use ($id, $token, $actorId) {
+            $owner = User::lockForUpdate()->findOrFail($actorId);
             $evaluation = ApplicationAiEvaluation::lockForUpdate()->find($id);
             if (! $evaluation || $evaluation->processing_token !== $token
                 || in_array($evaluation->evaluation_status->value, ['completed', 'failed'])) {
+                return null;
+            }
+            if (! $owner->ai_evaluation_enabled) {
+                $this->stopPendingEvaluations(ApplicationAiEvaluation::whereKey($id)->where('processing_token', $token));
+
                 return null;
             }
             if ($evaluation->lease_expires_at?->isFuture()) {
@@ -298,17 +384,33 @@ class AIApplicationEvaluationService
             $explanation = implode("\n", $scores['reasons'])."\n60% ngữ nghĩa + 40% kỹ năng; không phải xác suất trúng tuyển."
                 ."\nCV snapshot revision ".$application->resume_revision.'; JobVersion '.$version->id
                 .'; '.$semantic['model_version'];
-            $saved = ApplicationAiEvaluation::whereKey($id)->where('processing_token', $token)->where('evaluation_status', 'processing')
-                ->update([
-                    'evaluation_status' => 'completed', 'score' => $score, 'semantic_score' => $semantic['semantic_score'],
-                    'skill_score' => $scores['skill_score'],
-                    'matched_skills' => json_encode($scores['matched_skills'], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR),
-                    'missing_skills' => json_encode($scores['missing_skills'], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR),
-                    'explanation' => $explanation, 'evaluated_at' => now(), 'lease_expires_at' => null,
-                    'next_retry_at' => null, 'error_code' => null,
-                ]);
+            $result = [
+                'evaluation_status' => 'completed', 'score' => $score, 'semantic_score' => $semantic['semantic_score'],
+                'skill_score' => $scores['skill_score'],
+                'matched_skills' => json_encode($scores['matched_skills'], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR),
+                'missing_skills' => json_encode($scores['missing_skills'], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR),
+                'explanation' => $explanation, 'evaluated_at' => now(), 'lease_expires_at' => null,
+                'next_retry_at' => null, 'error_code' => null,
+            ];
+            $save = fn () => ApplicationAiEvaluation::whereKey($id)->where('processing_token', $token)
+                ->where('evaluation_status', 'processing')->update($result) === 1;
+            $saved = $automatic && $score !== null
+                ? app(RecruiterApplicationService::class)->completeScreening(
+                    $actor, $application->public_id, $score,
+                    function (Application $locked) use ($save, $evaluation, $digest): bool {
+                        // Đối chiếu lại nguồn sau khi khóa hồ sơ. Token bảo vệ lượt đánh giá trước ghi đè.
+                        if ($this->identity($locked, $digest, lockSources: true) !== $evaluation->model_version) {
+                            throw new RuntimeException('stale_inputs');
+                        }
 
-            return $saved === 1 ? 'completed' : 'obsolete';
+                        return $save();
+                    }
+                )
+                : DB::transaction(function () use ($actorId, $save) {
+                    return User::lockForUpdate()->findOrFail($actorId)->ai_evaluation_enabled && $save();
+                });
+
+            return $saved ? 'completed' : 'obsolete';
         } catch (Throwable $exception) {
             $permanent = ['stale_inputs', 'invalid_application_snapshot', 'invalid_private_pdf', 'pdf_hash_mismatch',
                 'no_extractable_text', 'historical_job_analysis_missing', 'invalid_skill_catalog',

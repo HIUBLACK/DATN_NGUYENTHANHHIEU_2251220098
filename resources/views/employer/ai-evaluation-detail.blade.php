@@ -11,6 +11,7 @@
         <span class="badge-table {{ $ai['state'] === 'completed' ? 'success' : 'pending' }}">{{ $ai['label'] }}</span>
     </div>
     <p class="alert alert-light border">Điểm AI là mức độ phù hợp tham khảo, không phải xác suất trúng tuyển. Quyết định tuyển dụng thuộc về nhà tuyển dụng.</p>
+    @include('employer.ai-screening-indicator')
     @if ($ai['result'])
         <div class="row g-3 mb-3">
             <div class="col-md-4">
@@ -35,7 +36,7 @@
     @if (! in_array($ai['state'], ['completed', 'pending', 'processing']))
         <form method="post" data-ai-action action="{{ route('recruiter.application-evaluate', $application->public_id) }}" class="mb-3">
             @csrf
-            <button type="submit" class="btn btn-primary">
+            <button type="submit" class="btn btn-primary" @disabled(! $ai['evaluation_enabled'])>
                 <i class="bi bi-stars me-1" aria-hidden="true"></i>
                 {{ $ai['state'] === 'not_evaluated' ? 'Yêu cầu đánh giá AI' : 'Thử đánh giá lại' }}
             </button>

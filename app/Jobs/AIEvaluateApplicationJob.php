@@ -19,8 +19,11 @@ class AIEvaluateApplicationJob implements ShouldQueue
 
     public bool $failOnTimeout = true;
 
-    public function __construct(public int $evaluationId, public string $token, public int $actorId)
+    public bool $automatic = false;
+
+    public function __construct(public int $evaluationId, public string $token, public int $actorId, bool $automatic = false)
     {
+        $this->automatic = $automatic;
         $this->onConnection('ai')->onQueue('ai')->afterCommit();
     }
 
@@ -39,7 +42,7 @@ class AIEvaluateApplicationJob implements ShouldQueue
             return;
         }
         try {
-            $outcome = $service->process($this->evaluationId, $this->token, $this->actorId);
+            $outcome = $service->process($this->evaluationId, $this->token, $this->actorId, $this->automatic);
             if ($outcome === 'failed') {
                 $this->fail(new RuntimeException('Application AI evaluation failed.'));
             }
