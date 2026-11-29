@@ -124,6 +124,19 @@ class RecruiterJobController extends Controller
         return redirect()->route('recruiter.job-detail', $job)->with('job_notice', 'Đã gửi phiên bản chờ Admin kiểm duyệt.');
     }
 
+    public function analysisStatus(int $job, int $version)
+    {
+        $record = Job::with('company')->findOrFail($job);
+        Gate::authorize('viewManagement', $record);
+        $requested = $record->versions()->findOrFail($version);
+        $latest = $this->jobs->latest($record);
+        $state = $latest->id === $requested->id ? $requested->ai_analysis_status : 'stale';
+        $html = view('employer.job-ai-status', ['version' => $requested, 'state' => $state])->render();
+
+        return response()->json(['fragments' => ['job-ai-'.$requested->id => $html]])
+            ->header('Cache-Control', 'private, no-store');
+    }
+
     public function transition(Request $request, int $job, string $action): RedirectResponse
     {
         $this->jobs->transition($request->user(), $job, $action);

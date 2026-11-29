@@ -5,6 +5,9 @@
         <h2 class="h4">{{ $version->title }}</h2>
         <p>{{ App\Support\JobInput::STATUSES[$job->status->value] }} · Phiên bản {{ $version->version_number }} · {{ App\Support\JobInput::REVIEWS[$version->review_status->value] }}</p>
         <p>Bản công khai: {{ $job->publishedVersion?->version_number ?? 'Chưa có' }}. Đây là bản xem trước riêng của bạn.</p>
+        @if ($version->ai_analysis_status)
+            @include('employer.job-ai-status', ['state' => $version->ai_analysis_status])
+        @endif
         <div class="d-flex flex-wrap gap-2">
             @can('update', $job)
                 <a href="{{ route('recruiter.job-edit', $job->id) }}" class="btn btn-outline-primary">Chỉnh sửa</a>

@@ -950,3 +950,36 @@
 [2026-11-29 04:47:39] testing.INFO: CV analysis not executed. {"revision_id":43,"outcome":"failed"} 
 [2026-11-29 04:47:39] testing.WARNING: CV analysis attempt failed. {"revision_id":44,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
 [2026-11-29 04:47:39] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"pdf","error_code":"no_extractable_text","attempt":1} 
+[2026-11-29 05:49:36] testing.WARNING: Recommendation processing failed. {"run_id":3,"job_version_id":22,"error_code":"embedding_request_failed","exception_class":"RuntimeException"} 
+[2026-11-29 05:49:44] testing.WARNING: Application status email delivery failed. {"application_id":13} 
+[2026-11-29 05:49:46] testing.INFO: CV analysis not executed. {"revision_id":38,"outcome":"completed"} 
+[2026-11-29 05:49:47] testing.WARNING: CV analysis attempt failed. {"revision_id":44,"stage":"pdf","error_code":"ocr_timeout","attempt":1} 
+[2026-11-29 05:49:47] testing.INFO: CV analysis not executed. {"revision_id":44,"outcome":"failed"} 
+[2026-11-29 05:49:48] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 05:49:48] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":2} 
+[2026-11-29 05:49:48] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":3} 
+[2026-11-29 05:49:48] testing.INFO: CV analysis not executed. {"revision_id":46,"outcome":"failed"} 
+[2026-11-29 05:49:49] testing.WARNING: CV analysis attempt failed. {"revision_id":47,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 05:49:49] testing.WARNING: CV analysis attempt failed. {"revision_id":49,"stage":"pdf","error_code":"no_extractable_text","attempt":1} 
+[2026-11-29 05:51:16] testing.WARNING: Recommendation processing failed. {"run_id":3,"job_version_id":22,"error_code":"embedding_request_failed","exception_class":"RuntimeException"} 
+[2026-11-29 05:51:23] testing.WARNING: Application status email delivery failed. {"application_id":13} 
+[2026-11-29 05:51:24] testing.INFO: CV analysis not executed. {"revision_id":38,"outcome":"completed"} 
+[2026-11-29 05:51:26] testing.WARNING: CV analysis attempt failed. {"revision_id":44,"stage":"pdf","error_code":"ocr_timeout","attempt":1} 
+[2026-11-29 05:51:26] testing.INFO: CV analysis not executed. {"revision_id":44,"outcome":"failed"} 
+[2026-11-29 05:51:27] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 05:51:27] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":2} 
+[2026-11-29 05:51:27] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":3} 
+[2026-11-29 05:51:27] testing.INFO: CV analysis not executed. {"revision_id":46,"outcome":"failed"} 
+[2026-11-29 05:51:27] testing.WARNING: CV analysis attempt failed. {"revision_id":47,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 05:51:27] testing.WARNING: CV analysis attempt failed. {"revision_id":49,"stage":"pdf","error_code":"no_extractable_text","attempt":1} 
+[2026-11-29 05:53:40] testing.WARNING: Recommendation processing failed. {"run_id":3,"job_version_id":22,"error_code":"embedding_request_failed","exception_class":"RuntimeException"} 
+[2026-11-29 05:53:47] testing.WARNING: Application status email delivery failed. {"application_id":13} 
+[2026-11-29 05:53:49] testing.INFO: CV analysis not executed. {"revision_id":38,"outcome":"completed"} 
+[2026-11-29 05:53:50] testing.WARNING: CV analysis attempt failed. {"revision_id":44,"stage":"pdf","error_code":"ocr_timeout","attempt":1} 
+[2026-11-29 05:53:50] testing.INFO: CV analysis not executed. {"revision_id":44,"outcome":"failed"} 
+[2026-11-29 05:53:51] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 05:53:51] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":2} 
+[2026-11-29 05:53:51] testing.WARNING: CV analysis attempt failed. {"revision_id":46,"stage":"ollama","error_code":"ollama_response_failed","attempt":3} 
+[2026-11-29 05:53:51] testing.INFO: CV analysis not executed. {"revision_id":46,"outcome":"failed"} 
+[2026-11-29 05:53:51] testing.WARNING: CV analysis attempt failed. {"revision_id":47,"stage":"ollama","error_code":"ollama_response_failed","attempt":1} 
+[2026-11-29 05:53:52] testing.WARNING: CV analysis attempt failed. {"revision_id":49,"stage":"pdf","error_code":"no_extractable_text","attempt":1} 

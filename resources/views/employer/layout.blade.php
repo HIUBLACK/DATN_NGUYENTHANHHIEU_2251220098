@@ -70,6 +70,9 @@
         @if ($realApplications ?? false)
             <script src="{{ asset('recruiter/js/application-actions.js') }}"></script>
         @endif
+        @if (in_array($page, ['applications', 'application-detail', 'job-detail'], true))
+            <script src="{{ asset('js/ai-status.js') }}" defer></script>
+        @endif
         @if ($page === 'job-form')
             <script src="{{ asset('recruiter/js/job-review.js') }}"></script>
         @endif

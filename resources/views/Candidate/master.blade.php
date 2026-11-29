@@ -81,6 +81,9 @@
         <script src="{{ asset('jobboard/js/custom.js') }}"></script>
         <script src="{{ asset('jobboard/js/candidate.js') }}"></script>
         <script src="{{ asset('jobboard/js/application-submit.js') }}"></script>
+        @if (in_array($page ?? '', ['recommendations', 'resumes'], true))
+            <script src="{{ asset('js/ai-status.js') }}" defer></script>
+        @endif
         <script src="{{ asset('js/auth-session.js') }}" data-logout-url="{{ route('logout') }}"></script>
         <script type="application/json" id="job-menu-data">{!! Illuminate\Support\Js::encode(['categories' => $jobCategories, 'occupations' => $occupationOptions, 'specialties' => $specialtyOptions, 'filters' => $filterOptions, 'url' => route('jobs')]) !!}</script>
         <script src="{{ asset('jobboard/js/job-menu.js') }}"></script>

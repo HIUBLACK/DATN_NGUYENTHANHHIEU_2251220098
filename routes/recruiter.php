@@ -17,6 +17,10 @@ Route::post('/nha-tuyen-dung/quan-ly/thong-bao/{id}/da-doc', [RecruiterPageContr
 
 Route::get('/nha-tuyen-dung/quan-ly/ho-so', [RecruiterApplicationController::class, 'index'])->name('recruiter.applications');
 Route::get('/nha-tuyen-dung/quan-ly/ho-so/chi-tiet', [RecruiterApplicationController::class, 'show'])->name('recruiter.application-detail');
+Route::get('/nha-tuyen-dung/quan-ly/ho-so/trang-thai-ai', [RecruiterApplicationController::class, 'evaluationStatus'])
+    ->middleware('throttle:60,1')->name('recruiter.evaluations-status');
+Route::get('/nha-tuyen-dung/quan-ly/ho-so/{id}/trang-thai-ai', [RecruiterApplicationController::class, 'evaluationStatus'])
+    ->whereUuid('id')->middleware('throttle:60,1')->name('recruiter.evaluation-status');
 Route::post('/nha-tuyen-dung/quan-ly/ho-so/{id}/danh-gia-ai', [RecruiterApplicationController::class, 'evaluate'])
     ->whereUuid('id')->middleware('throttle:10,1')->block()->name('recruiter.application-evaluate');
 Route::get('/nha-tuyen-dung/quan-ly/ho-so/{id}/pdf', [RecruiterApplicationController::class, 'snapshot'])->whereUuid('id')->name('recruiter.application-pdf');
@@ -52,6 +56,8 @@ Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung', [RecruiterJobController::cl
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/tao', [RecruiterJobController::class, 'create'])->block()->name('recruiter.job-create');
 Route::post('/nha-tuyen-dung/quan-ly/tin-tuyen-dung', [RecruiterJobController::class, 'store'])->middleware('throttle:20,1')->block()->name('recruiter.job-store');
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}', [RecruiterJobController::class, 'show'])->whereNumber('job')->name('recruiter.job-detail');
+Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}/phien-ban/{version}/trang-thai-ai', [RecruiterJobController::class, 'analysisStatus'])
+    ->whereNumber(['job', 'version'])->middleware('throttle:60,1')->name('recruiter.job-ai-status');
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}/chinh-sua', [RecruiterJobController::class, 'edit'])->whereNumber('job')->name('recruiter.job-edit');
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}/xem-truoc', [RecruiterJobController::class, 'show'])->whereNumber('job')->name('recruiter.job-preview');
 Route::put('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}', [RecruiterJobController::class, 'update'])->whereNumber('job')->middleware('throttle:30,1')->block()->name('recruiter.job-update');

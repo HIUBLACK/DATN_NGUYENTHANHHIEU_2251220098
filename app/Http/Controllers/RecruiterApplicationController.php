@@ -77,11 +77,36 @@ class RecruiterApplicationController extends Controller
     public function evaluate(Request $request, string $id)
     {
         $evaluation = $this->evaluations->request($request->user(), $id);
+        if ($request->expectsJson()) {
+            return $this->evaluationStatus($request, $id);
+        }
         $message = $evaluation->evaluation_status->value === 'completed'
             ? 'Đánh giá đã hoàn thành. Bạn có thể xem kết quả bên dưới.'
-            : 'Đã ghi nhận yêu cầu đánh giá AI. Hãy tải lại trang sau khi Queue xử lý.';
+            : 'Đã ghi nhận yêu cầu đánh giá AI. Kết quả sẽ tự cập nhật.';
 
         return redirect()->route('recruiter.application-detail', ['id' => $id])->with('job_notice', $message);
+    }
+
+    /** Chỉ đọc các hồ sơ thuộc doanh nghiệp của Recruiter và trả vùng AI đang hiển thị. */
+    public function evaluationStatus(Request $request, ?string $id = null)
+    {
+        $ids = $id ? [$id] : $request->validate([
+            'ids' => ['required', 'array', 'min:1', 'max:15'],
+            'ids.*' => ['required', 'uuid', 'distinct'],
+        ])['ids'];
+        $applications = $this->applications->owned($request->user())
+            ->whereIn('public_id', $ids)->with(['candidate', 'job.company', 'jobVersion'])->get();
+        abort_unless($applications->count() === count($ids), 404);
+        $summaries = $this->evaluations->summaries($request->user(), $applications, storedOnly: true);
+        $fragments = [];
+        foreach ($applications as $application) {
+            $fragments['evaluation-'.$application->public_id] = view(
+                $id ? 'employer.ai-evaluation-detail' : 'employer.ai-evaluation-cell',
+                ['application' => $application, 'ai' => $summaries[$application->id]]
+            )->render();
+        }
+
+        return response()->json(compact('fragments'))->header('Cache-Control', 'private, no-store');
     }
 
     public function transition(RecruiterApplicationRequest $request, string $id)

@@ -144,11 +144,7 @@ class CandidatePageController extends Controller
         }
 
         if ($page === 'resumes') {
-            $data['resumes'] = Resume::forCandidate(auth()->id())->orderByDesc('is_primary')->latest('id')->get();
-            // Lấy chung kết quả revision hiện tại của CV thuộc người đăng nhập, tránh truy vấn từng CV.
-            $data['analyses'] = ResumeRevision::whereIn('resume_id', $data['resumes']->modelKeys())
-                ->whereHas('resume', fn ($query) => $query->whereColumn('resumes.current_revision', 'resume_revisions.revision'))
-                ->get()->keyBy('resume_id');
+            $data += $this->resumeAnalysisData($request->user()->id);
         }
         if ($page === 'applications') {
             $data['applications'] = Application::with(['jobVersion', 'job.company'])->where('candidate_id', auth()->id())->latest('id')->paginate(10);
@@ -181,11 +177,71 @@ class CandidatePageController extends Controller
         return view('Candidate.ca_pages.'.$page, $data);
     }
 
-    public function refreshRecommendations(Request $request): \Illuminate\Http\RedirectResponse
+    private function resumeAnalysisData(int $candidateId): array
     {
-        app(\App\Services\AIRecommendationService::class)->page($request->user(), [], true);
+        $resumes = Resume::forCandidate($candidateId)->orderByDesc('is_primary')->latest('id')->get();
+        $analyses = ResumeRevision::whereIn('resume_id', $resumes->modelKeys())
+            ->whereHas('resume', fn ($query) => $query->whereColumn('resumes.current_revision', 'resume_revisions.revision'))
+            ->get()->keyBy('resume_id');
+        // Một revision mới có thể được lưu giữa hai truy vấn. Không đưa kết quả đó vào thẻ CV cũ.
+        $revisions = $resumes->pluck('current_revision', 'id');
+        $analyses = $analyses->filter(fn ($analysis) => $analysis->revision === $revisions->get($analysis->resume_id));
 
-        return redirect()->route('candidate.recommendations');
+        return compact('resumes', 'analyses');
+    }
+
+    public function resumeAnalysisStatus(Request $request)
+    {
+        $data = $this->resumeAnalysisData($request->user()->id);
+        $fragments = [];
+        foreach ($data['resumes'] as $resume) {
+            $analysis = $data['analyses']->get($resume->id);
+            $fragments['cv-'.$resume->public_id.'-'.$resume->current_revision] =
+                view('Candidate.resume-analysis', compact('resume', 'analysis'))->render();
+        }
+
+        return response()->json(compact('fragments'))->header('Cache-Control', 'private, no-store');
+    }
+
+    public function recommendationStatus(Request $request)
+    {
+        $filters = $request->validate([
+            'run' => ['nullable', 'integer', 'min:1'],
+            'location' => ['nullable', 'string', 'max:100'],
+            'mode' => ['nullable', 'string', 'max:100'],
+        ]);
+        $data = app(\App\Services\AIRecommendationService::class)->statusPage(
+            $request->user(), $request->filled('run') ? $request->integer('run') : null,
+            $request->only('location', 'mode')
+        );
+
+        return $this->recommendationFragment($data);
+    }
+
+    private function recommendationFragment(array $data)
+    {
+        $html = view('Candidate.recommendation-results', $this->sharedData() + $data)->render();
+
+        return response()->json(['fragments' => ['recommendations' => $html]])
+            ->header('Cache-Control', 'private, no-store');
+    }
+
+    public function refreshRecommendations(Request $request)
+    {
+        $filters = $request->validate([
+            'location' => ['nullable', 'string', 'max:100'],
+            'mode' => ['nullable', 'string', 'max:100'],
+        ]);
+        $data = app(\App\Services\AIRecommendationService::class)->page($request->user(), $filters, true);
+        if ($request->expectsJson()) {
+            if ($data['recommendationState'] === 'completed') {
+                $data['recommendations']->withPath(route('candidate.recommendations'));
+            }
+
+            return $this->recommendationFragment($data);
+        }
+
+        return redirect()->route('candidate.recommendations', $filters);
     }
 
     public function applicationDetail(string $id): View

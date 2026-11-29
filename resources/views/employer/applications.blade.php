@@ -68,7 +68,8 @@
                         <th>Thao tác</th>
                     </tr>
                 </thead>
-                <tbody id="application-table-body">
+                <tbody id="application-table-body"
+                    data-ai-url="{{ route('recruiter.evaluations-status', ['ids' => $applications->pluck('public_id')->all()]) }}">
                     @forelse ($applications as $application)
                         <tr>
                             <td class="recruiter-order">{{ $applications->firstItem() + $loop->index }}</td>
@@ -84,10 +85,7 @@
                                 <span class="badge-table {{ $statusTones[$application->status->value] }}">{{ $statusLabels[$application->status->value] }}</span>
                             </td>
                             <td>
-                                @if ($aiSummaries[$application->id]['result'])
-                                    <strong>{{ number_format($aiSummaries[$application->id]['result']->score, 2, ',', '.') }}/100</strong>
-                                @endif
-                                <p class="text-muted-green mb-0">{{ $aiSummaries[$application->id]['label'] }}</p>
+                                @include('employer.ai-evaluation-cell', ['ai' => $aiSummaries[$application->id]])
                             </td>
                             <td>
                                 <div class="recruiter-actions">

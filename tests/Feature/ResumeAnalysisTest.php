@@ -25,6 +25,36 @@ class ResumeAnalysisTest extends AuthenticatedDemoTestCase
 
     private const TEXT = 'Backend Developer with PHP and Laravel experience.';
 
+    public function test_cv_status_reads_only_current_revision_for_owner(): void
+    {
+        Queue::fake();
+        Http::fake();
+        $this->mock(AICvOcrService::class)->shouldNotReceive('readPages');
+        $revision = $this->revision();
+        $resume = $revision->resume;
+        $key = 'fragments.cv-'.$resume->public_id.'-1';
+        $url = route('candidate.cv-ai-status');
+        $this->getJson($url)->assertOk()->assertJsonPath($key, fn ($html) => str_contains($html, 'data-ai-state="pending"'));
+        $revision->forceFill(['parsing_status' => 'processing'])->save();
+        $this->getJson($url)->assertJsonPath($key, fn ($html) => str_contains($html, 'data-ai-state="processing"'));
+        $revision->forceFill([
+            'parsing_status' => 'completed', 'parsed_at' => now(), 'parser_version' => 'fixture',
+            'extracted_text_path' => 'fixture.txt', 'analysis_result' => ['technical_skills' => [['text' => 'PHP']]],
+        ])->save();
+        $this->getJson($url)->assertJsonPath($key, fn ($html) => str_contains($html, '<li>PHP</li>'));
+        app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf(self::TEXT), $resume->public_id);
+        $this->getJson($url)->assertJsonMissingPath($key);
+        $resume->refresh()->currentRevision()->firstOrFail()
+            ->forceFill(['parsing_status' => 'failed', 'error_code' => 'ocr_timeout'])->save();
+        $this->getJson($url)->assertJsonPath('fragments.cv-'.$resume->public_id.'-2',
+            fn ($html) => str_contains($html, 'data-ai-state="failed"') && str_contains($html, 'OCR vượt thời gian'));
+        $this->flushSession();
+        $this->loginDemoUser(UserRole::Candidate);
+        $this->getJson($url)->assertExactJson(['fragments' => []]);
+        Http::assertNothingSent();
+        Queue::assertNothingPushed();
+    }
+
     protected function setUp(): void
     {
         parent::setUp();

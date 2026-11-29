@@ -131,27 +131,31 @@ class AIApplicationEvaluationService
     }
 
     /** Hiển thị chỉ kiểm tra metadata, không gọi Qwen/embedding; unavailable là trạng thái UI, không thêm enum DB. */
-    public function summaries(User $actor, iterable $applications): array
+    public function summaries(User $actor, iterable $applications, bool $storedOnly = false): array
     {
         $applications = collect($applications instanceof AbstractPaginator
             ? $applications->items() : $applications);
-        $hasEvaluations = ApplicationAiEvaluation::whereIn('application_id', $applications->pluck('id'))->exists();
+        $latest = ApplicationAiEvaluation::whereIn('id', ApplicationAiEvaluation::query()
+            ->selectRaw('MAX(id)')->whereIn('application_id', $applications->pluck('id'))->groupBy('application_id'))
+            ->get()->keyBy('application_id');
         try {
-            $digest = $hasEvaluations ? $this->digest() : null;
+            $digest = ! $storedOnly && $latest->isNotEmpty() ? $this->digest() : null;
         } catch (Throwable) {
             $digest = null;
         }
         $results = [];
         foreach ($applications as $application) {
             Gate::forUser($actor)->authorize('viewNotes', $application);
-            $evaluation = $application->aiEvaluations()->latest('id')->first();
-            if ($evaluation && $digest !== null) {
+            $evaluation = $latest->get($application->id);
+            if ($evaluation && ! $storedOnly && $digest !== null) {
                 $current = $application->aiEvaluations()->where('model_version', $this->identity($application, $digest))
                     ->where('formula_version', config('ai.matching.formula_version'))->first();
                 $evaluation = $current ?? $evaluation;
             }
             $state = $evaluation?->evaluation_status->value ?? 'not_evaluated';
-            if ($evaluation && $digest === null) {
+            if ($evaluation && $storedOnly) {
+                $state = $this->storedState($application, $evaluation, $state);
+            } elseif ($evaluation && $digest === null) {
                 $state = 'unavailable';
             } elseif ($evaluation && ($evaluation->model_version !== $this->identity($application, $digest)
                 || $evaluation->formula_version !== config('ai.matching.formula_version')
@@ -173,6 +177,31 @@ class AIApplicationEvaluationService
         }
 
         return $results;
+    }
+
+    /** Polling kiểm chứng dấu vân tay bằng digest đã lưu trong kết quả hoàn tất. */
+    private function storedState(Application $application, ApplicationAiEvaluation $evaluation, string $state): string
+    {
+        if (! config('ai.embedding.enabled')) {
+            return 'unavailable';
+        }
+        if ($evaluation->job_id !== $application->job_id
+            || $evaluation->job_version_id !== $application->job_version_id
+            || $evaluation->resume_snapshot_hash !== $application->resume_snapshot_hash
+            || $evaluation->formula_version !== config('ai.matching.formula_version')) {
+            return 'stale';
+        }
+        if ($state === 'completed') {
+            $version = config('ai.embedding.model');
+            $preprocessing = config('ai.embedding.preprocessing_version');
+            $pattern = '/'.preg_quote($version, '/').'@([a-f0-9]{64})\/'.preg_quote($preprocessing, '/').'\s*$/';
+            if (! preg_match($pattern, $evaluation->explanation ?? '', $matches)
+                || $evaluation->model_version !== $this->identity($application, $matches[1])) {
+                return 'stale';
+            }
+        }
+
+        return $state;
     }
 
     /** Mở đúng snapshot private, kiểm tra namespace, kích thước và hash trước khi dùng bất kỳ phân tích nào. */

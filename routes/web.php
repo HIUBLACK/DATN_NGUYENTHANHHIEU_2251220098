@@ -71,6 +71,10 @@ Route::post('/tai-khoan/doi-mat-khau', [AuthController::class, 'password'])
     ->middleware(['auth', 'auth.session', 'throttle:5,1'])->name('password.change');
 
 Route::middleware(['auth', 'auth.session', 'role:candidate'])->group(function () {
+    Route::get('/ung-vien/cv/trang-thai-ai', [CandidatePageController::class, 'resumeAnalysisStatus'])
+        ->middleware('throttle:60,1')->name('candidate.cv-ai-status');
+    Route::get('/ung-vien/goi-y-ai/trang-thai', [CandidatePageController::class, 'recommendationStatus'])
+        ->middleware('throttle:60,1')->name('candidate.recommendation-status');
     Route::post('/ung-vien/goi-y-ai/lam-moi', [CandidatePageController::class, 'refreshRecommendations'])
         ->middleware('throttle:5,1')->name('candidate.recommendations.refresh');
     $candidatePages = [

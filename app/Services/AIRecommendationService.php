@@ -40,16 +40,46 @@ class AIRecommendationService
     public function page(User $actor, array $filters = [], bool $retry = false): array
     {
         $context = $this->context($actor);
+        $run = $context['state'] === 'ready' ? $this->ensureRun($actor, $context, $retry) : null;
+
+        return $this->pageData($context, $run, $filters);
+    }
+
+    /** Đọc đúng lượt đang hiển thị. Digest lấy từ bản ghi, không truy vấn Ollama. */
+    public function statusPage(User $actor, ?int $runId, array $filters): array
+    {
+        $query = RecommendationRun::where('candidate_id', $actor->id);
+        $run = $runId ? $query->findOrFail($runId) : $query->latest('id')->first();
+        $digest = '';
+        if ($run && preg_match('/@([a-f0-9]{64})\//', $run->model_version, $matches)) {
+            $digest = $matches[1];
+        }
+        $context = $this->context($actor, $digest);
+        if ($context['state'] === 'ready' && (! $run || $run->request_key !== $context['key']
+            || $run->model_version !== $context['model'] || $run->stale_at)) {
+            $context['state'] = $runId ? 'stale' : 'ready_to_request';
+            $run = null;
+        } elseif ($runId && $context['state'] !== 'ready' && $context['state'] !== 'unavailable') {
+            $context['state'] = 'stale';
+            $run = null;
+        }
+
+        return $this->pageData($context, $run, $filters, true);
+    }
+
+    private function pageData(array $context, ?RecommendationRun $run, array $filters, bool $polling = false): array
+    {
         $data = [
             'recommendationState' => $context['state'],
-            'recommendationMessage' => self::MESSAGES[$context['state']] ?? '',
+            'recommendationMessage' => self::MESSAGES[$context['state']]
+                ?? 'CV đã sẵn sàng. Bấm Kiểm tra lại đề xuất để bắt đầu.',
             'recommendationResume' => $context['resume']?->display_name ?? null,
             'recommendations' => collect(),
+            'recommendationRunId' => $run?->id,
         ];
-        if ($context['state'] !== 'ready') {
+        if ($context['state'] !== 'ready' || ! $run) {
             return $data;
         }
-        $run = $this->ensureRun($actor, $context, $retry);
         $data['recommendationState'] = $run->status->value;
         if ($run->stale_at) {
             $data['recommendationState'] = 'stale';
@@ -65,7 +95,7 @@ class AIRecommendationService
             ->whereIn('job_id', $publicIds)
             ->whereHas('job', fn ($query) => $query->whereColumn('jobs.published_version_id', 'recommendation_items.job_version_id'))
             ->orderByDesc('score')->orderBy('job_id')
-            ->paginate(max(1, min(20, (int) config('ai.recommendation.page_size'))))->withQueryString()
+            ->paginate(max(1, min(20, (int) config('ai.recommendation.page_size'))))
             ->through(fn ($item) => [
                 'job' => $this->publicJobs->card($item->job), 'score' => $item->score,
                 'semantic_score' => $item->semantic_score, 'skill_score' => $item->skill_score,
@@ -73,11 +103,18 @@ class AIRecommendationService
                 'missing' => array_column($item->missing_skills, 'name'), 'explanation' => $item->explanation,
             ]);
 
+        if ($polling) {
+            $data['recommendations']->withPath(route('candidate.recommendations'))
+                ->appends(array_filter($filters, fn ($value) => $value !== null));
+        } else {
+            $data['recommendations']->withQueryString();
+        }
+
         return $data;
     }
 
     /** Context gồm pool tin và danh mục: tin mới, phân tích lại, đổi CV hoặc model đều tạo khóa mới. */
-    private function context(User $actor): array
+    private function context(User $actor, ?string $storedDigest = null): array
     {
         $user = User::find($actor->id);
         if (! $user || $user->role !== UserRole::Candidate || $user->status !== UserStatus::Active) {
@@ -98,7 +135,7 @@ class AIRecommendationService
             if (! config('ai.embedding.enabled')) {
                 throw new RuntimeException('embedding_disabled');
             }
-            $digest = $this->semantic->modelDigest();
+            $digest = $storedDigest ?? $this->semantic->modelDigest();
         } catch (Throwable) {
             $context['state'] = 'unavailable';
 

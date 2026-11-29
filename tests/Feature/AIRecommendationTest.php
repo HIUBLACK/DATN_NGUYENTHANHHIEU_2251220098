@@ -93,6 +93,33 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         return collect($jobs)->sortByDesc('id')->map(fn ($job) => [$job->id, $job->published_version_id])->values()->all();
     }
 
+    public function test_poll_reads_exact_recommendation_run_without_dispatch_or_ollama(): void
+    {
+        [$candidate, $jobs, $resume, $revision] = $this->fixtures();
+        $service = app(AIRecommendationService::class);
+        $this->flushSession();
+        $this->actingAs($candidate);
+        $this->getJson(route('candidate.recommendation-status'))->assertOk();
+        $this->assertSame(0, RecommendationRun::count());
+        $runId = $service->page($candidate)['recommendationRunId'];
+        $run = RecommendationRun::findOrFail($runId);
+        $url = route('candidate.recommendation-status', ['run' => $runId]);
+        $this->getJson($url)->assertJsonPath('fragments.recommendations', fn ($html) => str_contains($html, 'data-ai-state="pending"'));
+        $this->finish($run, $this->targets($jobs));
+        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::fake();
+        Queue::fake();
+        $this->getJson($url)->assertJsonPath('fragments.recommendations', fn ($html) => str_contains($html, 'Điểm phù hợp 88.00'));
+        $revision->forceFill(['parser_version' => 'changed'])->save();
+        $this->getJson($url)->assertJsonPath('fragments.recommendations',
+            fn ($html) => str_contains($html, 'data-ai-state="stale"') && ! str_contains($html, '88.00'));
+        $this->flushSession();
+        $this->loginDemoUser(UserRole::Candidate);
+        $this->getJson($url)->assertNotFound();
+        Http::assertNothingSent();
+        Queue::assertNothingPushed();
+    }
+
     public function test_candidate_queue_ranking_and_existing_view(): void
     {
         [$candidate, $jobs] = $this->fixtures();

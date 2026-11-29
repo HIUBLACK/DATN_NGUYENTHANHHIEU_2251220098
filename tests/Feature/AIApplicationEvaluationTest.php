@@ -106,6 +106,40 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
         );
     }
 
+    public function test_poll_reads_evaluation_fragments_and_checks_job_version_and_ownership(): void
+    {
+        $id = $this->application->public_id;
+        $detail = route('recruiter.evaluation-status', $id);
+        $group = route('recruiter.evaluations-status', ['ids' => [$id]]);
+        $key = 'fragments.evaluation-'.$id;
+        $this->postJson(route('recruiter.application-evaluate', $id))->assertOk()->assertJsonPath($key,
+            fn ($html) => str_contains($html, 'data-ai-state="pending"'));
+        $evaluation = $this->application->aiEvaluations()->firstOrFail();
+        $this->assertSame('completed', $this->process($evaluation));
+        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::fake();
+        Queue::fake();
+        $this->getJson($group)->assertJsonPath($key, fn ($html) => str_contains($html, '88,00/100'));
+        $this->getJson($detail)->assertJsonPath($key, fn ($html) => str_contains($html, 'PHP'));
+        $version = $this->application->jobVersion;
+        $jobUrl = route('recruiter.job-ai-status', [$version->job_id, $version->id]);
+        $jobKey = 'fragments.job-ai-'.$version->id;
+        $this->getJson($jobUrl)->assertJsonPath($jobKey, fn ($html) => str_contains($html, 'data-ai-state="completed"'));
+        $newVersion = $version->replicate();
+        $newVersion->forceFill(['version_number' => 2])->save();
+        $this->getJson($jobUrl)->assertJsonPath($jobKey, fn ($html) => str_contains($html, 'data-ai-state="stale"'));
+        config(['ai.embedding.preprocessing_version' => 'changed']);
+        $this->getJson($detail)->assertJsonPath($key,
+            fn ($html) => str_contains($html, 'data-ai-state="stale"') && ! str_contains($html, '88,00/100'));
+        $this->flushSession();
+        $this->loginDemoUser(UserRole::Recruiter);
+        $this->getJson($detail)->assertNotFound();
+        $this->getJson($group)->assertNotFound();
+        $this->getJson($jobUrl)->assertForbidden();
+        Http::assertNothingSent();
+        Queue::assertNothingPushed();
+    }
+
     public function test_candidate_and_recruiter_send_identical_embedding_text_for_same_sources(): void
     {
         $revision = $this->application->resumeRevisionQuery()->firstOrFail();
