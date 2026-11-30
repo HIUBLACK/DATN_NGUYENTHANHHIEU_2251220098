@@ -83,6 +83,12 @@ try {
         $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
         $migrationOptions['--path'] = array_values(array_diff($paths, [$messagingMigration]));
     }
+    $cleanupMigration = 'database/migrations/2026_11_30_100000_remove_unused_business_columns.php';
+    $pendingCleanup = ! $original->table('migrations')->where('migration', basename($cleanupMigration, '.php'))->exists();
+    if ($pendingCleanup) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$cleanupMigration]));
+    }
     if (Artisan::call('migrate', $migrationOptions) !== 0) {
         throw new RuntimeException('Cannot prepare model test schema.');
     }
@@ -170,6 +176,9 @@ try {
     $testConfiguration = in_array('--auth', $argv, true) ? 'tests/Auth/phpunit.xml' : 'tests/Models/phpunit.xml';
     if ($pendingJobDrafts && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$jobDraftMigration], '--force' => true]) !== 0) {
         throw new RuntimeException('Cannot apply pending draft migration on isolated database.');
+    }
+    if ($pendingCleanup && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$cleanupMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply unused-column cleanup on isolated database.');
     }
     $phpArguments = in_array('--with-gd', $argv, true) ? ['-d', 'extension=gd'] : [];
     $testArguments = in_array('--moderation', $argv, true) ? ['--filter', 'JobModerationTest|RecruiterJobTest|AdminPageTest|AuthenticationTest|PoliciesTest|GooglePreparationTest|GooglePasswordSetupTest|PasswordRecoveryTest'] : [];

@@ -56,6 +56,7 @@
     const form = thread.querySelector('[data-message-form]');
     const input = thread.querySelector('[data-message-input]');
     const sendButton = thread.querySelector('[data-message-send]');
+    const sendLabel = sendButton.querySelector('[data-message-send-label]') || sendButton;
     const feedback = thread.querySelector('[data-message-feedback]');
     const older = thread.querySelector('[data-message-older]');
     const csrf = form.elements._token.value;
@@ -82,10 +83,11 @@
     function messageNode(message) {
         const item = document.createElement('li');
         item.className = 'messaging-entry';
+        item.classList.toggle('messaging-entry-mine', message.mine);
         item.dataset.messageId = message.id;
         item.dataset.unread = !message.mine && message.unread ? '1' : '0';
         const meta = document.createElement('div');
-        meta.className = 'small text-muted';
+        meta.className = 'messaging-time';
         meta.textContent = `${message.mine ? 'Bạn' : thread.querySelector('h2').textContent} · ${message.date}`;
         const content = document.createElement('p');
         content.className = 'messaging-content mb-0';
@@ -241,7 +243,7 @@
             handleError(error, true);
         } finally {
             busy = false;
-            sendButton.textContent = pendingSend ? 'Thử gửi lại' : 'Gửi tin nhắn';
+            sendLabel.textContent = pendingSend ? 'Thử gửi lại' : 'Gửi tin nhắn';
             refreshControls();
             // Chỉ đổi cursor khi poll nhận đủ tin theo thứ tự, kể cả khi POST đã trả ID mới hơn.
             schedule(pendingSend ? 3000 : 0);

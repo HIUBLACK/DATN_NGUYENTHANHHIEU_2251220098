@@ -192,7 +192,7 @@ class AIRecommendationService
             $run->forceFill([
                 'status' => 'pending', 'processing_token' => (string) Str::uuid(), 'attempt_count' => 0,
                 'started_at' => null, 'completed_at' => null, 'stale_at' => null, 'error_code' => null,
-                'error_message' => null, 'lease_expires_at' => null, 'next_retry_at' => null,
+                'lease_expires_at' => null, 'next_retry_at' => null,
             ])->save();
             AIRecommendJobsJob::dispatch($run->id, $run->processing_token, $context['targets'], 0)->afterCommit();
 

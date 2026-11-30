@@ -158,6 +158,9 @@ class RecruiterJobService
     {
         DB::transaction(function () use ($actor, $id, $action) {
             [$user, $job] = $this->lockJob($actor, $id, 'operate');
+            if ($job->hasExpired()) {
+                throw ValidationException::withMessages(['job' => 'Tin tuyển dụng đã hết hạn, chỉ có thể xem chi tiết.']);
+            }
             $target = match ($action) {
                 'pause' => JobStatus::Paused,
                 'reopen' => JobStatus::Open,

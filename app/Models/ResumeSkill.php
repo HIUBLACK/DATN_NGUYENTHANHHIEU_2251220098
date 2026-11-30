@@ -36,7 +36,6 @@ class ResumeSkill extends Model
             'resume_id' => 'integer',
             'resume_revision' => 'integer',
             'skill_id' => 'integer',
-            'confidence_score' => 'decimal:4',
             'created_at' => 'datetime',
             'updated_at' => 'datetime',
         ];

@@ -76,6 +76,13 @@ class MessagingTest extends AuthenticatedDemoTestCase
         $conversation = Conversation::sole();
         $this->assertSame($this->application->id, $conversation->application_id);
         $this->assertSame($this->recruiter->id, $conversation->recruiter_id);
+        $this->get(route('candidate.messages', ['conversation' => $conversation->id]))
+            ->assertOk()
+            ->assertSee('candidate-messaging-page')
+            ->assertSee('css/messaging.css')
+            ->assertSee('data-messaging-thread')
+            ->assertSee($this->recruiter->name)
+            ->assertSee($this->application->jobVersion->title);
         $this->asUser($this->recruiter);
         $this->post(route('recruiter.messages.start', $this->application->public_id))
             ->assertRedirect(route('recruiter.messages', ['conversation' => $conversation->id]));

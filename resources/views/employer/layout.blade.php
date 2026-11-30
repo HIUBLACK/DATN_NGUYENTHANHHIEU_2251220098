@@ -14,6 +14,9 @@
         @if ($page === 'job-form')
             <link rel="stylesheet" href="{{ asset('recruiter/css/job-review.css') }}">
         @endif
+        @if ($page === 'messages')
+            <link rel="stylesheet" href="{{ asset('css/messaging.css') }}">
+        @endif
     </head>
     <body data-preview-user="{{ auth()->id() }}" data-recruiter-page="{{ $page }}" data-real-jobs="{{ ($realJobs ?? false) ? '1' : '0' }}" data-real-applications="{{ ($realApplications ?? false) ? '1' : '0' }}" data-real-overview="{{ ($realOverview ?? false) ? '1' : '0' }}">
         @include('employer.component.sidebar')
@@ -79,8 +82,5 @@
         <script src="{{ asset('js/auth-session.js') }}" data-logout-url="{{ route('logout') }}"></script>
         @include('shared.form-validation')
         <script src="{{ asset('js/messaging.js') }}" defer></script>
-        @if ($page === 'messages')
-            <link rel="stylesheet" href="{{ asset('css/messaging.css') }}">
-        @endif
     </body>
 </html>

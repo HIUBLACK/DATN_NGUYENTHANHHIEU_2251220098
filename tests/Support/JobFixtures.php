@@ -6,7 +6,6 @@ use App\Models\Company;
 use App\Models\Job;
 use App\Models\JobVersion;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Str;
 
 trait JobFixtures
 {
@@ -14,7 +13,7 @@ trait JobFixtures
     {
         $company = new Company;
         $company->forceFill([
-            'recruiter_id' => $owner, 'slug' => (string) Str::uuid(), 'name' => 'Job Test Company',
+            'recruiter_id' => $owner, 'name' => 'Job Test Company',
             'email' => 'private@test.invalid', 'phone' => '0912345678', 'address' => 'Test address',
             'office_images' => [], 'status' => 'active',
         ])->save();

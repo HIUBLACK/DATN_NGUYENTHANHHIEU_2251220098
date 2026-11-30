@@ -53,8 +53,16 @@ class RecruiterApplicationController extends Controller
         Gate::authorize('view', $application);
         Gate::authorize('viewNotes', $application);
 
+        $selectedTab = $request->query('tab');
+        $activeTab = in_array($selectedTab, ['overview', 'cv', 'evaluation', 'history', 'notes'], true)
+            ? $selectedTab : 'overview';
+        if ($request->session()->hasOldInput('content') || $request->session()->hasOldInput('note_id')) {
+            $activeTab = 'notes';
+        }
+
         return view('employer.application-detail', $this->layout('application-detail', 'Chi tiết hồ sơ ứng tuyển') + [
             'application' => $application,
+            'activeTab' => $activeTab,
             'ai' => $this->evaluations->summaries($request->user(), [$application])[$application->id],
             'nextStatuses' => RecruiterApplicationService::TRANSITIONS[$application->status->value],
         ]);
@@ -87,7 +95,8 @@ class RecruiterApplicationController extends Controller
             ? 'Đánh giá đã hoàn thành. Bạn có thể xem kết quả bên dưới.'
             : 'Đã ghi nhận yêu cầu đánh giá AI. Kết quả sẽ tự cập nhật.';
 
-        return redirect()->route('recruiter.application-detail', ['id' => $id])->with('job_notice', $message);
+        return redirect()->route('recruiter.application-detail', ['id' => $id, 'tab' => 'evaluation'])
+            ->with('job_notice', $message);
     }
 
     /** Chỉ đọc các hồ sơ thuộc doanh nghiệp của Recruiter và trả vùng AI đang hiển thị. */
@@ -141,7 +150,8 @@ class RecruiterApplicationController extends Controller
     {
         $this->applications->saveNote($request->user(), $id, $request->validated());
 
-        return redirect()->route('recruiter.application-detail', ['id' => $id])->with('job_notice', 'Đã lưu ghi chú nội bộ.');
+        return redirect()->route('recruiter.application-detail', ['id' => $id, 'tab' => 'notes'])
+            ->with('job_notice', 'Đã lưu ghi chú nội bộ.');
     }
 
     private function layout(string $page, string $title): array

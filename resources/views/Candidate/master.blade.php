@@ -29,6 +29,10 @@
         @if (($page ?? '') === 'job')
             <link rel="stylesheet" href="{{ asset('jobboard/css/job-detail.css') }}">
         @endif
+        @if (($page ?? '') === 'messages')
+            <link rel="stylesheet" href="{{ asset('recruiter/libs/bootstrap-icons/bootstrap-icons.css') }}">
+            <link rel="stylesheet" href="{{ asset('css/messaging.css') }}">
+        @endif
     </head>
     <body id="top" class="{{ ($page ?? '') === 'job' ? 'job-detail-layout' : (($page ?? '') === 'jobs' ? 'jobs-list-layout' : (in_array($page ?? '', ['login', 'register']) ? 'auth-layout-page' : '')) }}">
         <a class="sr-only sr-only-focusable" href="#main-content">Chuyển đến nội dung</a>
@@ -46,14 +50,14 @@
                 <div class="job-header-backdrop" aria-hidden="true"></div>
             @endif
 
-            <main id="main-content">
+            <main id="main-content" @class(['candidate-messaging-page' => ($page ?? '') === 'messages'])>
                 @isset($title)
                     @if (! in_array($page ?? '', ['about', 'job', 'jobs']))
                         @include('Candidate.page-hero')
                     @endif
                 @endisset
 
-                @if (request()->routeIs('candidate.settings', 'candidate.messages'))
+                @if (request()->routeIs('candidate.settings'))
                     <div class="container pt-3">
                         <div class="alert alert-info" role="note">
                             Bạn đã đăng nhập. Nội dung của trang này vẫn là demo trong phiên. CV và hồ sơ ứng tuyển đã dùng dữ liệu thật.
@@ -90,9 +94,6 @@
         @include('shared.form-validation')
         @if ($demo['active'])
             <script src="{{ asset('js/messaging.js') }}" defer></script>
-        @endif
-        @if (($page ?? '') === 'messages')
-            <link rel="stylesheet" href="{{ asset('css/messaging.css') }}">
         @endif
     </body>
 </html>

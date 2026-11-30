@@ -5,6 +5,7 @@ use Illuminate\Contracts\Console\Kernel;
 use Illuminate\Database\QueryException;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
 
 require __DIR__.'/../../vendor/autoload.php';
@@ -72,11 +73,14 @@ try {
 
     verify(Artisan::call('migrate', ['--database' => 'schema_test', '--force' => true]) === 0, 'Business migrations');
     $tables = array_map(fn ($row) => array_values((array) $row)[0], DB::select('SHOW TABLES'));
-    verify(count($tables) === 27, 'Exactly 27 tables');
-    $expected = explode(' ', 'users candidate_profiles companies jobs job_versions job_version_skills job_moderation_logs resumes resume_revisions resume_skills applications application_status_histories application_notes saved_jobs recommendation_runs recommendation_items application_ai_evaluations activity_logs notifications queue_jobs failed_jobs job_batches cache cache_locks password_reset_tokens migrations sessions');
+    verify(count($tables) === 29, 'Exactly 29 tables');
+    $expected = explode(' ', 'users candidate_profiles companies jobs job_versions job_version_skills job_moderation_logs resumes resume_revisions resume_skills applications application_status_histories application_notes saved_jobs recommendation_runs recommendation_items application_ai_evaluations activity_logs notifications queue_jobs failed_jobs job_batches cache cache_locks password_reset_tokens migrations sessions conversations messages');
     sort($tables);
     sort($expected);
     verify($tables === $expected, 'Exact approved table inventory');
+    verify(! Schema::hasColumn('resume_skills', 'confidence_score'), 'Unused skill confidence column removed');
+    verify(! Schema::hasColumn('companies', 'slug'), 'Unused company slug removed');
+    verify(! Schema::hasColumn('recommendation_runs', 'error_message'), 'Unused recommendation error message removed');
     $queue = DB::table('queue_jobs')->find($queueId);
     verify($queue->payload === $payload && $queue->attempts === 2, 'Queue data preserved');
     verify(config('queue.connections.database.after_commit') === true, 'Queue dispatch after commit');
@@ -100,7 +104,7 @@ try {
     $skill = 100;
     $company = insertRow('companies', [
         'public_id' => (string) Str::uuid(), 'recruiter_id' => $recruiter, 'name' => 'Test Company',
-        'slug' => 'test-company', 'office_images' => '[]', 'email' => 'company@test.invalid', 'phone' => '0900000000', 'address' => 'Test',
+        'office_images' => '[]', 'email' => 'company@test.invalid', 'phone' => '0900000000', 'address' => 'Test',
     ]);
     rejects(fn () => DB::table('companies')->where('id', $company)->update(['office_images' => '{}']), 'Office images must be array');
     rejects(fn () => DB::table('companies')->where('id', $company)->update(['office_images' => json_encode(array_fill(0, 7, ['path' => 'test']))]), 'Maximum six images');

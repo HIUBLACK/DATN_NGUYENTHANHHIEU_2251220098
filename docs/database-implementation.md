@@ -79,3 +79,25 @@ Diễn tập up/down/up trên MariaDB tách biệt và bộ Auth/Models đạt 7
 ## Cập nhật danh mục vị trí ngày 19/11/2026
 
 Đã triển khai danh mục Vị trí công việc, một lĩnh vực, 34 tỉnh/thành phố; bỏ ô kinh nghiệm và chọn nhóm nghề trong form Recruiter. Database hiện có 33 bảng. Chi tiết schema, nghiệm thu và backup: [phương án đã chốt](job-catalog-update-proposal.md) và mục 8 của báo cáo **các thay đổi của tôi.md**. Kiểm thử MariaDB riêng: 138 tests, 2.144 assertions đạt. Các mô tả 32 bảng và form cũ phía trên là lịch sử trước cập nhật này.
+## Dọn cột không sử dụng ngày 30/11/2026
+
+Migration `2026_11_30_100000_remove_unused_business_columns` xử lý đúng ba cột đã được duyệt. Thiết kế giữ 29 bảng, tính cả `conversations` và `messages` đã bổ sung ở giai đoạn nhắn tin.
+
+| Thay đổi | Lý do |
+| --- | --- |
+| Bỏ `resume_skills.confidence_score` và `rs_check_1` | Luồng phân tích CV không ghi điểm tin cậy vào cột này. Matching vẫn dùng kỹ năng theo đúng revision. |
+| Bỏ `companies.slug` và index UNIQUE `co_uq_2` | Công ty được tra cứu bằng `public_id`. Service tạo công ty bỏ bước sinh slug. |
+| Bỏ `recommendation_runs.error_message` | Luồng gợi ý đã dùng `error_code`. Bỏ đoạn đặt lại cột về NULL. |
+
+Đã cập nhật `CompanyService`, `AIRecommendationService`, hai Model liên quan và dữ liệu kiểm thử. Các migration cũ được giữ để tái tạo đúng lịch sử schema. Migration mới chỉ chạy theo chiều tiến vì rollback không khôi phục được giá trị đã bỏ.
+
+**Kiểm thử MariaDB 11.5.2 trên database riêng**
+
+- Schema cài mới và ràng buộc — 36 kiểm tra đạt.
+- Model và quan hệ — 7/7 test đạt, 330 assertions.
+- Hồ sơ doanh nghiệp, địa chỉ, tuyển dụng và phân quyền — 45/45 test đạt, 7.248 assertions.
+- Phân tích CV, Matching, Recommendation và đánh giá hồ sơ — 51/51 test đạt, 578 assertions.
+
+Hai bộ kiểm thử nghiệp vụ đã được chạy lại tuần tự vì chạy đồng thời khiến chúng dùng chung thư mục lưu ảnh/CV giả lập. Kết quả trên là của lần chạy tuần tự.
+
+**Xác minh sau triển khai** — Đã chạy đúng migration này trên `db_job`, xác nhận ba cột đã được bỏ và danh sách 29 bảng giữ nguyên. So sánh SHA-256 dữ liệu các cột còn lại trước và sau migration cho thấy 1 hồ sơ doanh nghiệp, 16 lượt gợi ý và 101 bản ghi kỹ năng CV đều được bảo toàn.

@@ -59,6 +59,18 @@ class Job extends Model
             ->where('job_versions.job_id', $this->getKey());
     }
 
+    /** Hạn theo bản công khai, tính đến hết ngày tại Việt Nam. Bản nháp vẫn có thể sửa hạn. */
+    public function hasExpired(): bool
+    {
+        if ($this->expires_at !== null && $this->expires_at->lte(now())) {
+            return true;
+        }
+
+        $deadline = $this->publishedVersion?->application_deadline;
+
+        return $deadline !== null && $deadline->toDateString() < now('Asia/Ho_Chi_Minh')->toDateString();
+    }
+
     public function applications(): HasMany
     {
         return $this->hasMany(Application::class, 'job_id');

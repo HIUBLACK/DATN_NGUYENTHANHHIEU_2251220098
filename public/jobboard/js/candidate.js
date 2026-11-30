@@ -71,26 +71,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    document.querySelectorAll('[data-password-toggle]').forEach(function (button) {
-        button.addEventListener('click', function () {
-            const input = document.getElementById(button.dataset.passwordToggle);
-
-            if (!input) {
-                return;
-            }
-
-            const showPassword = input.type === 'password';
-            input.type = showPassword ? 'text' : 'password';
-            const icon = button.querySelector('span');
-            button.setAttribute('aria-label', showPassword ? 'Ẩn mật khẩu' : 'Hiện mật khẩu');
-            button.setAttribute('title', showPassword ? 'Ẩn mật khẩu' : 'Hiện mật khẩu');
-            if (icon) {
-                icon.className = showPassword ? 'icon-eye-slash' : 'icon-eye';
-            }
-            button.setAttribute('aria-pressed', String(showPassword));
-        });
-    });
-
     const dropzone = document.getElementById('resume-dropzone');
     const fileInput = document.getElementById('resume-pdf');
     const fileLabel = document.getElementById('selected-file-name');

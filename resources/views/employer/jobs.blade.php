@@ -58,48 +58,68 @@
                         </td>
                         <td>{{ $job->publishedVersion?->application_deadline?->format('d/m/Y') ?? $job->latestVersion?->application_deadline?->format('d/m/Y') ?? 'Chưa nhập' }}</td>
                         <td>
-                            <span class="badge bg-light text-dark border">{{ App\Support\JobInput::STATUSES[$job->status->value] }}</span>
+                            @include('employer.job-activity-badge')
                         </td>
                         <td>{{ App\Support\JobInput::REVIEWS[$job->latestVersion->review_status->value] }}</td>
                         <td>
-                            <a href="{{ route('recruiter.job-detail', $job->id) }}" class="btn btn-outline-dark btn-sm">
-                                <i class="bi bi-eye" aria-hidden="true"></i>
-                                Xem
-                            </a>
-                            @can('update', $job)
-                                <a href="{{ route('recruiter.job-edit', $job->id) }}" class="btn btn-outline-primary btn-sm">
-                                    <i class="bi bi-pencil-square" aria-hidden="true"></i>
-                                    Sửa
+                            <div class="job-row-actions">
+                                <a href="{{ route('recruiter.job-detail', $job->id) }}" class="btn btn-sm job-row-view">
+                                    <i class="bi bi-eye" aria-hidden="true"></i>
+                                    Xem tin
                                 </a>
-                            @endcan
-                            @can('operate', $job)
-                                @if ($job->status->value === 'open')
-                                    <form method="post" action="{{ route('recruiter.job-transition', [$job->id, 'pause']) }}" class="d-inline-block my-1">
-                                        @csrf
-                                        <button type="submit" class="btn btn-outline-warning btn-sm">
-                                            <i class="bi bi-pause-circle" aria-hidden="true"></i>
-                                            Tạm dừng
-                                        </button>
-                                    </form>
-                                @elseif ($job->status->value === 'paused')
-                                    <form method="post" action="{{ route('recruiter.job-transition', [$job->id, 'reopen']) }}" class="d-inline-block my-1">
-                                        @csrf
-                                        <button type="submit" class="btn btn-outline-success btn-sm">
-                                            <i class="bi bi-play-circle" aria-hidden="true"></i>
-                                            Mở lại
-                                        </button>
-                                    </form>
-                                @endif
-                                @if (in_array($job->status->value, ['open', 'paused'], true))
-                                    <form method="post" action="{{ route('recruiter.job-transition', [$job->id, 'close']) }}" class="d-inline-block my-1">
-                                        @csrf
-                                        <button type="submit" class="btn btn-outline-danger btn-sm">
-                                            <i class="bi bi-x-circle" aria-hidden="true"></i>
-                                            Đóng tin
-                                        </button>
-                                    </form>
-                                @endif
-                            @endcan
+                                @can('update', $job)
+                                    <a href="{{ route('recruiter.job-edit', $job->id) }}" class="btn btn-sm job-row-tool"
+                                        aria-label="Chỉnh sửa {{ $job->latestVersion?->title }}" title="Chỉnh sửa">
+                                        <i class="bi bi-pencil-square" aria-hidden="true"></i>
+                                    </a>
+                                @endcan
+                                @can('operate', $job)
+                                    @if (! $job->hasExpired() && in_array($job->status->value, ['open', 'paused'], true))
+                                        <div class="dropdown">
+                                            <button type="button" id="job-actions-{{ $job->id }}" class="btn btn-sm job-row-tool"
+                                                data-bs-toggle="dropdown" data-bs-config='{"popperConfig":{"strategy":"fixed"}}'
+                                                aria-expanded="false" aria-label="Thêm thao tác cho {{ $job->latestVersion?->title }}"
+                                                title="Thêm thao tác">
+                                                <i class="bi bi-three-dots" aria-hidden="true"></i>
+                                            </button>
+                                            <ul class="dropdown-menu dropdown-menu-end job-row-menu"
+                                                aria-labelledby="job-actions-{{ $job->id }}">
+                                                <li>
+                                                    @if ($job->status->value === 'open')
+                                                        <form method="post" action="{{ route('recruiter.job-transition', [$job->id, 'pause']) }}">
+                                                            @csrf
+                                                            <button type="submit" class="dropdown-item">
+                                                                <i class="bi bi-pause-circle me-2" aria-hidden="true"></i>
+                                                                Tạm dừng
+                                                            </button>
+                                                        </form>
+                                                    @else
+                                                        <form method="post" action="{{ route('recruiter.job-transition', [$job->id, 'reopen']) }}">
+                                                            @csrf
+                                                            <button type="submit" class="dropdown-item">
+                                                                <i class="bi bi-play-circle me-2" aria-hidden="true"></i>
+                                                                Mở lại
+                                                            </button>
+                                                        </form>
+                                                    @endif
+                                                </li>
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+                                                <li>
+                                                    <form method="post" action="{{ route('recruiter.job-transition', [$job->id, 'close']) }}">
+                                                        @csrf
+                                                        <button type="submit" class="dropdown-item text-danger">
+                                                            <i class="bi bi-x-circle me-2" aria-hidden="true"></i>
+                                                            Đóng tin
+                                                        </button>
+                                                    </form>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    @endif
+                                @endcan
+                            </div>
                         </td>
                     </tr>
                 @empty

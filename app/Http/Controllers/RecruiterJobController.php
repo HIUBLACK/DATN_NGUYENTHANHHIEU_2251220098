@@ -6,7 +6,10 @@ use App\Http\Requests\StoreJobRequest;
 use App\Http\Requests\SubmitJobRequest;
 use App\Http\Requests\UpdateJobRequest;
 use App\Models\Job;
+use App\Services\AIApplicationEvaluationService;
+use App\Services\RecruiterApplicationService;
 use App\Services\RecruiterJobService;
+use App\Support\CandidateCatalog;
 use App\Support\JobInput;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -106,14 +109,28 @@ class RecruiterJobController extends Controller
         return redirect()->route('recruiter.job-edit', $job)->with('job_notice', 'Đã lưu nội dung nháp. Bản công khai không thay đổi.');
     }
 
-    public function show(int $job): View
+    public function show(Request $request, int $job, RecruiterApplicationService $applicationService, AIApplicationEvaluationService $evaluations): View
     {
         $record = Job::with('company', 'publishedVersion')->findOrFail($job);
         Gate::authorize('viewManagement', $record);
+        $sort = $request->query('sort');
+        $sort = in_array($sort, ['score', 'score_low'], true) ? $sort : '';
+        $applicantsTab = $request->query('tab') === 'applications';
+        $actor = $request->user();
+        $query = $applicationService->owned($actor)->where('job_id', $record->id)
+            ->with(['candidate', 'jobVersion', 'job.company']);
+        $evaluations->filterList($query, '', $sort);
+        $applications = $query->orderByDesc('applied_at')->orderByDesc('id')->paginate(15)
+            ->appends(['tab' => 'applications', 'sort' => $sort ?: null]);
 
         return view('employer.job-detail', $this->layout('job-detail', 'Chi tiết và xem trước tin tuyển dụng') + [
             'job' => $record, 'version' => $this->jobs->latest($record),
             'versions' => $record->versions()->with('moderationLog')->orderByDesc('version_number')->get(),
+            'applications' => $applications, 'applicantsTab' => $applicantsTab, 'applicantsSort' => $sort,
+            'aiSummaries' => $evaluations->summaries($actor, $applications, storedOnly: true),
+            'statusLabels' => app(CandidateCatalog::class)->statuses(),
+            'statusTones' => ['applied' => 'pending', 'reviewing' => 'pending', 'interview' => 'pending',
+                'hired' => 'success', 'rejected' => 'failed', 'withdrawn' => 'failed'],
         ]);
     }
 

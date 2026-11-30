@@ -56,8 +56,8 @@
             <h2 class="h5">Thông tin và bảo mật tài khoản</h2>
             <p>{{ auth()->user()->name }} · {{ auth()->user()->email }}</p>
             @include('auth.password-errors')
-            @include('auth.account-password')
-            @include('auth.google-link')
+            @include('auth.account-password', ['useThemeButtonText' => true, 'preventPasswordAutofill' => true])
+            @include('auth.google-link', ['preventPasswordAutofill' => true])
             <div class="d-flex flex-wrap gap-2 mt-3">
                 <form action="{{ route('logout') }}" method="post">
                     @csrf

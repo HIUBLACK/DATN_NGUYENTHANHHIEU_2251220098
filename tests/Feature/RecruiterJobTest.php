@@ -280,7 +280,14 @@ class RecruiterJobTest extends AuthenticatedDemoTestCase
         $this->publishFixture($job);
         $this->post(route('recruiter.job-transition', [$job->id, 'pause']))->assertSessionHasNoErrors();
         DB::table('jobs')->where('id', $job->id)->update(['expires_at' => now()->subMinute()]);
+        $editUrl = route('recruiter.job-edit', $job->id);
+        $detailUrl = route('recruiter.job-detail', $job->id);
+        $this->get(route('recruiter.jobs'))->assertOk()->assertSee('Hết hạn')->assertSee($detailUrl)->assertDontSee($editUrl);
+        $this->get($detailUrl)->assertOk()->assertSee('Hết hạn')->assertDontSee($editUrl);
+        $this->get($editUrl)->assertForbidden();
+        $this->post(route('recruiter.job-transition', [$job->id, 'close']))->assertSessionHasErrors('job');
         $this->post(route('recruiter.job-transition', [$job->id, 'reopen']))->assertSessionHasErrors('job');
+        $this->assertSame('paused', $job->fresh()->status->value);
         DB::table('jobs')->where('id', $job->id)->update(['status' => 'blocked', 'status_before_block' => 'paused']);
         $this->post(route('recruiter.job-transition', [$job->id, 'reopen']))->assertForbidden();
         $this->assertSame(0, app(PublicJobService::class)->query()->count());

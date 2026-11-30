@@ -79,6 +79,42 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
         return $claims;
     }
 
+    public function test_job_applicants_tab_limits_scope_and_sorts_scores_in_both_directions(): void
+    {
+        $jobId = $this->application->job_id;
+        $versionId = $this->application->job_version_id;
+        $high = $this->requestEvaluation();
+        $this->assertSame('completed', $this->process($high));
+        $this->owner->forceFill(['ai_evaluation_enabled' => false])->save();
+        $otherJobApplication = $this->applyToAnotherJob();
+        $applications = [];
+        foreach (['Điểm thấp', 'Chưa có điểm'] as $name) {
+            $this->loginDemoUser(UserRole::Candidate);
+            $candidate = auth()->user();
+            $candidate->forceFill(['name' => $name])->save();
+            $resume = app(CandidateResumeService::class)->upload(
+                $candidate, $this->pdf('PHP developer building web applications')
+            );
+            $applications[] = app(CandidateApplicationService::class)->apply($candidate, $jobId, [
+                'resume' => $resume->public_id, 'job_version_id' => $versionId, 'attempt_no' => 1,
+            ]);
+        }
+        $this->owner->forceFill(['ai_evaluation_enabled' => true])->save();
+        $low = app(AIApplicationEvaluationService::class)->request($this->owner, $applications[0]->public_id);
+        $this->assertSame('completed', $this->process($low));
+        $low->forceFill(['score' => 25])->save();
+        $this->flushSession();
+        $this->actingAs($this->owner);
+
+        foreach (['score' => [$this->application->id, $applications[0]->id],
+            'score_low' => [$applications[0]->id, $this->application->id]] as $sort => $order) {
+            $this->get(route('recruiter.job-detail', [$jobId, 'tab' => 'applications', 'sort' => $sort]))
+                ->assertOk()->assertSee('Hồ sơ ứng tuyển của tin này')->assertDontSee($otherJobApplication->public_id)
+                ->assertViewHas('applicantsTab', true)
+                ->assertViewHas('applications', fn ($page) => $page->pluck('id')->all() === [...$order, $applications[1]->id]);
+        }
+    }
+
     private function fakeOllama(bool $fail = false): void
     {
         Http::swap(new Factory);

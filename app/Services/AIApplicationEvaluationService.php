@@ -181,11 +181,16 @@ class AIApplicationEvaluationService
             $query->whereHas('aiEvaluations', fn ($evaluation) => $evaluation
                 ->where('id', $latest)->where('evaluation_status', $status));
         }
-        if ($sort === 'score') {
+        if (in_array($sort, ['score', 'score_low'], true)) {
             $score = ApplicationAiEvaluation::select('score')
                 ->whereColumn('application_id', 'applications.id')
                 ->where('evaluation_status', 'completed')->where('id', $latest)->limit(1);
-            $query->orderByDesc($score);
+            if ($sort === 'score_low') {
+                // Điểm hợp lệ tối đa 100. Hồ sơ chưa có điểm nằm cuối cả hai chiều.
+                $query->orderByRaw('COALESCE(('.$score->toSql().'), 101) ASC', $score->getBindings());
+            } else {
+                $query->orderByDesc($score);
+            }
         }
     }
 

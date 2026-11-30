@@ -724,3 +724,6 @@ Không mặc nhiên giữ dữ liệu cá nhân vô hạn. Trong MVP chưa có t
 Nguồn kỹ thuật kiểm tra giới hạn, không thay kết quả khảo sát repository. Kết quả migration và kiểm thử thực tế được ghi trong [báo cáo triển khai](database-implementation.md).
 
 
+## Dọn cột không sử dụng ngày 30/11/2026
+
+Migration `2026_11_30_100000_remove_unused_business_columns` bỏ `resume_skills.confidence_score`, `companies.slug` và `recommendation_runs.error_message`. Giữ 29 bảng, bao gồm 2 bảng nhắn tin bổ sung ngày 29/11/2026. Chi tiết kiểm thử nằm trong [báo cáo database](database-implementation.md).

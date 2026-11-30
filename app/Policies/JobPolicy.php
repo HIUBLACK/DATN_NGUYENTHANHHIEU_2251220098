@@ -54,6 +54,7 @@ class JobPolicy
     public function update(User $user, Job $job): bool
     {
         return $this->owns($user, $job) && $job->company->status === CompanyStatus::Active
+            && ! $job->hasExpired()
             && ! in_array($job->status, [JobStatus::Blocked, JobStatus::Closed], true);
     }
 

@@ -50,6 +50,56 @@
     white-space: normal;
 }
 
+.job-row-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+}
+
+.job-row-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    min-height: 2.375rem;
+    border-radius: 0.625rem;
+}
+
+.job-row-actions .job-row-view {
+    padding-inline: 0.75rem;
+    background-color: var(--bs-primary-bg-subtle);
+    color: var(--bs-primary-text-emphasis);
+    font-weight: 600;
+}
+
+.job-row-actions .job-row-view:hover {
+    background-color: var(--bs-primary);
+    color: #fff;
+}
+
+.job-row-actions .job-row-tool {
+    min-width: 2.375rem;
+    padding: 0.375rem;
+    border-color: var(--bs-border-color);
+    color: var(--bs-body-color);
+}
+
+.job-row-actions .job-row-tool:hover,
+.job-row-actions .job-row-tool.show {
+    background-color: var(--bs-tertiary-bg);
+    border-color: var(--bs-secondary-color);
+}
+
+.job-row-menu {
+    min-width: 10rem;
+    border-radius: 0.625rem;
+    box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.12);
+}
+
+.job-row-menu .dropdown-item {
+    padding-block: 0.5rem;
+}
+
 .recruiter-content-text {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
@@ -126,6 +176,10 @@
 .recruiter-page-number[aria-current="page"] {
     color: var(--brand-forest-dark);
     background: var(--brand-lime);
+}
+
+.page-header .page-title {
+    font-size: 1.25rem;
 }
 
 @media (max-width: 575.98px) {

@@ -33,7 +33,9 @@
         @if (in_array($mode, ['register', 'settings']))
             @include('Candidate.password', ['passwordId' => 'confirm-'.$mode, 'passwordName' => 'password_confirmation', 'passwordLabel' => 'Xác nhận mật khẩu', 'passwordAutocomplete' => 'new-password'])
         @endif
-        <button class="btn px-4 btn-primary text-white" type="submit">{{ $buttonLabel }}</button>
+        <button @class(['btn px-4 btn-primary', 'text-white' => ! ($useThemeButtonText ?? false)]) type="submit">
+            {{ $buttonLabel }}
+        </button>
         @if ($mode === 'settings')
             <p class="small mt-3 mb-0">Sau khi đổi mật khẩu, bạn sẽ đăng nhập lại trên tất cả thiết bị.</p>
         @endif
