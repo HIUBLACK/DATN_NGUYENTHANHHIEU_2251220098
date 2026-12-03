@@ -13,21 +13,67 @@
     <p class="alert alert-light border">Điểm AI là mức độ phù hợp tham khảo, không phải xác suất trúng tuyển. Quyết định tuyển dụng thuộc về nhà tuyển dụng.</p>
     @include('employer.ai-screening-indicator')
     @if ($ai['result'])
-        <div class="row g-3 mb-3">
-            <div class="col-md-4">
-                <strong>Điểm phù hợp: {{ number_format($ai['result']->score, 2, ',', '.') }}/100</strong>
-            </div>
-            <div class="col-md-4">Ngữ nghĩa: {{ number_format($ai['result']->semantic_score, 2, ',', '.') }}/100</div>
-            <div class="col-md-4">Kỹ năng: {{ number_format($ai['result']->skill_score, 2, ',', '.') }}/100</div>
+        @php
+            $result = $ai['result'];
+            $metrics = [
+                ['Điểm phù hợp', $result->score, 'fit', 'bullseye'],
+                ['Tương đồng ngữ nghĩa', $result->semantic_score, 'semantic', 'diagram-3'],
+                ['Mức độ khớp kỹ năng', $result->skill_score, 'skills', 'braces'],
+            ];
+            $skillGroups = [
+                ['Kỹ năng có bằng chứng đáp ứng', $result->matched_skills, 'matched', 'check-circle', 'Chưa tìm thấy bằng chứng'],
+                ['Kỹ năng bắt buộc chưa tìm thấy bằng chứng', $result->missing_skills, 'missing', 'search', 'Không có'],
+            ];
+        @endphp
+        <div class="row g-3 mb-4">
+            @foreach ($metrics as [$label, $score, $tone, $icon])
+                @php
+                    $value = max(0, min(100, (float) $score));
+                    $formattedScore = number_format($value, 2, ',', '.');
+                @endphp
+                <div class="col-md-4">
+                    <div class="ai-evaluation-metric ai-evaluation-metric-{{ $tone }}">
+                        <h3 class="h6 mb-2">
+                            <i class="bi bi-{{ $icon }} me-1" aria-hidden="true"></i>
+                            {{ $label }}
+                        </h3>
+                        <p class="ai-evaluation-score mb-2" aria-hidden="true">
+                            {{ $formattedScore }}<span class="fs-6 fw-normal text-body-secondary">/100</span>
+                        </p>
+                        <div class="progress ai-evaluation-progress" role="progressbar" aria-label="{{ $label }}"
+                            aria-valuenow="{{ $value }}" aria-valuemin="0" aria-valuemax="100"
+                            aria-valuetext="{{ $formattedScore }} trên 100">
+                            <div class="progress-bar" style="width: {{ $value }}%"></div>
+                        </div>
+                    </div>
+                </div>
+            @endforeach
         </div>
-        <h3 class="h6">Kỹ năng có bằng chứng đáp ứng</h3>
-        <p>{{ collect($ai['result']->matched_skills)->pluck('name')->join(', ') ?: 'Chưa tìm thấy bằng chứng' }}</p>
-        <h3 class="h6">Kỹ năng bắt buộc chưa tìm thấy bằng chứng</h3>
-        <p>{{ collect($ai['result']->missing_skills)->pluck('name')->join(', ') ?: 'Không có' }}</p>
-        @foreach (explode("\n", $ai['result']->explanation) as $line)
-            <p class="small mb-1 text-break">{{ $line }}</p>
-        @endforeach
-        <p class="small">Đánh giá lúc {{ \App\Support\DisplayDate::format($ai['result']->evaluated_at) }} · Công thức {{ $ai['result']->formula_version }}</p>
+        <div class="row g-3 mb-3">
+            @foreach ($skillGroups as [$label, $skills, $tone, $icon, $emptyText])
+                <div class="col-md-6">
+                    <div class="ai-evaluation-skill-group ai-evaluation-skill-group-{{ $tone }}">
+                        <h3 class="h6 mb-2">
+                            <i class="bi bi-{{ $icon }} me-1" aria-hidden="true"></i>
+                            {{ $label }}
+                        </h3>
+                        @php($skillNames = collect($skills)->pluck('name')->filter())
+                        @if ($skillNames->isNotEmpty())
+                            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" role="list">
+                                @foreach ($skillNames as $name)
+                                    <li class="ai-evaluation-skill">{{ $name }}</li>
+                                @endforeach
+                            </ul>
+                        @else
+                            <p class="small text-body-secondary mb-0">{{ $emptyText }}</p>
+                        @endif
+                    </div>
+                </div>
+            @endforeach
+        </div>
+        <p class="small text-body-secondary mb-2">
+            Đánh giá lúc {{ \App\Support\DisplayDate::format($result->evaluated_at) }} · Công thức {{ $result->formula_version }}
+        </p>
     @elseif (in_array($ai['state'], ['pending', 'processing']))
         <p>AI đang chờ hoặc đang xử lý. Kết quả sẽ tự cập nhật trong khi bạn xử lý hồ sơ.</p>
     @else

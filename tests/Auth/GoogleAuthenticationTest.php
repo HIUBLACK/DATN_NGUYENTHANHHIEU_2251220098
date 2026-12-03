@@ -13,6 +13,7 @@ use GuzzleHttp\Psr7\Response;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Password;
 use Laravel\Socialite\Facades\Socialite;
 use Laravel\Socialite\Two\GoogleProvider;
@@ -245,6 +246,7 @@ class GoogleAuthenticationTest extends TestCase
 
     public function test_provider_failure_does_not_expose_tokens_and_clears_pending_state(): void
     {
+        Log::spy();
         $state = $this->begin();
         $this->http->append(new Response(500, [], 'fake-sensitive-provider-response'));
         $response = $this->get(route('google.callback', ['state' => $state, 'code' => 'fake-sensitive-code']));
@@ -253,6 +255,13 @@ class GoogleAuthenticationTest extends TestCase
         $this->assertNull(session('google_flow'));
         $this->assertNull(session('state'));
         $this->assertGuest();
+        Log::shouldHaveReceived('warning')->once()->with('Google OAuth callback failed.', [
+            'reason' => 'google_http_error',
+            'flow' => 'login',
+            'exception' => \GuzzleHttp\Exception\ServerException::class,
+            'status' => 500,
+            'stage' => 'token_exchange',
+        ]);
     }
 
     public function test_account_locked_during_google_link_is_revoked(): void

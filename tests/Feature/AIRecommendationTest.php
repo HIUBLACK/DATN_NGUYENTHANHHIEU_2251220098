@@ -208,6 +208,12 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         $service->page($candidate);
         $run = RecommendationRun::firstOrFail();
         $this->finish($run, $this->targets($jobs));
+        $this->assertCount(1, $service->page($candidate)['recommendations']);
+        $jobs[0]->forceFill(['deleted_at' => now()])->save();
+        $this->assertCount(0, $service->page($candidate)['recommendations']);
+        $this->assertCount(0, $service->statusPage($candidate, $run->id, [])['recommendations']);
+        $this->assertDatabaseHas('recommendation_items', ['recommendation_run_id' => $run->id, 'job_id' => $jobs[0]->id]);
+        $jobs[0]->forceFill(['deleted_at' => null])->save();
         $jobs[0]->forceFill(['status' => 'closed'])->save();
         $this->assertCount(0, $service->page($candidate)['recommendations']);
         foreach (['paused', 'blocked'] as $status) {

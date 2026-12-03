@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\AdminJobStatusRequest;
 use App\Services\AdminJobService;
+use App\Support\JobInput;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
 
@@ -17,7 +18,7 @@ class AdminJobController extends Controller
             $filters = $request->validate([
                 'q' => ['nullable', 'string', 'max:150'],
                 'status' => ['nullable', 'in:draft,open,paused,closed,blocked'],
-                'review' => ['nullable', 'in:draft,pending,approved,rejected'],
+                'review' => ['nullable', 'in:'.implode(',', array_keys(JobInput::REVIEWS))],
             ]);
             $data = ['records' => $jobs->listing($filters)];
         } else {

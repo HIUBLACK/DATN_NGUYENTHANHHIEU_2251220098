@@ -81,7 +81,7 @@ class CandidateSavedJobsTest extends AuthenticatedDemoTestCase
     {
         $this->saveJob();
         $this->get(route('candidate.saved'))->assertOk()->assertViewHas('savedJobs', fn ($jobs) => $jobs->total() === 1)
-            ->assertSee('Đã lưu:')->assertDontSee('Thêm/bỏ tin ẩn minh họa');
+            ->assertSee('Đã lưu ngày')->assertDontSee('Thêm/bỏ tin ẩn minh họa');
         $this->flushSession();
         $this->loginDemoUser(UserRole::Candidate);
         $this->get(route('candidate.saved'))->assertOk()->assertViewHas('savedJobs', fn ($jobs) => $jobs->total() === 0)
@@ -94,8 +94,10 @@ class CandidateSavedJobsTest extends AuthenticatedDemoTestCase
         foreach (['closed', 'paused', 'open'] as $status) {
             DB::table('jobs')->where('id', $this->job->id)->update(['status' => $status, 'expires_at' => now()->subDay()]);
             $response = $this->get(route('candidate.saved'))->assertOk()->assertSee($this->input['title'])
-                ->assertSee('Không nhận ứng tuyển')->assertDontSee($this->input['description']);
-            $this->assertFalse($response->viewData('savedJobs')->first()['card']['can_view']);
+                ->assertDontSee($this->input['description']);
+            $card = $response->viewData('savedJobs')->first()['card'];
+            $this->assertSame($status === 'open' ? 'expired' : $status, $card['status']);
+            $this->assertFalse($card['can_view']);
             $this->get(route('jobs.show', $this->job->id))->assertNotFound();
             $this->post(route('candidate.save', $this->job->id), ['saved' => 1])->assertSessionHasErrors('saved');
         }

@@ -403,3 +403,73 @@
     scroll-margin-top: 110px;
 }
 
+.ai-evaluation-metric,
+.ai-evaluation-skill-group {
+    height: 100%;
+    padding: 1rem;
+    border: 1px solid var(--ai-panel-border);
+    border-radius: 0.875rem;
+    background: var(--ai-panel-background);
+}
+
+.ai-evaluation-metric-fit {
+    --ai-panel-border: #b9d9fb;
+    --ai-panel-background: #edf6ff;
+    --ai-accent: #0069d1;
+}
+
+.ai-evaluation-metric-semantic {
+    --ai-panel-border: #ddd2fb;
+    --ai-panel-background: #f6f2ff;
+    --ai-accent: #7250b5;
+}
+
+.ai-evaluation-metric-skills,
+.ai-evaluation-skill-group-matched {
+    --ai-panel-border: #c4e6d7;
+    --ai-panel-background: #f0faf5;
+    --ai-accent: #147a58;
+    --ai-chip-background: #d8f1e5;
+}
+
+.ai-evaluation-skill-group-missing {
+    --ai-panel-border: #eedbb9;
+    --ai-panel-background: #fff9ee;
+    --ai-accent: #83521b;
+    --ai-chip-background: #faeacb;
+}
+
+.ai-evaluation-metric h3 i,
+.ai-evaluation-skill-group h3 i {
+    color: var(--ai-accent);
+}
+
+.ai-evaluation-score {
+    color: var(--ai-accent);
+    font-size: 1.65rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.progress.ai-evaluation-progress {
+    height: 0.6rem;
+    border-radius: 1rem;
+    background-color: var(--ai-panel-border);
+}
+
+.ai-evaluation-progress .progress-bar {
+    border-radius: inherit;
+    background-color: var(--ai-accent);
+}
+
+.ai-evaluation-skill {
+    max-width: 100%;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    background: var(--ai-chip-background);
+    color: var(--ai-accent);
+    font-size: 0.875rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+

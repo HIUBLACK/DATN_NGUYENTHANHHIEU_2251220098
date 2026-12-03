@@ -10,6 +10,7 @@ use App\Models\Company;
 use App\Models\Job;
 use App\Models\User;
 use App\Notifications\ApplicationReceipt;
+use App\Support\RecoveryWindow;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
@@ -33,6 +34,39 @@ class RecruiterApplicationService
         return Application::whereHas('job.company', function (Builder $query) use ($user) {
             $query->where('recruiter_id', $user->id)->where('status', 'active');
         });
+    }
+
+    /** Bộ lọc dành cho danh sách quản lý. Chi tiết và các quan hệ lịch sử vẫn dùng owned(). */
+    public function listing(User $user, bool $archived): Builder
+    {
+        $query = $this->owned($user);
+
+        return $archived
+            ? $query->where('recruiter_archived_at', '>', RecoveryWindow::cutoff()->format('Y-m-d H:i:s.u'))
+            : $query->whereNull('recruiter_archived_at');
+    }
+
+    /** Khóa cùng thứ tự với luồng đổi trạng thái và AI Screening. */
+    public function setArchived(User $actor, string $publicId, bool $archived, string $expectedUpdatedAt): void
+    {
+        DB::transaction(function () use ($actor, $publicId, $archived, $expectedUpdatedAt) {
+            $application = $this->lockOwned($actor, $publicId);
+            $gate = Gate::forUser($actor->fresh());
+            $gate->authorize('manageArchive', $application);
+
+            if (($application->recruiter_archived_at !== null) === $archived) {
+                return;
+            }
+            if (! $archived) {
+                $gate->authorize('restoreArchive', $application);
+            }
+            if ($application->getRawOriginal('updated_at') !== $expectedUpdatedAt) {
+                throw ValidationException::withMessages(['archive' => 'Hồ sơ đã thay đổi. Vui lòng tải lại trang.']);
+            }
+
+            $application->recruiter_archived_at = $archived ? now('UTC') : null;
+            $application->save();
+        }, 3);
     }
 
     public function changeStatus(User $actor, string $publicId, array $input): void

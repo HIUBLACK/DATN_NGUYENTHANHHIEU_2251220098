@@ -11,6 +11,7 @@ use App\Services\RecruiterApplicationService;
 use App\Services\RecruiterJobService;
 use App\Support\CandidateCatalog;
 use App\Support\JobInput;
+use App\Support\RecoveryWindow;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
@@ -28,8 +29,17 @@ class RecruiterJobController extends Controller
             'q' => ['nullable', 'string', 'max:150'],
             'activity' => ['nullable', 'in:'.implode(',', array_keys(JobInput::STATUSES))],
             'moderation' => ['nullable', 'in:'.implode(',', array_keys(JobInput::REVIEWS))],
+            'visibility' => ['nullable', 'in:deleted'],
         ]);
-        $jobs = Job::with('latestVersion', 'publishedVersion')->whereHas('company', fn ($query) => $query->where('recruiter_id', $request->user()->id));
+        $showDeleted = ($filters['visibility'] ?? null) === 'deleted';
+        $jobs = Job::with('company', 'latestVersion', 'publishedVersion')
+            ->whereHas('company', fn ($query) => $query->where('recruiter_id', $request->user()->id));
+        if ($showDeleted) {
+            $jobs->where('deleted_at', '>', RecoveryWindow::cutoff()->format('Y-m-d H:i:s.u'))
+                ->orderByDesc('deleted_at');
+        } else {
+            $jobs->notDeleted();
+        }
         if (! empty($filters['q'])) {
             $jobs->whereHas('latestVersion', fn ($query) => $query->where('title', 'like', '%'.addcslashes($filters['q'], '%_\\').'%'));
         }
@@ -43,7 +53,25 @@ class RecruiterJobController extends Controller
         return view('employer.jobs', $this->layout('jobs', 'Quản lý tin tuyển dụng') + [
             'jobs' => $jobs->latest('id')->paginate(10)->withQueryString(),
             'canCreateJob' => Gate::allows('create', Job::class),
+            'showDeleted' => $showDeleted,
         ]);
+    }
+
+    public function destroy(Request $request, int $job): RedirectResponse
+    {
+        $data = $request->validate(['job_updated_at' => ['required', 'date_format:Y-m-d H:i:s.u']]);
+        $this->jobs->delete($request->user(), $job, $data['job_updated_at']);
+
+        return redirect()->route('recruiter.jobs')->with('job_notice', 'Đã xóa tin tuyển dụng.');
+    }
+
+    public function restore(Request $request, int $job): RedirectResponse
+    {
+        $data = $request->validate(['job_updated_at' => ['required', 'date_format:Y-m-d H:i:s.u']]);
+        $this->jobs->restore($request->user(), $job, $data['job_updated_at']);
+
+        return redirect()->route('recruiter.jobs', ['visibility' => 'deleted'])
+            ->with('job_notice', 'Đã khôi phục tin. Tin hiện chưa hiển thị công khai.');
     }
 
     public function create(Request $request): View
@@ -116,17 +144,19 @@ class RecruiterJobController extends Controller
         $sort = $request->query('sort');
         $sort = in_array($sort, ['score', 'score_low'], true) ? $sort : '';
         $applicantsTab = $request->query('tab') === 'applications';
+        $showArchived = $request->query('visibility') === 'archived';
         $actor = $request->user();
-        $query = $applicationService->owned($actor)->where('job_id', $record->id)
+        $query = $applicationService->listing($actor, $showArchived)->where('job_id', $record->id)
             ->with(['candidate', 'jobVersion', 'job.company']);
         $evaluations->filterList($query, '', $sort);
         $applications = $query->orderByDesc('applied_at')->orderByDesc('id')->paginate(15)
-            ->appends(['tab' => 'applications', 'sort' => $sort ?: null]);
+            ->appends(['tab' => 'applications', 'sort' => $sort ?: null, 'visibility' => $showArchived ? 'archived' : null]);
 
         return view('employer.job-detail', $this->layout('job-detail', 'Chi tiết và xem trước tin tuyển dụng') + [
             'job' => $record, 'version' => $this->jobs->latest($record),
             'versions' => $record->versions()->with('moderationLog')->orderByDesc('version_number')->get(),
             'applications' => $applications, 'applicantsTab' => $applicantsTab, 'applicantsSort' => $sort,
+            'showArchived' => $showArchived,
             'aiSummaries' => $evaluations->summaries($actor, $applications, storedOnly: true),
             'statusLabels' => app(CandidateCatalog::class)->statuses(),
             'statusTones' => ['applied' => 'pending', 'reviewing' => 'pending', 'interview' => 'pending',

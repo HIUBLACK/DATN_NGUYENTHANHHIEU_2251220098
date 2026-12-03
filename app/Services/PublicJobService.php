@@ -15,6 +15,7 @@ class PublicJobService
     public function query(): Builder
     {
         return Job::with(['company', 'publishedVersion.skillRequirements'])
+            ->notDeleted()
             ->where('status', 'open')->where('expires_at', '>', now())
             ->whereHas('publishedVersion', function (Builder $query) {
                 $query->whereColumn('job_versions.job_id', 'jobs.id')->where('review_status', 'approved')

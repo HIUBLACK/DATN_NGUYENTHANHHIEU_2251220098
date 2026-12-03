@@ -2,11 +2,13 @@
 
 namespace App\Policies;
 
+use App\Enums\ApplicationStatus;
 use App\Enums\CompanyStatus;
 use App\Enums\UserRole;
 use App\Enums\UserStatus;
 use App\Models\Application;
 use App\Models\User;
+use App\Support\RecoveryWindow;
 use Illuminate\Auth\Access\Response;
 
 class ApplicationPolicy
@@ -48,6 +50,22 @@ class ApplicationPolicy
     {
         return $user->status === UserStatus::Active && $this->recruiterOwns($user, $application)
             && $application->isInProgress();
+    }
+
+    public function manageArchive(User $user, Application $application): bool
+    {
+        return $this->viewNotes($user, $application)
+            && in_array($application->status, [
+                ApplicationStatus::Hired,
+                ApplicationStatus::Rejected,
+                ApplicationStatus::Withdrawn,
+            ], true);
+    }
+
+    public function restoreArchive(User $user, Application $application): bool
+    {
+        return RecoveryWindow::contains($application->recruiter_archived_at)
+            && $this->manageArchive($user, $application);
     }
 
     private function candidateOwns(User $user, Application $application): bool

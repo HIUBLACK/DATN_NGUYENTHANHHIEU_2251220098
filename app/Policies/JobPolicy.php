@@ -10,6 +10,7 @@ use App\Enums\UserStatus;
 use App\Models\Company;
 use App\Models\Job;
 use App\Models\User;
+use App\Support\RecoveryWindow;
 
 class JobPolicy
 {
@@ -31,6 +32,7 @@ class JobPolicy
         $company = $job->company;
 
         return (! $user || $user->status === UserStatus::Active)
+            && $job->deleted_at === null
             && $job->status === JobStatus::Open
             && $job->published_version_id !== null
             && $version?->id === $job->published_version_id
@@ -53,7 +55,7 @@ class JobPolicy
 
     public function update(User $user, Job $job): bool
     {
-        return $this->owns($user, $job) && $job->company->status === CompanyStatus::Active
+        return $this->operate($user, $job)
             && ! $job->hasExpired()
             && ! in_array($job->status, [JobStatus::Blocked, JobStatus::Closed], true);
     }
@@ -65,7 +67,15 @@ class JobPolicy
 
     public function delete(User $user, Job $job): bool
     {
-        return false;
+        return $this->owns($user, $job) && $job->company->status === CompanyStatus::Active
+            && $job->status !== JobStatus::Blocked;
+    }
+
+    public function restore(User $user, Job $job): bool
+    {
+        return $this->delete($user, $job)
+            && RecoveryWindow::contains($job->deleted_at)
+            && $job->activityLogs()->where('action', 'job.delete')->latest('id')->value('actor_id') === $user->id;
     }
 
     public function viewManagement(User $user, Job $job): bool
@@ -75,8 +85,7 @@ class JobPolicy
 
     public function operate(User $user, Job $job): bool
     {
-        return $this->owns($user, $job) && $job->company->status === CompanyStatus::Active
-            && $job->status !== JobStatus::Blocked;
+        return $job->deleted_at === null && $this->delete($user, $job);
     }
 
     private function owns(User $user, Job $job): bool

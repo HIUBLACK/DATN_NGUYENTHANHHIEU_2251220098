@@ -38,6 +38,10 @@ Route::post('/nha-tuyen-dung/quan-ly/ho-so/{id}/trang-thai', [RecruiterApplicati
     ->whereUuid('id')->middleware('throttle:30,1')->block()->name('recruiter.application-status');
 Route::post('/nha-tuyen-dung/quan-ly/ho-so/{id}/ghi-chu', [RecruiterApplicationController::class, 'note'])
     ->whereUuid('id')->middleware('throttle:30,1')->block()->name('recruiter.application-note');
+Route::post('/nha-tuyen-dung/quan-ly/ho-so/{id}/luu-tru', [RecruiterApplicationController::class, 'archive'])
+    ->whereUuid('id')->middleware('throttle:30,1')->block()->name('recruiter.application-archive');
+Route::post('/nha-tuyen-dung/quan-ly/ho-so/{id}/khoi-phuc', [RecruiterApplicationController::class, 'archive'])
+    ->whereUuid('id')->middleware('throttle:30,1')->block()->name('recruiter.application-restore');
 
 foreach ($recruiterPages as $path => [$page, $title, $section]) {
     $name = match ($path) {
@@ -66,6 +70,10 @@ Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung', [RecruiterJobController::cl
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/tao', [RecruiterJobController::class, 'create'])->block()->name('recruiter.job-create');
 Route::post('/nha-tuyen-dung/quan-ly/tin-tuyen-dung', [RecruiterJobController::class, 'store'])->middleware('throttle:20,1')->block()->name('recruiter.job-store');
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}', [RecruiterJobController::class, 'show'])->whereNumber('job')->name('recruiter.job-detail');
+Route::delete('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}', [RecruiterJobController::class, 'destroy'])
+    ->whereNumber('job')->middleware('throttle:20,1')->block()->name('recruiter.job-delete');
+Route::post('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}/khoi-phuc', [RecruiterJobController::class, 'restore'])
+    ->whereNumber('job')->middleware('throttle:20,1')->block()->name('recruiter.job-restore');
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}/phien-ban/{version}/trang-thai-ai', [RecruiterJobController::class, 'analysisStatus'])
     ->whereNumber(['job', 'version'])->middleware('throttle:60,1')->name('recruiter.job-ai-status');
 Route::get('/nha-tuyen-dung/quan-ly/tin-tuyen-dung/{job}/chinh-sua', [RecruiterJobController::class, 'edit'])->whereNumber('job')->name('recruiter.job-edit');

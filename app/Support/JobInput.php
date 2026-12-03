@@ -11,7 +11,13 @@ class JobInput
 
     public const STATUSES = ['draft' => 'Bản nháp', 'open' => 'Đang mở', 'paused' => 'Tạm dừng', 'closed' => 'Đã đóng', 'blocked' => 'Bị khóa'];
 
-    public const REVIEWS = ['draft' => 'Chưa gửi duyệt', 'pending' => 'Chờ duyệt', 'approved' => 'Đã duyệt', 'rejected' => 'Bị từ chối'];
+    public const REVIEWS = [
+        'draft' => 'Chưa gửi duyệt',
+        'pending' => 'Chờ duyệt',
+        'approved' => 'Đã duyệt',
+        'rejected' => 'Bị từ chối',
+        'cancelled' => 'Đã hủy yêu cầu duyệt',
+    ];
 
     public const MODES = ['onsite' => 'Tại văn phòng', 'remote' => 'Từ xa', 'hybrid' => 'Kết hợp'];
 

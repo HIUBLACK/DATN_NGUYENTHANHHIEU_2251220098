@@ -28,9 +28,16 @@ class Job extends Model
             'published_version_id' => 'integer',
             'published_at' => 'datetime',
             'expires_at' => 'datetime',
+            'deleted_at' => 'datetime',
             'created_at' => 'datetime',
             'updated_at' => 'datetime',
         ];
+    }
+
+    /** Chỉ áp dụng ở truy vấn cần tin chưa xóa. Quan hệ lịch sử vẫn truy cập được. */
+    public function scopeNotDeleted(Builder $query): Builder
+    {
+        return $query->whereNull('jobs.deleted_at');
     }
 
     public function company(): BelongsTo

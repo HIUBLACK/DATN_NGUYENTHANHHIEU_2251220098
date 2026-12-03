@@ -49,7 +49,7 @@ class RecruiterJobService
                         break;
                     }
                 }
-                if (! $changed) {
+                if (! $changed && $original->review_status !== JobReviewStatus::Cancelled) {
                     throw ValidationException::withMessages(['job' => 'Bạn chưa thay đổi nội dung tin tuyển dụng.']);
                 }
             }
@@ -66,7 +66,8 @@ class RecruiterJobService
 
     public function reviewBaseline(Job $job): array
     {
-        $version = $job->publishedVersion ?? $this->latest($job);
+        $latest = $this->latest($job);
+        $version = $job->publishedVersion ?? $latest;
         $data = $this->formData($version);
         $labels = [
             'ward_code' => \App\Support\VietnamAddress::ward($version->ward_code)['name'] ?? null,
@@ -80,7 +81,7 @@ class RecruiterJobService
         return [
             'label' => ($job->published_version_id ? 'Bản công khai' : 'Bản đã lưu').' V'.$version->version_number,
             'values' => $data,
-            'savedValues' => $this->formData($this->latest($job)),
+            'savedValues' => $latest->review_status === JobReviewStatus::Cancelled ? null : $this->formData($latest),
             'labels' => $labels,
         ];
     }
@@ -118,7 +119,7 @@ class RecruiterJobService
             [$user, $job] = $this->lockJob($actor, $id, 'update');
             $version = $this->editableVersion($job, $data);
             if ($version->review_status !== JobReviewStatus::Draft) {
-                // Approved/rejected là lịch sử bất biến; POST/PUT mới tạo bản sao để chỉnh sửa.
+                // Bản đã xử lý hoặc đã hủy là lịch sử; chỉnh sửa tạo bản nháp từ bản sao.
                 // Bản mới không được kế thừa kết quả/token AI của nội dung phiên bản cũ.
                 $copy = $version->replicate([
                     'pending_slot', 'submitted_at', 'reviewed_at',
@@ -186,6 +187,59 @@ class RecruiterJobService
             $job->save();
             $this->log($user, $job, $old, $action === 'reopen' ? 'job.open' : 'job.'.$action);
         });
+    }
+
+    /** Khóa tin trước phiên bản để xếp thứ tự với ứng tuyển, kiểm duyệt và AI. */
+    public function delete(User $actor, int $id, string $expectedUpdatedAt): void
+    {
+        DB::transaction(function () use ($actor, $id, $expectedUpdatedAt) {
+            [$user, $job] = $this->lockJob($actor, $id, 'delete');
+            if ($job->deleted_at !== null) {
+                return;
+            }
+            $this->ensureCurrentJob($job, $expectedUpdatedAt);
+            $pending = $job->versions()->where('review_status', JobReviewStatus::Pending)
+                ->lockForUpdate()->first();
+            if ($pending) {
+                $pending->review_status = JobReviewStatus::Cancelled;
+                $pending->save();
+            }
+
+            $job->deleted_at = now('UTC');
+            $job->save();
+            app(AIJobAnalysisService::class)->cancelForDeletedJob($job);
+            $this->log($user, $job, $job->status, 'job.delete', [
+                'deleted_at' => $job->getRawOriginal('deleted_at'),
+                'cancelled_version_id' => $pending?->id,
+            ], ['deleted_at' => null]);
+        }, 3);
+    }
+
+    /** Khôi phục dữ liệu quản lý. Tin chỉ công khai sau thao tác mở hoặc duyệt riêng. */
+    public function restore(User $actor, int $id, string $expectedUpdatedAt): void
+    {
+        DB::transaction(function () use ($actor, $id, $expectedUpdatedAt) {
+            [$user, $job] = $this->lockJob($actor, $id, 'restore');
+            $this->ensureCurrentJob($job, $expectedUpdatedAt);
+            $published = $job->publishedVersionQuery()->lockForUpdate()->first();
+            $oldStatus = $job->status;
+            $deletedAt = $job->getRawOriginal('deleted_at');
+            $job->deleted_at = null;
+            $job->status = $published?->review_status === JobReviewStatus::Approved
+                ? JobStatus::Paused : JobStatus::Draft;
+            $job->save();
+            $this->log($user, $job, $oldStatus, 'job.restore', ['deleted_at' => null], ['deleted_at' => $deletedAt]);
+            if ($published?->ai_error_code === 'job_deleted') {
+                app(AIJobAnalysisService::class)->afterApproval($published->id);
+            }
+        }, 3);
+    }
+
+    private function ensureCurrentJob(Job $job, string $expectedUpdatedAt): void
+    {
+        if ($job->getRawOriginal('updated_at') !== $expectedUpdatedAt) {
+            throw ValidationException::withMessages(['job' => 'Tin đã thay đổi. Vui lòng tải lại trang trước khi thao tác.']);
+        }
     }
 
     public function formData(JobVersion $version): array
@@ -302,15 +356,15 @@ class RecruiterJobService
         }
     }
 
-    private function log(User $actor, Job $job, ?JobStatus $old, string $action): void
+    private function log(User $actor, Job $job, ?JobStatus $old, string $action, array $new = [], array $previous = []): void
     {
         $log = new ActivityLog;
         $log->actor_id = $actor->id;
         $log->subject_type = 'job';
         $log->subject_id = $job->id;
         $log->action = $action;
-        $log->old_values = $old ? ['status' => $old->value, 'status_before_block' => null] : null;
-        $log->new_values = ['status' => $job->status->value, 'status_before_block' => null];
+        $log->old_values = $old ? ['status' => $old->value, 'status_before_block' => null] + $previous : null;
+        $log->new_values = ['status' => $job->status->value, 'status_before_block' => null] + $new;
         $log->save();
     }
 }

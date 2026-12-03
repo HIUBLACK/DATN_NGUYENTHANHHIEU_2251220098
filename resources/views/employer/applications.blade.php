@@ -42,6 +42,9 @@
                 </select>
             </div>
             <div class="col-md-3">
+                @include('employer.application-archive-filter', ['archiveFilterId' => 'application-visibility'])
+            </div>
+            <div class="col-md-3">
                 <button type="submit" class="btn btn-outline-dark">
                     <i class="bi bi-search" aria-hidden="true"></i> Tìm kiếm
                 </button>

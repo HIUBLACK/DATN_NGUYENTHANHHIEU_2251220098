@@ -69,7 +69,7 @@ class SavedJobService
         $version = $job->publishedVersion;
         $company = $job->company;
         // Closed/paused/expired jobs expose only approved card metadata, never full content.
-        if (! in_array($job->status, [JobStatus::Open, JobStatus::Closed, JobStatus::Paused], true)
+        if ($job->deleted_at || ! in_array($job->status, [JobStatus::Open, JobStatus::Closed, JobStatus::Paused], true)
             || ! $version || $version->job_id !== $job->id || $version->review_status !== JobReviewStatus::Approved
             || $company?->status !== CompanyStatus::Active
             || $company->recruiter?->status !== UserStatus::Active

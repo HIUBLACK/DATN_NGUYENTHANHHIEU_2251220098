@@ -6,6 +6,8 @@ use App\Enums\UserRole;
 use App\Enums\UserStatus;
 use App\Models\CandidateProfile;
 use App\Models\User;
+use GuzzleHttp\Exception\ConnectException;
+use GuzzleHttp\Exception\RequestException;
 use Illuminate\Contracts\Encryption\DecryptException;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\RedirectResponse;
@@ -14,9 +16,11 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\ValidationException;
 use Laravel\Socialite\Facades\Socialite;
+use Laravel\Socialite\Two\InvalidStateException;
 use Throwable;
 
 class GoogleAuthService
@@ -67,7 +71,13 @@ class GoogleAuthService
         try {
             // Socialite tiêu thụ và kiểm tra state; không dùng stateless/userFromToken.
             $google = Socialite::driver('google')->user();
+        } catch (InvalidStateException) {
+            Log::warning('Google OAuth callback failed.', ['reason' => 'invalid_state', 'flow' => $context]);
+
+            return $this->failure($request, 'Phiên xác thực Google không khớp. Hãy mở trang đăng nhập và bắt đầu lại trong cùng một tab.', $context);
         } catch (Throwable $exception) {
+            $this->logCallbackFailure($exception, $context);
+
             return $this->failure($request, 'Không thể xác minh Google. Vui lòng bắt đầu lại.', $context);
         }
         $subject = $google->getId();
@@ -104,6 +114,31 @@ class GoogleAuthService
         } catch (ValidationException|UniqueConstraintViolationException $exception) {
             return $this->failure($request, 'Không thể đăng nhập hoặc liên kết Google với tài khoản này.', $context);
         }
+    }
+
+    /** Chỉ ghi mã lỗi đã biết. Exception và phản hồi gốc có thể chứa thông tin OAuth. */
+    private function logCallbackFailure(Throwable $exception, string $context): void
+    {
+        $details = ['reason' => 'provider_error', 'flow' => $context, 'exception' => $exception::class];
+        if ($exception instanceof ConnectException) {
+            $details['reason'] = 'connection_failed';
+            $details['curl_errno'] = (int) ($exception->getHandlerContext()['errno'] ?? 0);
+        } elseif ($exception instanceof RequestException && $exception->hasResponse()) {
+            $response = $exception->getResponse();
+            $body = json_decode((string) $response->getBody(), true);
+            $code = is_array($body) ? ($body['error'] ?? null) : null;
+            $knownErrors = ['invalid_client', 'invalid_grant', 'invalid_request', 'unauthorized_client',
+                'redirect_uri_mismatch', 'deleted_client', 'access_denied'];
+            $details['reason'] = in_array($code, $knownErrors, true) ? $code : 'google_http_error';
+            $details['status'] = $response->getStatusCode();
+            $details['stage'] = match ($exception->getRequest()->getUri()->getPath()) {
+                '/oauth2/v4/token', '/token' => 'token_exchange',
+                '/oauth2/v3/userinfo' => 'userinfo',
+                default => 'provider',
+            };
+        }
+
+        Log::warning('Google OAuth callback failed.', $details);
     }
 
     public function pending(Request $request): array

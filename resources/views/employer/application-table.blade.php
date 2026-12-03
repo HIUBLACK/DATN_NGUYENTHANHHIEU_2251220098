@@ -24,6 +24,12 @@
                         <td>
                             {{ \App\Support\DisplayDate::format($application->applied_at) }}
                             <p class="small mb-0">Lượt {{ $application->attempt_no }}/2</p>
+                            @if ($application->recruiter_archived_at)
+                                <p class="small mb-0 text-muted">
+                                    Đã lưu trữ {{ \App\Support\DisplayDate::format($application->recruiter_archived_at) }}
+                                </p>
+                                @include('employer.recovery-days', ['removedAt' => $application->recruiter_archived_at])
+                            @endif
                         </td>
                         <td>
                             @include('employer.application-status-badge')
@@ -39,6 +45,24 @@
                                 <a class="btn btn-outline-dark btn-sm" href="{{ route('recruiter.application-pdf', $application->public_id) }}" target="_blank" rel="noopener">
                                     <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Xem CV
                                 </a>
+                                @if ($application->recruiter_archived_at)
+                                    @can('restoreArchive', $application)
+                                        <form method="post" action="{{ route('recruiter.application-restore', $application->public_id) }}">
+                                            @csrf
+                                            <input type="hidden" name="updated_at" value="{{ $application->getRawOriginal('updated_at') }}">
+                                            <button type="submit" class="btn btn-outline-primary btn-sm">
+                                                <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Khôi phục
+                                            </button>
+                                        </form>
+                                    @endcan
+                                @else
+                                    @can('manageArchive', $application)
+                                        <button type="button" class="btn btn-outline-secondary btn-sm"
+                                            data-bs-toggle="modal" data-bs-target="#archive-{{ $application->public_id }}">
+                                            <i class="bi bi-archive" aria-hidden="true"></i> Lưu trữ
+                                        </button>
+                                    @endcan
+                                @endif
                             </div>
                         </td>
                     </tr>
@@ -51,6 +75,13 @@
         </table>
     </div>
 </div>
+@unless ($showArchived)
+    @foreach ($applications as $application)
+        @can('manageArchive', $application)
+            @include('employer.application-archive-modal')
+        @endcan
+    @endforeach
+@endunless
 <div class="mt-4">
     {{ $applications->links('pagination::bootstrap-5') }}
 </div>

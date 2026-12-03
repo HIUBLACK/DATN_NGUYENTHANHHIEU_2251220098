@@ -87,7 +87,13 @@
             <tbody>
                 @forelse ($audit as $event)
                     <tr>
-                        <td>{{ ['job.create' => 'Tạo tin', 'job.open' => 'Mở tin', 'job.pause' => 'Tạm dừng', 'job.close' => 'Đóng tin', 'job.block' => 'Chặn tin', 'job.unblock' => 'Mở chặn'][$event->action] ?? $event->action }}</td>
+                        <td>
+                            {{ [
+                                'job.create' => 'Tạo tin', 'job.open' => 'Mở tin', 'job.pause' => 'Tạm dừng',
+                                'job.close' => 'Đóng tin', 'job.block' => 'Chặn tin', 'job.unblock' => 'Mở chặn',
+                                'job.delete' => 'Xóa tin', 'job.restore' => 'Khôi phục tin',
+                            ][$event->action] ?? $event->action }}
+                        </td>
                         <td>{{ App\Support\JobInput::STATUSES[$event->old_values['status'] ?? ''] ?? '—' }} → {{ App\Support\JobInput::STATUSES[$event->new_values['status']] }}</td>
                         <td>{{ $event->actor->name }}</td>
                         <td>{{ App\Support\DisplayDate::format($event->created_at) }}</td>

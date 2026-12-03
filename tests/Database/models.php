@@ -89,6 +89,18 @@ try {
         $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
         $migrationOptions['--path'] = array_values(array_diff($paths, [$cleanupMigration]));
     }
+    $jobDeletionMigration = 'database/migrations/2026_11_30_110000_add_recruiter_job_soft_deletion.php';
+    $pendingJobDeletion = ! $original->table('migrations')->where('migration', basename($jobDeletionMigration, '.php'))->exists();
+    if ($pendingJobDeletion) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$jobDeletionMigration]));
+    }
+    $applicationArchiveMigration = 'database/migrations/2026_11_30_120000_add_recruiter_archive_to_applications.php';
+    $pendingApplicationArchive = ! $original->table('migrations')->where('migration', basename($applicationArchiveMigration, '.php'))->exists();
+    if ($pendingApplicationArchive) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$applicationArchiveMigration]));
+    }
     if (Artisan::call('migrate', $migrationOptions) !== 0) {
         throw new RuntimeException('Cannot prepare model test schema.');
     }
@@ -180,6 +192,12 @@ try {
     if ($pendingCleanup && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$cleanupMigration], '--force' => true]) !== 0) {
         throw new RuntimeException('Cannot apply unused-column cleanup on isolated database.');
     }
+    if ($pendingJobDeletion && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$jobDeletionMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply job deletion migration on isolated database.');
+    }
+    if ($pendingApplicationArchive && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$applicationArchiveMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply application archive migration on isolated database.');
+    }
     $phpArguments = in_array('--with-gd', $argv, true) ? ['-d', 'extension=gd'] : [];
     $testArguments = in_array('--moderation', $argv, true) ? ['--filter', 'JobModerationTest|RecruiterJobTest|AdminPageTest|AuthenticationTest|PoliciesTest|GooglePreparationTest|GooglePasswordSetupTest|PasswordRecoveryTest'] : [];
     if (in_array('--matching', $argv, true)) {
@@ -238,6 +256,12 @@ try {
     }
     if (in_array('--admin-jobs', $argv, true)) {
         $testArguments = ['--filter', 'AdminJobsTest|AdminPageTest|AdminManagementTest|RecruiterJobTest|JobModerationTest'];
+    }
+    if (in_array('--job-deletion', $argv, true)) {
+        $testArguments = ['--filter', 'RecruiterJobDeletionTest|RecruiterJobTest|JobModerationTest|AdminJobsTest|CandidateApplicationsTest|CandidateSavedJobsTest|AIRecommendationTest|AIJobAnalysisTest|AIApplicationEvaluationTest|MessagingTest|RecruiterDashboardTest'];
+    }
+    if (in_array('--application-archive', $argv, true)) {
+        $testArguments = ['--filter', 'RecruiterApplicationsTest|RecruiterJobDeletionTest|RecruiterDashboardTest|CandidateApplicationsTest|AdminManagementTest|AIApplicationEvaluationTest|MessagingTest'];
     }
     $process = new Process([PHP_BINARY, ...$phpArguments, 'vendor/phpunit/phpunit/phpunit', '--configuration', $testConfiguration, '--fail-on-empty-test-suite', ...$testArguments], base_path(), [
         'APP_ENV' => 'testing', 'DB_URL' => false, 'DB_CONNECTION' => 'mysql',

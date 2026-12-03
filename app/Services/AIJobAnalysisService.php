@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Enums\JobReviewStatus;
 use App\Jobs\AIAnalyzeJobJob;
+use App\Models\Job;
 use App\Models\JobVersion;
 use App\Support\JobCatalog;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
@@ -35,6 +36,11 @@ class AIJobAnalysisService
     public function enqueue(int $versionId): void
     {
         DB::transaction(function () use ($versionId) {
+            $reference = JobVersion::findOrFail($versionId);
+            $job = Job::lockForUpdate()->findOrFail($reference->job_id);
+            if ($job->deleted_at !== null) {
+                return;
+            }
             $version = JobVersion::lockForUpdate()->findOrFail($versionId);
             if ($version->review_status !== JobReviewStatus::Approved
                 || ! in_array($version->ai_analysis_status, [null, 'failed'], true)) {
@@ -60,10 +66,32 @@ class AIJobAnalysisService
         });
     }
 
+    /** Gọi khi đã khóa Job. Vô hiệu token để worker cũ dừng trước khi ghi kết quả hoặc thử lại. */
+    public function cancelForDeletedJob(Job $job): void
+    {
+        DB::table('job_versions')->where('job_id', $job->id)
+            ->whereIn('ai_analysis_status', ['pending', 'processing'])
+            ->update([
+                'ai_analysis_status' => 'failed',
+                'ai_error_code' => 'job_deleted',
+                'ai_processing_token' => null,
+                'ai_lease_expires_at' => null,
+                'ai_next_retry_at' => null,
+            ]);
+    }
+
     /** Nhận quyền xử lý trong transaction ngắn; gọi Ollama ngoài khóa database. */
     public function process(int $versionId, string $token): string
     {
         $version = DB::transaction(function () use ($versionId, $token) {
+            $reference = JobVersion::find($versionId);
+            if (! $reference) {
+                return 'missing';
+            }
+            $job = Job::lockForUpdate()->findOrFail($reference->job_id);
+            if ($job->deleted_at !== null) {
+                return 'ineligible';
+            }
             $version = JobVersion::lockForUpdate()->find($versionId);
             if ($version && $version->ai_processing_token === $token && $version->ai_analysis_status === 'failed') {
                 throw new RuntimeException('Job AI analysis is terminal.');

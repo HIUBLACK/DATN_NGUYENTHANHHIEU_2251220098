@@ -215,7 +215,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
             'fragments.evaluation-'.$waiting->public_id, fn ($html) => str_contains($html, 'data-ai-state="disabled"')
                 && str_contains($html, 'disabled>')
         );
-        $this->get(route('recruiter.application-detail', ['id' => $finished->public_id]))->assertOk()->assertSee('88,00/100');
+        $this->get(route('recruiter.application-detail', ['id' => $finished->public_id]))->assertOk()->assertSeeText('88,00/100');
         $disabled = $this->applyToAnotherJob();
         $this->assertSame('applied', $disabled->fresh()->status->value);
         $this->assertSame(0, $disabled->aiEvaluations()->count());
@@ -453,8 +453,23 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
         $this->assertSame($this->application->job_version_id, $evaluation->job_version_id);
         $this->assertNotEmpty($evaluation->explanation);
         $this->assertSame('applied', $this->application->fresh()->status->value);
-        $this->get(route('recruiter.application-detail', ['id' => $this->application->public_id]))
-            ->assertOk()->assertSee('88,00/100')->assertSee('không phải xác suất trúng tuyển');
+        $detail = $this->get(route('recruiter.application-detail', ['id' => $this->application->public_id]));
+        $detail->assertOk()
+            ->assertSeeText('88,00/100')
+            ->assertSeeText('80,00/100')
+            ->assertSeeText('100,00/100')
+            ->assertSee('aria-valuenow="88"', false)
+            ->assertSee('style="width: 88%"', false)
+            ->assertSeeText('không phải xác suất trúng tuyển')
+            ->assertDontSee('Tìm thấy 1/1 kỹ năng bắt buộc')
+            ->assertDontSee('Kỹ năng chưa tìm thấy nghĩa là')
+            ->assertDontSee('60% ngữ nghĩa + 40% kỹ năng')
+            ->assertDontSee('CV snapshot revision');
+        $id = $this->application->public_id;
+        $fragment = $this->getJson(route('recruiter.evaluation-status', $id))
+            ->assertOk()->json('fragments.evaluation-'.$id);
+        $this->assertSame(3, substr_count($fragment, 'role="progressbar"'));
+        $this->assertStringNotContainsString('CV snapshot revision', $fragment);
         $this->get(route('recruiter.applications'))->assertOk()->assertSee('88,00/100');
         $this->get(route('recruiter.applications', ['sort' => 'score', 'ai_status' => 'completed']))
             ->assertOk()->assertSee('88,00/100');

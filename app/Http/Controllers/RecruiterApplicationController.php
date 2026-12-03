@@ -22,7 +22,8 @@ class RecruiterApplicationController extends Controller
 
     public function index(Request $request)
     {
-        $query = $this->applications->owned($request->user())->with(['candidate', 'jobVersion']);
+        $showArchived = $request->query('visibility') === 'archived';
+        $query = $this->applications->listing($request->user(), $showArchived)->with(['candidate', 'jobVersion', 'job.company']);
         $search = mb_substr(trim((string) $request->query('q', '')), 0, 150);
         if ($search !== '') {
             $query->whereHas('candidate', fn ($candidate) => $candidate->where('name', 'like', '%'.$search.'%'));
@@ -42,6 +43,7 @@ class RecruiterApplicationController extends Controller
             'applications' => $applications,
             'aiSummaries' => $this->evaluations->summaries($request->user(), $applications),
             'jobs' => $jobs,
+            'showArchived' => $showArchived,
         ]);
     }
 
@@ -152,6 +154,14 @@ class RecruiterApplicationController extends Controller
 
         return redirect()->route('recruiter.application-detail', ['id' => $id, 'tab' => 'notes'])
             ->with('job_notice', 'Đã lưu ghi chú nội bộ.');
+    }
+
+    public function archive(RecruiterApplicationRequest $request, string $id)
+    {
+        $archived = $request->routeIs('recruiter.application-archive');
+        $this->applications->setArchived($request->user(), $id, $archived, $request->validated('updated_at'));
+
+        return back()->with('job_notice', $archived ? 'Đã lưu trữ hồ sơ ứng tuyển.' : 'Đã khôi phục hồ sơ ứng tuyển.');
     }
 
     private function layout(string $page, string $title): array

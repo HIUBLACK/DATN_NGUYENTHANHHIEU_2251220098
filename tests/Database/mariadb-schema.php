@@ -7,6 +7,8 @@ use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
+use Illuminate\Validation\ValidationException;
+use Tests\Support\JobFixtures;
 
 require __DIR__.'/../../vendor/autoload.php';
 $app = require __DIR__.'/../../bootstrap/app.php';
@@ -182,6 +184,72 @@ try {
     DB::table('resumes')->where('candidate_id', $concurrentCandidate)->delete();
     DB::table('users')->where('id', $concurrentCandidate)->delete();
     DB::purge('schema_competing');
+
+    $fixtures = new class
+    {
+        use JobFixtures {
+            companyFixture as public;
+            completeInput as public;
+            publishFixture as public;
+        }
+    };
+    $recruiter = App\Models\User::findOrFail(insertRow('users', [
+        'name' => 'Deletion Recruiter', 'email' => 'delete-recruiter@test.invalid', 'password' => 'test-only', 'role' => 'recruiter',
+    ]));
+    $candidate = App\Models\User::findOrFail(insertRow('users', [
+        'name' => 'Deletion Candidate', 'email' => 'delete-candidate@test.invalid', 'password' => 'test-only', 'role' => 'candidate',
+    ]));
+    $admin = App\Models\User::findOrFail(insertRow('users', [
+        'name' => 'Deletion Admin', 'email' => 'delete-admin@test.invalid', 'password' => 'test-only', 'role' => 'admin',
+    ]));
+    $fixtures->companyFixture($recruiter->id);
+    $jobService = app(App\Services\RecruiterJobService::class);
+    $job = $jobService->create($recruiter, $fixtures->completeInput());
+    $published = $fixtures->publishFixture($job);
+    $jobService->saveForReview($recruiter, [
+        'title' => 'Pending V2', 'version_id' => $published->id, 'updated_at' => $published->getRawOriginal('updated_at'),
+    ] + $fixtures->completeInput(), $job->id);
+    $pending = $jobService->latest($job);
+    $job->refresh();
+    $jobTimestamp = $job->getRawOriginal('updated_at');
+    $attempts = [
+        'application' => fn () => app(App\Services\CandidateApplicationService::class)->apply($candidate, $job->id, [
+            'resume' => (string) Str::uuid(), 'job_version_id' => $published->id, 'attempt_no' => 1,
+        ]),
+        'moderation' => fn () => app(App\Services\JobModerationService::class)->decide($admin, $pending->id, 'approve', [
+            'updated_at' => $pending->getRawOriginal('updated_at'), 'job_updated_at' => $jobTimestamp,
+        ]),
+    ];
+
+    // Giữ giao dịch xóa mở trên kết nối thứ nhất khi ứng tuyển và duyệt chạy từ kết nối thứ hai.
+    DB::connection('schema_competing')->statement('SET SESSION innodb_lock_wait_timeout = 1');
+    $connection->beginTransaction();
+    $jobService->delete($recruiter, $job->id, $jobTimestamp);
+    DB::setDefaultConnection('schema_competing');
+    try {
+        foreach ($attempts as $label => $attempt) {
+            try {
+                $attempt();
+                throw new RuntimeException($label.' passed through the deletion lock.');
+            } catch (QueryException $exception) {
+                verify($exception->errorInfo[1] === 1205, $label.' waits for the deletion lock');
+            }
+        }
+        $connection->commit();
+        foreach ($attempts as $label => $attempt) {
+            try {
+                $attempt();
+                throw new RuntimeException($label.' completed after deletion.');
+            } catch (ValidationException $exception) {
+                verify(isset($exception->errors()[$label]), $label.' validates deletion after the lock clears');
+            }
+        }
+    } finally {
+        DB::setDefaultConnection('schema_test');
+        DB::purge('schema_competing');
+    }
+    verify($job->fresh()->published_version_id === $published->id, 'Deletion preserves the published pointer');
+    verify($pending->fresh()->review_status->value === 'cancelled', 'Pending review cancellation survives contention');
 
     // Bản chuyển danh mục là một chiều; kiểm tra queue vẫn giữ nguyên sau migration.
     verify(DB::table('queue_jobs')->find($queueId)->payload === $payload, 'Queue preserved');

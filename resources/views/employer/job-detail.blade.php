@@ -27,21 +27,26 @@
                         'bg-success-subtle text-success-emphasis' => $version->review_status->value === 'approved',
                         'bg-warning-subtle text-warning-emphasis' => $version->review_status->value === 'pending',
                         'bg-danger-subtle text-danger-emphasis' => $version->review_status->value === 'rejected',
-                        'bg-secondary-subtle text-secondary-emphasis' => $version->review_status->value === 'draft',
+                        'bg-secondary-subtle text-secondary-emphasis' => in_array($version->review_status->value, ['draft', 'cancelled'], true),
                     ])>
                         {{ App\Support\JobInput::REVIEWS[$version->review_status->value] }}
                     </span>
                 </dd>
             </div>
             <div class="col-6 col-lg-3">
-                <dt class="small text-muted mb-1">Bản công khai</dt>
+                <dt class="small text-muted mb-1">{{ $job->deleted_at ? 'Bản đã duyệt gần nhất' : 'Bản công khai' }}</dt>
                 <dd class="fw-semibold mb-0">
                     {{ $job->publishedVersion ? 'V'.$job->publishedVersion->version_number : 'Chưa có' }}
                 </dd>
             </div>
         </dl>
 
-        @if (! $job->hasExpired() && (auth()->user()->can('update', $job) || auth()->user()->can('operate', $job)))
+        @if ($job->deleted_at)
+            <div class="d-flex flex-wrap align-items-center gap-2 border-top pt-3 mt-3">
+                <p class="mb-0">Đã xóa lúc {{ \App\Support\DisplayDate::format($job->deleted_at) }}.</p>
+                @include('employer.job-restore-action')
+            </div>
+        @elseif (! $job->hasExpired() && (auth()->user()->can('update', $job) || auth()->user()->can('operate', $job)))
             <div class="d-flex flex-wrap gap-2 border-top pt-3 mt-3">
                 @can('update', $job)
                     <a href="{{ route('recruiter.job-edit', $job->id) }}" class="btn btn-primary">
@@ -211,6 +216,9 @@
                             <option value="score" @selected($applicantsSort === 'score')>Điểm AI từ cao xuống thấp</option>
                             <option value="score_low" @selected($applicantsSort === 'score_low')>Điểm AI từ thấp lên cao</option>
                         </select>
+                    </div>
+                    <div class="col-sm-5 col-lg-3">
+                        @include('employer.application-archive-filter', ['archiveFilterId' => 'job-applicant-visibility'])
                     </div>
                     <div class="col-auto">
                         <button type="submit" class="btn btn-outline-primary">

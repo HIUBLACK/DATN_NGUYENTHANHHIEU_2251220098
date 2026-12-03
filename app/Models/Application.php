@@ -61,6 +61,7 @@ class Application extends Model
             'ai_screening_enrolled' => 'boolean',
             'applied_at' => 'datetime',
             'withdrawn_at' => 'datetime',
+            'recruiter_archived_at' => 'datetime',
             'created_at' => 'datetime',
             'updated_at' => 'datetime',
         ];

@@ -17,7 +17,7 @@ class AdminDashboardService
         $end = CarbonImmutable::parse($filters['end'] ?? now('Asia/Ho_Chi_Minh')->toDateString(), 'Asia/Ho_Chi_Minh')->startOfDay();
         $users = User::whereIn('role', ['candidate', 'recruiter'])->select('role', 'status')->selectRaw('COUNT(*) AS total')->groupBy('role', 'status')->toBase()->get();
         $companies = Company::select('status')->selectRaw('COUNT(*) AS total')->groupBy('status')->pluck('total', 'status');
-        $jobs = Job::select('status')->selectRaw('COUNT(*) AS total')->groupBy('status')->pluck('total', 'status');
+        $jobs = Job::notDeleted()->select('status')->selectRaw('COUNT(*) AS total')->groupBy('status')->pluck('total', 'status');
         $applications = Application::select('status')->selectRaw('COUNT(*) AS total')->groupBy('status')->pluck('total', 'status');
         $userMetrics = [
             ['Ứng viên', (int) $users->where('role', 'candidate')->sum('total'), 'people'],
@@ -29,7 +29,7 @@ class AdminDashboardService
             ['Tổng doanh nghiệp', (int) $companies->sum(), 'buildings'],
             ['Doanh nghiệp bị khóa', (int) ($companies['locked'] ?? 0), 'building-lock'],
             ['Tổng tin tuyển dụng', (int) $jobs->sum(), 'briefcase'],
-            ['Tin chờ duyệt', Job::whereHas('versions', fn ($query) => $query->where('review_status', 'pending'))->count(), 'hourglass-split'],
+            ['Tin chờ duyệt', Job::notDeleted()->whereHas('versions', fn ($query) => $query->where('review_status', 'pending'))->count(), 'hourglass-split'],
             ['Tin công khai', app(PublicJobService::class)->query()->count(), 'file-earmark-text'],
         ];
         foreach (['paused' => 'tạm dừng', 'closed' => 'đã đóng', 'blocked' => 'bị khóa'] as $status => $label) {
@@ -39,7 +39,7 @@ class AdminDashboardService
         foreach (array_intersect_key(app(CandidateCatalog::class)->statuses(), RecruiterApplicationService::TRANSITIONS) as $status => $label) {
             $applicationMetrics[] = [$label, (int) ($applications[$status] ?? 0), 'person-lines-fill'];
         }
-        $dailyJobs = $this->daily(Job::query(), 'created_at', $start, $end);
+        $dailyJobs = $this->daily(Job::notDeleted(), 'created_at', $start, $end);
         $dailyApplications = $this->daily(Application::query(), 'applied_at', $start, $end);
         $trend = [];
         for ($date = $start; $date <= $end; $date = $date->addDay()) {

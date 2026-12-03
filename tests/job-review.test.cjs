@@ -8,13 +8,15 @@ function setup(baseline = null, valid = true, draft = false) {
     function element() {
         return {
             setCustomValidity() {}, value: '', tagName: 'INPUT', textContent: '', className: '', children: [], listeners: {},
+            dataset: {},
+            matches() { return false; },
             addEventListener(name, handler) { this.listeners[name] = handler; },
             append(child) { this.children.push(child); },
             replaceChildren() { this.children = []; },
         };
     }
     const fields = ['title', 'job_position_id', 'industry_id', 'job_specialization_id', 'job_level_id', 'skills',
-        'salary_min', 'salary_max', 'province_code', 'location', 'work_mode', 'employment_type',
+        'salary_min', 'salary_max', 'province_code', 'ward_code', 'location', 'work_mode', 'employment_type',
         'quantity', 'application_deadline', 'description', 'requirements', 'benefits'];
     [...fields, 'real-job-form', 'job-review-modal', 'job-review-baseline', 'job-review-open',
         'job-review-confirm', 'job-intent', 'job-review-content', 'job-review-source'].forEach(id => { elements[id] = element(); });
@@ -119,4 +121,13 @@ test('reversed salary and unchanged edits do not open confirmation', () => {
     unchanged.elements['job-review-open'].listeners.click();
     assert.equal(unchanged.visible(), false);
     assert.equal(unchanged.requests(), 0);
+});
+
+test('restored cancelled submission can be reviewed again with the same content', () => {
+    const app = setup({ label: 'V1', values: { title: 'Saved title' }, savedValues: null, labels: {} });
+    app.elements.title.value = 'Saved title';
+    app.elements['job-review-open'].listeners.click();
+    assert.equal(app.visible(), true);
+    app.elements['job-review-confirm'].listeners.click();
+    assert.equal(app.requests(), 1);
 });
