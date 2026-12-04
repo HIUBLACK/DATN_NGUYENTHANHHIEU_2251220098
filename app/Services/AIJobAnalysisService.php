@@ -166,7 +166,7 @@ class AIJobAnalysisService
                     'ai_analysis_result' => json_encode($result, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE),
                     'ai_analysis_status' => 'completed',
                     'ai_analyzed_at' => now(),
-                    'ai_model_version' => mb_substr(config('ai.model').'/job-schema-1', 0, 100),
+                    'ai_model_version' => mb_substr(config('ai.model').'/job-schema-1/coverage-1', 0, 100),
                     'ai_error_code' => null,
                     'ai_lease_expires_at' => null,
                     'ai_next_retry_at' => null,
@@ -250,7 +250,7 @@ class AIJobAnalysisService
     {
         $parts = [json_encode($structured, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR)];
         foreach (['title', 'position', 'requirements', 'description', 'experience_summary',
-            'experience_min', 'experience_max', 'benefits'] as $field) {
+            'experience_min', 'experience_max'] as $field) {
             if ($version->$field !== null && $version->$field !== '') {
                 $parts[] = $field.': '.$version->$field;
             }

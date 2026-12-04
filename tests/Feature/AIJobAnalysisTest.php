@@ -258,7 +258,7 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
         }
     }
 
-    public function test_truncated_json_is_classified_and_cv_schema_is_unchanged(): void
+    public function test_truncated_json_is_classified_with_current_section_limits(): void
     {
         Http::fake(['*' => Http::response([
             'done' => true, 'done_reason' => 'length', 'message' => ['content' => '{'],
@@ -269,7 +269,7 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
         } catch (RuntimeException $exception) {
             $this->assertSame('ollama_output_truncated', $exception->getMessage());
         }
-        Http::assertSent(fn ($request) => $request['format']['properties']['required_skills']['maxItems'] === 3);
+        Http::assertSent(fn ($request) => $request['format']['properties']['required_skills']['maxItems'] === 12);
     }
 
     public function test_queue_outcomes_distinguish_busy_stale_and_terminal(): void

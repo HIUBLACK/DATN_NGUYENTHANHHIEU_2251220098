@@ -118,7 +118,7 @@ class AIResumeAnalysisService
             $result = $this->ollama->analyze($text);
             $stage = 'storage';
             // Trong lúc chờ Ollama, Candidate có thể thay hoặc xóa CV nên phải kiểm tra lại.
-            $parserVersion = mb_substr(($usedOcr ? 'ocr-v1/' : '').'ollama/'.config('ai.model').'/schema-1', 0, 100);
+            $parserVersion = mb_substr(($usedOcr ? 'ocr-v1/' : '').'ollama/'.config('ai.model').'/schema-1/coverage-1', 0, 100);
             $saved = $this->locked($id, function ($resume, $current) use ($token, $result, $textPath, $text, $disk, $parserVersion) {
                 if (! $this->eligible($resume, $current, $token) || $current->parsing_status !== ResumeParsingStatus::Processing) {
                     return false;
@@ -199,7 +199,7 @@ class AIResumeAnalysisService
         $allowed = [
             'no_extractable_text', 'invalid_private_pdf', 'pdf_hash_mismatch',
             'invalid_local_endpoint', 'invalid_ai_output', 'unsupported_ai_claim',
-            'ollama_response_failed', 'private_text_write_failed',
+            'ollama_response_failed', 'ollama_output_truncated', 'private_text_write_failed',
         ];
         if (in_array($exception->getMessage(), $allowed, true)
             || ($stage === 'pdf' && isset(AICvOcrService::ERROR_MESSAGES[$exception->getMessage()]))) {

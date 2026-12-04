@@ -225,7 +225,7 @@ try {
         $testArguments = ['--filter', 'ResumeAnalysisTest|AuthenticationTest|PoliciesTest'];
     }
     if (in_array('--job-analysis', $argv, true)) {
-        $testArguments = ['--filter', 'AIJobAnalysisTest|ResumeAnalysisTest|JobModerationTest|RecruiterJobTest'];
+        $testArguments = ['--filter', 'AIExtractionQualityTest|AIJobAnalysisTest|ResumeAnalysisTest|JobModerationTest|RecruiterJobTest'];
     }
     if (in_array('--static-catalog', $argv, true)) {
         $testArguments = ['--filter', 'StaticJobCatalogTest|CompanyProfileTest|RecruiterJobTest|JobModerationTest|AIJobAnalysisTest|ResumeAnalysisTest|CandidateSavedJobsTest|AdminJobsTest|AdminPageTest|JobDraftSchemaTest|JobDiscoveryTest|CandidatePreviewTest'];

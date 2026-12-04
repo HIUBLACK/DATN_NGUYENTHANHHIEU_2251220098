@@ -155,10 +155,22 @@ class AIMatchingService
                 return $result;
             }
             $privateNames = [$candidate->name, $candidate->email, $job->company->name];
-            $result['_texts'] = $this->embeddingTexts(
-                $revision->analysis_result, $version->ai_analysis_result,
-                $resumeSkills->pluck('skill_id')->all(), $jobSkills->pluck('skill_id')->all(), $privateNames
-            );
+            try {
+                $result['_texts'] = $this->embeddingTexts(
+                    $revision->analysis_result, $version->ai_analysis_result,
+                    $resumeSkills->pluck('skill_id')->all(), $jobSkills->pluck('skill_id')->all(), $privateNames
+                );
+            } catch (\RuntimeException $exception) {
+                if ($exception->getMessage() !== 'embedding_input_too_long') {
+                    throw $exception;
+                }
+                $result['status'] = 'unavailable';
+                $result['error_code'] = 'embedding_input_too_long';
+                $result['missing_data'][] = 'semantic_embedding';
+                $result['reasons'][] = 'Nội dung nghề nghiệp vượt giới hạn embedding; chưa tính điểm ngữ nghĩa.';
+
+                return $result;
+            }
             $result['reasons'][] = 'Điểm phù hợp không phải xác suất trúng tuyển.';
 
             return $result;

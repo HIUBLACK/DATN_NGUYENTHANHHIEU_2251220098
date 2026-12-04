@@ -17,7 +17,7 @@ return [
         'enabled' => env('AI_EMBEDDING_ENABLED', true),
         'model' => 'embeddinggemma:300m',
         // Chuẩn hóa thứ tự kỹ năng cho cả Recommendation và Evaluation; cache cũ tự hết hạn.
-        'preprocessing_version' => 'career-2',
+        'preprocessing_version' => 'career-4',
         'max_characters' => 6000,
         'chunk_characters' => 1000,
         'timeout' => 90,

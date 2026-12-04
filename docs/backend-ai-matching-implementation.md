@@ -82,3 +82,9 @@ Thử thật riêng bằng `php tests/semantic-matching-probe.php`, cặp nội 
 Đây là một lần đo, không phải benchmark hay số đo đỉnh VRAM/RAM toàn hệ thống. Chưa đo tranh chấp GPU khi Qwen đang chạy cùng lúc. Cặp giả lập xác nhận embedding thật và phép tính, chưa chứng minh chất lượng xếp hạng cho mọi CV/JD tiếng Việt. Bước tiếp theo cần tập kiểm định phù hợp, quy tắc văn bản dài và Queue khi triển khai hàng loạt; chưa thêm bảng hoặc backend Python.
 
 Tham khảo chính thức: [Ollama Embed API](https://docs.ollama.com/api/embed), [EmbeddingGemma 300M](https://ollama.com/library/embeddinggemma:300m).
+
+## Cập nhật chất lượng AI ngày 04/12/2026
+
+Prompt/schema/validator dùng giới hạn theo nhóm; CV và Job đều chặn đầu ra bị cắt. Embedding career-4 bổ sung summary CV, kinh nghiệm và danh mục nghề nghiệp Job, giữ công thức 60/40. Không thay database hoặc tự chạy lại dữ liệu thật.
+
+Xem [báo cáo nâng cấp chất lượng trích xuất và embedding](backend-ai-extraction-quality-implementation.md) để biết thay đổi, tương thích dữ liệu cũ, kết quả đối chứng thực tế và giới hạn. Quy tắc mới trong báo cáo này thay thế mô tả giới hạn 3 mục/career-2 ở phần triển khai trước.

@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use Illuminate\Http\Client\PendingRequest;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use RuntimeException;
@@ -14,13 +15,29 @@ class AISemanticSimilarityService
     public function prepareText(array $analysis, string $kind, array $skills, array $privateNames = []): string
     {
         $sections = $kind === 'resume'
-            ? ['technical_skills', 'professional_roles', 'work_experience', 'projects']
-            : ['required_skills', 'preferred_skills', 'professional_roles', 'responsibilities'];
+            ? ['technical_skills', 'professional_roles', 'work_experience', 'projects', 'professional_summary']
+            : ['required_skills', 'preferred_skills', 'professional_roles', 'responsibilities', 'experience_requirements'];
         $parts = $skills;
+        if ($kind === 'job') {
+            // Chỉ lấy danh mục nghề nghiệp đã lưu, không đưa toàn bộ JSON hoặc địa chỉ vào vector.
+            foreach (['position', 'specialization', 'level'] as $field) {
+                $value = $analysis['structured_requirements'][$field] ?? null;
+                if (is_string($value) && trim($value) !== '') {
+                    $analysis['professional_roles'][] = ['text' => $value, 'evidence' => $value];
+                }
+            }
+        }
         foreach ($sections as $section) {
             foreach ($analysis[$section] ?? [] as $claim) {
                 $text = trim($claim['text'] ?? '');
                 if ($text === '' || trim($claim['evidence'] ?? '') === '') {
+                    continue;
+                }
+                if (! str_contains($this->ollama->normalize($claim['evidence']), $this->ollama->normalize($text))) {
+                    continue;
+                }
+                // JSON lịch sử có thể phân nhóm sai: không dùng học vấn, ngoại ngữ hoặc quyền lợi để tính ngữ nghĩa.
+                if (preg_match('/lương|thưởng|bảo hiểm|phúc lợi|quyền lợi|salary|bonus|benefits|insurance|tốt nghiệp|bằng cấp|đại học|bachelor|degree|university|chứng chỉ|certificate|IELTS|TOEIC|JLPT|CEFR/iu', $text)) {
                     continue;
                 }
                 // Bỏ cả claim có dấu hiệu dữ liệu cá nhân, không dùng đặc điểm nhạy cảm để chấm điểm.
@@ -39,12 +56,21 @@ class AISemanticSimilarityService
                 $parts[] = $text;
             }
         }
-        $parts = array_values(array_unique(array_filter(array_map(
+        $parts = array_filter(array_map(
             fn ($part) => trim(preg_replace('/\s+/u', ' ', strip_tags($part))),
             $parts
-        ))));
+        ));
+        $unique = [];
+        foreach ($parts as $part) {
+            $unique[mb_strtolower($part)] ??= $part;
+        }
+        $prepared = implode("\n", array_values($unique));
+        // Không âm thầm cắt mất nhiệm vụ ở cuối rồi trả một điểm cho dữ liệu không đầy đủ.
+        if (mb_strlen($prepared) > $this->maxCharacters()) {
+            throw new RuntimeException('embedding_input_too_long');
+        }
 
-        return mb_substr(implode("\n", $parts), 0, $this->maxCharacters());
+        return $prepared;
     }
 
     /** Cache chỉ chứa điểm và metadata, không lưu văn bản CV hoặc response thô. */
@@ -64,6 +90,7 @@ class AISemanticSimilarityService
             $identity, $digest, config('ai.embedding'), $resumeChunks, $jobChunks,
         ], JSON_THROW_ON_ERROR));
         $cache = Cache::store(config('ai.embedding.cache_store'));
+
         // Khóa dài hơn timeout HTTP; request thứ hai không chạy lại cùng cặp embedding.
         return $cache->lock($key.':lock', 120)->block(2, function () use (
             $cache, $key, $digest, $preprocessing, $resumeChunks, $jobChunks
@@ -198,7 +225,7 @@ class AISemanticSimilarityService
         return $this->normalizeVector($mean);
     }
 
-    private function request(): \Illuminate\Http\Client\PendingRequest
+    private function request(): PendingRequest
     {
         return Http::connectTimeout(3)->timeout(max(5, min(90, (int) config('ai.embedding.timeout'))))
             ->withOptions(['allow_redirects' => false, 'proxy' => '']);
