@@ -80,6 +80,21 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         return [$candidate, $jobs, $resume, $revision, $owner];
     }
 
+    public function test_empty_job_embedding_is_skipped_without_failing_other_recommendations(): void
+    {
+        [$candidate, $jobs] = $this->fixtures(2);
+        $jobs[1]->publishedVersion->skillRequirements()->delete();
+
+        $service = app(AIRecommendationService::class);
+        $service->page($candidate);
+        $run = RecommendationRun::latest('id')->firstOrFail();
+        $this->finish($run, $this->targets($jobs));
+
+        $this->assertSame('completed', $run->refresh()->status->value);
+        $this->assertNull($run->error_code);
+        $this->assertSame([$jobs[0]->id], $run->items()->pluck('job_id')->all());
+    }
+
     private function finish(RecommendationRun $run, array $targets): void
     {
         foreach ($targets ?: [null] as $index => $target) {

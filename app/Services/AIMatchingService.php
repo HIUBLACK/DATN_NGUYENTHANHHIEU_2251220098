@@ -47,6 +47,7 @@ class AIMatchingService
                 ? $exception->getMessage() : 'embedding_unavailable';
             if ($result['error_code'] === 'embedding_input_missing') {
                 $result['status'] = 'insufficient_data';
+                $result['missing_data'] = ['embedding_input_missing'];
             }
 
             return $result;
