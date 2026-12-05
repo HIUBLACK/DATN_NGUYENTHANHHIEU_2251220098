@@ -1,0 +1,10 @@
+{
+    "semantic_score": 73.78956343989134,
+    "cosine": 0.7378956343989134,
+    "model_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "preprocessing_version": "career-4",
+    "dimensions": 768,
+    "chunks": 2,
+    "cache_hit": true
+}

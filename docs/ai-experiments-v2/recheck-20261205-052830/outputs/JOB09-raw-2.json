@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T05:28:57.4798985Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"Sử dụng SQL\", \"evidence\": \"Sử dụng SQL, Postman và Git.\"},\n    {\"text\": \"Sử dụng Postman\", \"evidence\": \"Sử dụng SQL, Postman và Git.\"},\n    {\"text\": \"Sử dụng Git\", \"evidence\": \"Sử dụng SQL, Postman và Git.\"},\n    {\"text\": \"Hiểu vòng đời lỗi\", \"evidence\": \"Hiểu vòng đời lỗi, thiết kế test case và kiểm thử API.\"},\n    {\"text\": \"Thiết kế test case\", \"evidence\": \"Hiểu vòng đời lỗi, thiết kế test case và kiểm thử API.\"},\n    {\"text\": \"Kiểm thử API\", \"evidence\": \"Hiểu vòng đời lỗi, thiết kế test case và kiểm thử API.\"},\n    {\"text\": \"Ghi nhận lỗi có bước tái hiện\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện, phối hợp với lập trình viên và xác nhận bản sửa.\"},\n    {\"text\": \"Phối hợp với lập trình viên\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện, phối hợp với lập trình viên và xác nhận bản sửa.\"},\n    {\"text\": \"Xác nhận bản sửa\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện, phối hợp với lập trình viên và xác nhận bản sửa.\"},\n    {\"text\": \"Có chứng chỉ ISTQB Foundation\", \"evidence\": \"Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.\"},\n    {\"text\": \"Kinh nghiệm Selenium\", \"evidence\": \"Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.\"}\n], \"professional_roles\": [{\"text\": \"Kỹ sư kiểm thử phần mềm\", \"evidence\": \"Kỹ sư kiểm thử phần mềm\"}], \"experience_requirements\": [{\"text\": \"Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm\"}], \"education_certifications\": [], \"responsibilities\": [{\"text\": \"Phân tích yêu cầu\", \"evidence\": \"Phân tích yêu cầu, xây dựng test case cho ứng dụng web và API.\"}, {\"text\": \"Xây dựng test case\", \"evidence\": \"Phân tích yêu cầu, xây dựng test case cho ứng dụng web và API.\"}, {\"text\": \"Thực hiện kiểm thử chức năng\", \"evidence\": \"Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu.\"}, {\"text\": \"Kiểm thử dữ liệu\", \"evidence\": \"Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu.\"}, {\"text\": \"Ghi nhận lỗi có bước tái hiện\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện, phối hợp với lập trình viên và xác nhận bản sửa.\"}, {\"text\": \"Phối hợp với lập trình viên\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện, phối hợp với lập trình viên và xác nhận bản sửa.\"}, {\"text\": \"Xác nhận bản sửa\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện, phối hợp với lập trình viên và xác nhận bản sửa.\"}], \"other_requirements\": [{\"text\": \"Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10101007800,
+    "load_duration": 2883678000,
+    "prompt_eval_count": 663,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 376292000,
+    "eval_count": 731,
+    "eval_duration": 6826128000
+}

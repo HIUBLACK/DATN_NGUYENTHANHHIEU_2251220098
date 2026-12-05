@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Unity",
+            "evidence": "Unity Game Developer"
+        },
+        {
+            "text": "C#",
+            "evidence": "C#"
+        },
+        {
+            "text": "Firebase",
+            "evidence": "Firebase"
+        }
+    ],
+    "preferred_skills": [
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Unity Game Developer",
+            "evidence": "Unity Game Developer"
+        }
+    ],
+    "experience_requirements": [],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Xây dựng gameplay Unity bằng C#",
+            "evidence": "Xây dựng gameplay Unity bằng C#"
+        },
+        {
+            "text": "Tối ưu trò chơi di động",
+            "evidence": "Tối ưu trò chơi di động"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 2,
+    "structured_requirements": {
+        "position": "Unity Game Developer",
+        "specialization": "Unity Game Developer",
+        "level": "Junior"
+    }
+}

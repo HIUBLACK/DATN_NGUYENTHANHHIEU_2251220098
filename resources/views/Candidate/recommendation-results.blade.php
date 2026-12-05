@@ -21,14 +21,56 @@
                 <ul class="job-listings mb-0">
                     @include('Candidate.job-row', ['job' => $recommendation['job'], 'recommendationView' => true])
                 </ul>
-                <div class="recommendation-score-card" style="--match-score: {{ max(0, min(100, (int) $recommendation['score'])) }}%">
-                    <span class="recommendation-score-label">Độ phù hợp</span>
-                    <div class="recommendation-score-number"><span>{{ $recommendation['score'] }}</span><small>%</small></div>
-                    <div class="recommendation-score-track" role="img" aria-label="Điểm phù hợp {{ $recommendation['score'] }} phần trăm"><span></span></div>
+                <div class="recommendation-score-card d-block">
+                    <div class="row">
+                        @foreach (['score' => 'Điểm phù hợp', 'semantic_score' => 'Điểm ngữ nghĩa', 'skill_score' => 'Điểm kỹ năng'] as $field => $label)
+                            <div class="col-md-4 mb-3">
+                                <span class="recommendation-score-label">{{ $label }}</span>
+                                @if ($recommendation[$field] !== null)
+                                    <div class="recommendation-score-number">
+                                        <span>{{ number_format((float) $recommendation[$field], 2, ',', '.') }}</span>
+                                        <small>/100</small>
+                                    </div>
+                                    <div class="recommendation-score-track"
+                                        style="--match-score: {{ max(0, min(100, (float) $recommendation[$field])) }}%"
+                                        role="progressbar" aria-label="{{ $label }}"
+                                        aria-valuenow="{{ $recommendation[$field] }}" aria-valuemin="0" aria-valuemax="100">
+                                        <span></span>
+                                    </div>
+                                @else
+                                    <p class="text-muted mb-0">Không áp dụng</p>
+                                @endif
+                            </div>
+                        @endforeach
+                    </div>
+                    <p class="small text-muted">
+                        {{ $recommendation['skill_score'] === null ? '100% điểm ngữ nghĩa · Không có kỹ năng yêu cầu.' : '60% điểm ngữ nghĩa + 40% điểm kỹ năng.' }}
+                    </p>
+                    <div class="row border-top pt-3">
+                        <div class="col-md-6 mb-2">
+                            <h3 class="h6">Kỹ năng phù hợp</h3>
+                            @forelse ($recommendation['matched'] as $skill)
+                                <span class="badge badge-success text-wrap mr-1 mb-1">{{ $skill }}</span>
+                            @empty
+                                <p class="small text-muted mb-0">Chưa tìm thấy kỹ năng phù hợp.</p>
+                            @endforelse
+                        </div>
+                        <div class="col-md-6 mb-2">
+                            <h3 class="h6">Kỹ năng chưa tìm thấy bằng chứng trong CV</h3>
+                            @forelse ($recommendation['missing'] as $skill)
+                                <span class="badge badge-warning text-wrap mr-1 mb-1">{{ $skill }}</span>
+                            @empty
+                                <p class="small text-muted mb-0">Không có.</p>
+                            @endforelse
+                        </div>
+                    </div>
                 </div>
             </article>
         @empty
-            @include('Candidate.empty-state', ['emptyTitle' => 'Chưa có tin đủ dữ liệu phù hợp với bộ lọc'])
+            @include('Candidate.empty-state', [
+                'emptyTitle' => 'Chưa có tin đủ dữ liệu phù hợp với bộ lọc',
+                'emptyDescription' => 'Các tin thiếu kết quả phân tích hợp lệ hoặc chưa chốt được kỹ năng yêu cầu sẽ chưa được tính điểm. Bạn có thể kiểm tra lại đề xuất sau khi dữ liệu AI được cập nhật.',
+            ])
         @endforelse
         {{ $recommendations->links() }}
     @else

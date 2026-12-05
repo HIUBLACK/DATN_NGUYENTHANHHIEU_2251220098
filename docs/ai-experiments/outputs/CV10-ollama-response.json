@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:25:54.9433166Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"AWS\", \"evidence\": \"AWS\"}, {\"text\": \"Terraform\", \"evidence\": \"Terraform\"}, {\"text\": \"Linux\", \"evidence\": \"Linux\"}, {\"text\": \"Docker\", \"evidence\": \"Docker\"}], \"professional_roles\": [{\"text\": \"Cloud Engineer\", \"evidence\": \"Cloud Engineer Two years of professional experience\"}], \"work_experience\": [{\"text\": \"Provisioned cloud networks and compute instances\", \"evidence\": \"Provisioned cloud networks and compute instances\"}, {\"text\": \"Reviewed infrastructure cost and access controls\", \"evidence\": \"Reviewed infrastructure cost and access controls\"}], \"education\": [], \"certifications\": [], \"projects\": [], \"professional_summary\": []}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4495173200,
+    "load_duration": 2606643400,
+    "prompt_eval_count": 271,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 168582000,
+    "eval_count": 171,
+    "eval_duration": 1709877000
+}

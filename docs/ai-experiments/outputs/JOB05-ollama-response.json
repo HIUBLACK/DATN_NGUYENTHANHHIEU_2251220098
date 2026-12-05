@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:24:59.6575392Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"required_skills\": [\n    {\n      \"text\": \"SQL\",\n      \"evidence\": \"SQL\"\n    },\n    {\n      \"text\": \"Python\",\n      \"evidence\": \"Python\"\n    },\n    {\n      \"text\": \"Excel\",\n      \"evidence\": \"Excel\"\n    },\n    {\n      \"text\": \"Power BI\",\n      \"evidence\": \"Power BI\"\n    }\n  ],\n  \"preferred_skills\": [\n    {\n      \"text\": \"Data analysis\",\n      \"evidence\": \"Phân tích doanh thu bán hàng và phân khúc khách hàng\"\n    },\n    {\n      \"text\": \"Dashboard development\",\n      \"evidence\": \"Xây dựng dashboard cho bộ phận kinh doanh\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Data Analyst\",\n      \"evidence\": \"Data Analyst\"\n    }\n  ],\n  \"experience_requirements\": [\n    {\n      \"text\": \"1–3 years of experience\",\n      \"evidence\": \"Yêu cầu 1–3 năm kinh nghiệm\"\n    }\n  ],\n  \"education_certifications\": [\n    {\n      \"text\": \"Tốt nghiệp đại học\",\n      \"evidence\": \"Tốt nghiệp đại học\"\n    }\n  ],\n  \"responsibilities\": [\n    {\n      \"text\": \"Phân tích doanh thu bán hàng và phân khúc khách hàng\",\n      \"evidence\": \"Phân tích doanh thu bán hàng và phân khúc khách hàng\"\n    },\n    {\n      \"text\": \"Xây dựng dashboard cho bộ phận kinh doanh\",\n      \"evidence\": \"Xây dựng dashboard cho bộ phận kinh doanh\"\n    }\n  ],\n  \"other_requirements\": [\n    {\n      \"text\": \"Bảo hiểm và thưởng cuối năm\",\n      \"evidence\": \"Phúc lợi: bảo hiểm và thưởng cuối năm\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6020434700,
+    "load_duration": 2250822000,
+    "prompt_eval_count": 316,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 161204000,
+    "eval_count": 398,
+    "eval_duration": 3600101000
+}

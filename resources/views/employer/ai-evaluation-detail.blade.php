@@ -22,7 +22,7 @@
             ];
             $skillGroups = [
                 ['Kỹ năng có bằng chứng đáp ứng', $result->matched_skills, 'matched', 'check-circle', 'Chưa tìm thấy bằng chứng'],
-                ['Kỹ năng bắt buộc chưa tìm thấy bằng chứng', $result->missing_skills, 'missing', 'search', 'Không có'],
+                ['Kỹ năng yêu cầu chưa tìm thấy bằng chứng', $result->missing_skills, 'missing', 'search', 'Không có'],
             ];
         @endphp
         <div class="row g-3 mb-4">
@@ -37,18 +37,25 @@
                             <i class="bi bi-{{ $icon }} me-1" aria-hidden="true"></i>
                             {{ $label }}
                         </h3>
-                        <p class="ai-evaluation-score mb-2" aria-hidden="true">
-                            {{ $formattedScore }}<span class="fs-6 fw-normal text-body-secondary">/100</span>
-                        </p>
-                        <div class="progress ai-evaluation-progress" role="progressbar" aria-label="{{ $label }}"
-                            aria-valuenow="{{ $value }}" aria-valuemin="0" aria-valuemax="100"
-                            aria-valuetext="{{ $formattedScore }} trên 100">
-                            <div class="progress-bar" style="width: {{ $value }}%"></div>
-                        </div>
+                        @if ($score === null)
+                            <p class="text-body-secondary mb-0">Không áp dụng</p>
+                        @else
+                            <p class="ai-evaluation-score mb-2" aria-hidden="true">
+                                {{ $formattedScore }}<span class="fs-6 fw-normal text-body-secondary">/100</span>
+                            </p>
+                            <div class="progress ai-evaluation-progress" role="progressbar" aria-label="{{ $label }}"
+                                aria-valuenow="{{ $value }}" aria-valuemin="0" aria-valuemax="100"
+                                aria-valuetext="{{ $formattedScore }} trên 100">
+                                <div class="progress-bar" style="width: {{ $value }}%"></div>
+                            </div>
+                        @endif
                     </div>
                 </div>
             @endforeach
         </div>
+        <p class="small text-body-secondary">
+            {{ $result->skill_score === null ? '100% điểm ngữ nghĩa · Không có kỹ năng yêu cầu.' : '60% điểm ngữ nghĩa + 40% điểm kỹ năng.' }}
+        </p>
         <div class="row g-3 mb-3">
             @foreach ($skillGroups as [$label, $skills, $tone, $icon, $emptyText])
                 <div class="col-md-6">

@@ -1,0 +1,26 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "required_skills": [],
+        "preferred_skills": [],
+        "professional_roles": [
+            {
+                "text": "Data Analyst",
+                "evidence": "Data Analyst"
+            }
+        ],
+        "experience_requirements": [],
+        "education_certifications": [],
+        "responsibilities": [
+            {
+                "text": "Build business dashboards",
+                "evidence": "Build business dashboards"
+            }
+        ],
+        "other_requirements": [],
+        "rejected_claim_count": 19
+    },
+    "seconds": 9.2709843
+}

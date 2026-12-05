@@ -1,0 +1,353 @@
+{
+    "JOB07": {
+        "job_id": 1,
+        "version_id": 1,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 143,
+                    "name": "Excel"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 119,
+                    "name": "Power BI"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 118,
+                    "name": "Python"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 114,
+                    "name": "SQL"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Chuyên viên phân tích dữ liệu",
+                    "evidence": "Chuyên viên phân tích dữ liệu"
+                },
+                {
+                    "text": "Data Analyst",
+                    "evidence": "Data Analyst"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có ít nhất 1 năm kinh nghiệm phân tích dữ liệu",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm phân tích dữ liệu."
+                },
+                {
+                    "text": "Ưu tiên biết thống kê ứng dụng hoặc phân tích nhóm khách hàng",
+                    "evidence": "Ưu tiên biết thống kê ứng dụng hoặc phân tích nhóm khách hàng."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Phân tích dữ liệu bán hàng và hành vi khách hàng",
+                    "evidence": "Phân tích dữ liệu bán hàng và hành vi khách hàng."
+                },
+                {
+                    "text": "Xây dựng báo cáo doanh thu",
+                    "evidence": "Xây dựng báo cáo doanh thu, theo dõi KPI, phân tích xu hướng và trình bày đề xuất cải thiện hoạt động kinh doanh."
+                },
+                {
+                    "text": "Làm sạch dữ liệu",
+                    "evidence": "Làm sạch dữ liệu và kiểm tra chất lượng số liệu."
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 7,
+            "rejected_claim_counts": {
+                "required_skills": 3,
+                "responsibilities": 4
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [
+                    "Có khả năng trực quan hóa dữ liệu, phân tích chỉ số kinh doanh và truyền đạt kết quả.",
+                    "Có ít nhất 1 năm kinh nghiệm phân tích dữ liệu.",
+                    "Ưu tiên biết thống kê ứng dụng hoặc phân tích nhóm khách hàng."
+                ],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 1,
+                "job_position_id": 110,
+                "position": "Chuyên viên phân tích dữ liệu",
+                "job_specialization_id": 109,
+                "specialization": "Data Analyst",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 4,
+                "job_version_id": 1,
+                "skill_id": 114,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:05.806426Z",
+                "updated_at": "2026-12-05T05:30:05.806426Z"
+            },
+            {
+                "id": 3,
+                "job_version_id": 1,
+                "skill_id": 118,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:05.804826Z",
+                "updated_at": "2026-12-05T05:30:05.804826Z"
+            },
+            {
+                "id": 2,
+                "job_version_id": 1,
+                "skill_id": 119,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:05.803350Z",
+                "updated_at": "2026-12-05T05:30:05.803350Z"
+            },
+            {
+                "id": 1,
+                "job_version_id": 1,
+                "skill_id": 143,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:05.801339Z",
+                "updated_at": "2026-12-05T05:30:05.801339Z"
+            }
+        ]
+    },
+    "JOB09": {
+        "job_id": 2,
+        "version_id": 2,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng SQL, Postman và Git.",
+                    "evidence": "Sử dụng SQL, Postman và Git.",
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "text": "Sử dụng SQL, Postman và Git.",
+                    "evidence": "Sử dụng SQL, Postman và Git.",
+                    "skill_id": 115,
+                    "name": "Postman"
+                },
+                {
+                    "text": "Sử dụng SQL, Postman và Git.",
+                    "evidence": "Sử dụng SQL, Postman và Git.",
+                    "skill_id": 114,
+                    "name": "SQL"
+                },
+                {
+                    "text": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.",
+                    "evidence": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.",
+                    "skill_id": 122,
+                    "name": "Selenium",
+                    "source": "catalog_evidence"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Kỹ sư kiểm thử phần mềm",
+                    "evidence": "Kỹ sư kiểm thử phần mềm"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm"
+                }
+            ],
+            "education_certifications": [
+                {
+                    "text": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.",
+                    "evidence": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium."
+                }
+            ],
+            "responsibilities": [
+                {
+                    "text": "Phân tích yêu cầu",
+                    "evidence": "Phân tích yêu cầu, xây dựng test case cho ứng dụng web và API."
+                },
+                {
+                    "text": "Thực hiện kiểm thử chức năng",
+                    "evidence": "Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu."
+                },
+                {
+                    "text": "Ghi nhận lỗi có bước tái hiện",
+                    "evidence": "Ghi nhận lỗi có bước tái hiện, phối hợp với lập trình viên và xác nhận bản sửa."
+                }
+            ],
+            "other_requirements": [
+                {
+                    "text": "Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm"
+                }
+            ],
+            "preferred_skills": [],
+            "rejected_claim_count": 8,
+            "rejected_claim_counts": {
+                "required_skills": 4,
+                "responsibilities": 4
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [
+                    122
+                ],
+                "unmapped_claims": [
+                    "Hiểu vòng đời lỗi, thiết kế test case và kiểm thử API."
+                ],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 2,
+                "job_position_id": 107,
+                "position": "Kỹ sư kiểm thử phần mềm",
+                "job_specialization_id": 105,
+                "specialization": "Manual Tester",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 5,
+                "job_version_id": 2,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:17.924515Z",
+                "updated_at": "2026-12-05T05:30:17.924515Z"
+            },
+            {
+                "id": 7,
+                "job_version_id": 2,
+                "skill_id": 114,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:17.927831Z",
+                "updated_at": "2026-12-05T05:30:17.927831Z"
+            },
+            {
+                "id": 6,
+                "job_version_id": 2,
+                "skill_id": 115,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:17.926354Z",
+                "updated_at": "2026-12-05T05:30:17.926354Z"
+            },
+            {
+                "id": 8,
+                "job_version_id": 2,
+                "skill_id": 122,
+                "is_required": true,
+                "created_at": "2026-12-05T05:30:17.929223Z",
+                "updated_at": "2026-12-05T05:30:17.929223Z"
+            }
+        ]
+    },
+    "JOB11": {
+        "job_id": 3,
+        "version_id": 3,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [],
+            "professional_roles": [
+                {
+                    "text": "Chuyên viên phân tích nghiệp vụ",
+                    "evidence": "Chuyên viên phân tích nghiệp vụ"
+                },
+                {
+                    "text": "Business Analyst",
+                    "evidence": "Business Analyst"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi",
+                    "evidence": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi"
+                }
+            ],
+            "education_certifications": [
+                {
+                    "text": "Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan",
+                    "evidence": "Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan"
+                }
+            ],
+            "responsibilities": [
+                {
+                    "text": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý",
+                    "evidence": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý"
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 0,
+            "rejected_claim_counts": [],
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "none",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": "no_required_skills",
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 3,
+                "job_position_id": 117,
+                "position": "Chuyên viên phân tích nghiệp vụ",
+                "job_specialization_id": 118,
+                "specialization": "Business Analyst",
+                "job_level_id": 2,
+                "level": "Fresher",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": []
+    }
+}

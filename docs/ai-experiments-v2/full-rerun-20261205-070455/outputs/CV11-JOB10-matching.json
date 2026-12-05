@@ -1,0 +1,53 @@
+{
+    "status": "completed",
+    "score": 88.5,
+    "semantic_score": 80.82678631039998,
+    "skill_score": 100,
+    "matched_skills": [
+        {
+            "skill_id": 2,
+            "name": "Git"
+        },
+        {
+            "skill_id": 105,
+            "name": "Docker"
+        },
+        {
+            "skill_id": 109,
+            "name": "Linux"
+        },
+        {
+            "skill_id": 110,
+            "name": "Kubernetes"
+        },
+        {
+            "skill_id": 144,
+            "name": "Jenkins"
+        },
+        {
+            "skill_id": 176,
+            "name": "Prometheus"
+        }
+    ],
+    "missing_skills": [],
+    "reasons": [
+        "Tìm thấy 6\/6 kỹ năng yêu cầu trong kết quả CV.",
+        "Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.",
+        "Điểm phù hợp không phải xác suất trúng tuyển.",
+        "60% điểm ngữ nghĩa + 40% điểm kỹ năng."
+    ],
+    "missing_data": [],
+    "candidate_id": 2,
+    "resume_id": 11,
+    "resume_revision_id": 11,
+    "resume_revision": 1,
+    "job_id": 10,
+    "job_version_id": 10,
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "formula_version": "v2-required",
+    "analysis_versions": {
+        "resume": "ocr-v1\/ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": "qwen3:1.7b\/job-schema-1\/requirements-2"
+    },
+    "input_fingerprint": "18060498b62af6da3d7c64f49a5c68041fa2716e095b7c404da7471cd122e833"
+}

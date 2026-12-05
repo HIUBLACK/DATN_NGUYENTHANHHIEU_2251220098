@@ -133,5 +133,7 @@ return [
         179 => 'FastAPI',
         180 => 'LLM',
         181 => 'LangChain',
+        182 => 'Apache Spark',
+        183 => 'Apache Airflow',
     ],
 ];

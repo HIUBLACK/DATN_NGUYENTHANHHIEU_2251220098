@@ -1,0 +1,9 @@
+{
+    "candidate_ids": [
+        1,
+        2
+    ],
+    "recruiter_id": 3,
+    "admin_id": 4,
+    "note": "Temporary isolated database, no production accounts."
+}

@@ -1,0 +1,2821 @@
+﻿cv_id,job_id,cv_text,job_text,relevance_0_3,comments,reviewer_id,reviewed_at,status
+CV01,JOB01,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB02,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB03,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB04,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB05,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB06,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB07,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB08,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB09,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB10,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB11,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB12,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB13,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB14,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB15,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB16,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB17,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB18,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV01,JOB19,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV01,JOB20,"Backend Laravel
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: PHP, Laravel, MySQL, Git.
+Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB01,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB02,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB03,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB04,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB05,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB06,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB07,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB08,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB09,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB10,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB11,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB12,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB13,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB14,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB15,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB16,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB17,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB18,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV02,JOB19,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV02,JOB20,"Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB01,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB02,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB03,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB04,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB05,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB06,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB07,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB08,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB09,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB10,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB11,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB12,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB13,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB14,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB15,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB16,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB17,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB18,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV03,JOB19,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV03,JOB20,"Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB01,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB02,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB03,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB04,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB05,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB06,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB07,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB08,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB09,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB10,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB11,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB12,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB13,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB14,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB15,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB16,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB17,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB18,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV04,JOB19,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV04,JOB20,"Frontend Vue
+Two years of professional experience.
+Skills: Vue.js, JavaScript, CSS, HTML.
+Built inventory screens and reusable interface components. Improved keyboard navigation.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB01,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB02,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB03,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB04,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB05,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB06,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB07,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB08,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB09,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB10,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB11,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB12,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB13,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB14,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB15,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB16,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB17,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB18,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV05,JOB19,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV05,JOB20,"Data Analyst Business
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: SQL, Python, Excel, Power BI.
+Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB01,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB02,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB03,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB04,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB05,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB06,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB07,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB08,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB09,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB10,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB11,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB12,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB13,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB14,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB15,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB16,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB17,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB18,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV06,JOB19,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV06,JOB20,"Data Analyst Environment
+Two years of professional experience.
+Skills: SQL, Python, Excel, Power BI.
+Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB01,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB02,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB03,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB04,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB05,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB06,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB07,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB08,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB09,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB10,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB11,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB12,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB13,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB14,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB15,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB16,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB17,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB18,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV07,JOB19,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV07,JOB20,"Machine Learning Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Python, PyTorch, Pandas, Machine Learning.
+Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB01,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB02,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB03,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB04,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB05,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB06,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB07,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB08,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB09,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB10,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB11,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB12,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB13,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB14,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB15,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB16,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB17,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB18,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV08,JOB19,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV08,JOB20,"Data Engineer
+Two years of professional experience.
+Skills: Python, SQL, Kafka, PostgreSQL.
+Built event ingestion pipelines. Validated data quality and recovered failed daily loads.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB01,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB02,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB03,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB04,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB05,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB06,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB07,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB08,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB09,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB10,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB11,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB12,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB13,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB14,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB15,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB16,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB17,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB18,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV09,JOB19,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV09,JOB20,"DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB01,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB02,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB03,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB04,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB05,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB06,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB07,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB08,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB09,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB10,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB11,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB12,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB13,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB14,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB15,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB16,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB17,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB18,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV10,JOB19,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV10,JOB20,"Cloud Engineer
+Two years of professional experience.
+Skills: AWS, Terraform, Linux, Docker.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.
+Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB01,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB02,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB03,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB04,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB05,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB06,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB07,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB08,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB09,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB10,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB11,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB12,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB13,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB14,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB15,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB16,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB17,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB18,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV11,JOB19,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV11,JOB20,"Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB01,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB02,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB03,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB04,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB05,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB06,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB07,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB08,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB09,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB10,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB11,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB12,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB13,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB14,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB15,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB16,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB17,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB18,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV12,JOB19,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV12,JOB20,"Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB01,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB02,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB03,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB04,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB05,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB06,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB07,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB08,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB09,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB10,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB11,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB12,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB13,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB14,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB15,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB16,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB17,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB18,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV13,JOB19,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV13,JOB20,"Android Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Kotlin, Android, Firebase, Git.
+Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB01,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB02,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB03,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB04,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB05,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB06,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB07,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB08,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB09,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB10,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB11,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB12,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB13,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB14,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB15,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB16,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB17,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB18,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV14,JOB19,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV14,JOB20,"Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB01,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB02,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB03,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB04,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB05,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB06,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB07,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB08,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB09,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB10,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB11,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB12,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB13,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB14,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB15,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB16,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB17,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB18,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV15,JOB19,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV15,JOB20,"Unity Game Developer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Unity, C#, Firebase, Git.
+Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB01,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB02,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB03,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB04,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB05,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB06,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB07,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB08,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB09,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB10,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB11,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB12,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB13,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB14,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB15,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB16,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB17,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB18,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV16,JOB19,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV16,JOB20,"Unreal Game Developer
+Two years of professional experience.
+Skills: Unreal Engine, C++, Git.
+Implemented multiplayer combat and animation systems. Profiled rendering performance.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB01,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB02,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB03,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB04,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB05,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB06,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB07,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB08,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB09,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB10,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB11,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB12,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB13,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB14,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB15,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB16,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB17,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB18,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV17,JOB19,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV17,JOB20,"UI Designer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Figma, UI Design.
+Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB01,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB02,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB03,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB04,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB05,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB06,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB07,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB08,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB09,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB10,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB11,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB12,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB13,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB14,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB15,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB16,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB17,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB18,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV18,JOB19,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV18,JOB20,"UX Researcher
+Two years of professional experience.
+Skills: Figma, UX Research.
+Interviewed product users and tested onboarding prototypes. Summarized usability findings.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB01,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB02,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB03,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB04,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB05,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB06,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB07,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB08,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB09,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB10,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB11,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB12,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB13,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB14,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB15,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB16,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB17,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB18,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV19,JOB19,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV19,JOB20,"Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB01,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Backend Laravel
+Yêu cầu: PHP, Laravel, MySQL, Git.
+Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB02,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB03,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Frontend React
+Yêu cầu: React, TypeScript, CSS, HTML.
+Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB04,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB05,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Data Analyst Business
+Yêu cầu: SQL, Python, Excel, Power BI.
+Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB06,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Data Analyst Environment
+Required skills: SQL, Python, Excel, Power BI.
+Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB07,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Machine Learning Engineer
+Yêu cầu: Python, PyTorch, Pandas, Machine Learning.
+Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB08,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB09,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","DevOps Engineer
+Yêu cầu: Docker, Kubernetes, Linux, CI/CD.
+Vận hành Kubernetes và pipeline CI/CD. Giảm lỗi triển khai và giám sát hệ thống.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB10,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB11,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Manual QA
+Yêu cầu: Manual Testing, Testing, Jira, Postman.
+Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB12,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB13,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Android Developer
+Yêu cầu: Kotlin, Android, Firebase, Git.
+Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB14,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB15,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Unity Game Developer
+Yêu cầu: Unity, C#, Firebase, Git.
+Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB16,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Unreal Game Developer
+Required skills: Unreal Engine, C++, Git.
+Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB17,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","UI Designer
+Yêu cầu: Figma, UI Design.
+Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB18,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","UX Researcher
+Required skills: Figma, UX Research.
+Conduct user research and usability studies. Translate evidence into prototype improvements.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed
+CV20,JOB19,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Linux Administrator
+Yêu cầu: Linux, Bash, Nginx.
+Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.
+Yêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",,,,,unreviewed
+CV20,JOB20,"Database Administrator
+Two years of professional experience.
+Skills: MySQL, PostgreSQL, SQL, Linux.
+Maintained database backups and replication. Diagnosed slow queries and recovery failures.","Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",,,,,unreviewed

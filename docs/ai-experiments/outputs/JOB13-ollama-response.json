@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:26:43.7582214Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"required_skills\": [\n    {\n      \"text\": \"Kotlin\",\n      \"evidence\": \"Kotlin\"\n    },\n    {\n      \"text\": \"Android\",\n      \"evidence\": \"Android\"\n    },\n    {\n      \"text\": \"Firebase\",\n      \"evidence\": \"Firebase\"\n    },\n    {\n      \"text\": \"Git\",\n      \"evidence\": \"Git\"\n    }\n  ],\n  \"preferred_skills\": [\n    {\n      \"text\": \"Tích hợp thông báo Firebase\",\n      \"evidence\": \"Tích hợp thông báo Firebase\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Android Developer\",\n      \"evidence\": \"Android Developer\"\n    }\n  ],\n  \"experience_requirements\": [\n    {\n      \"text\": \"1–3 years of experience\",\n      \"evidence\": \"1–3 năm kinh nghiệm\"\n    }\n  ],\n  \"education_certifications\": [\n    {\n      \"text\": \"Tốt nghiệp đại học\",\n      \"evidence\": \"Tốt nghiệp đại học\"\n    }\n  ],\n  \"responsibilities\": [\n    {\n      \"text\": \"Xây dựng ứng dụng đặt vé Android bằng Kotlin\",\n      \"evidence\": \"Xây dựng ứng dụng đặt vé Android bằng Kotlin\"\n    },\n    {\n      \"text\": \"Tích hợp thông báo Firebase\",\n      \"evidence\": \"Tích hợp thông báo Firebase\"\n    }\n  ],\n  \"other_requirements\": [\n    {\n      \"text\": \"Phúc lợi: bảo hiểm và thưởng cuối năm\",\n      \"evidence\": \"Phúc lợi: bảo hiểm và thưởng cuối năm\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5957288600,
+    "load_duration": 2496120800,
+    "prompt_eval_count": 306,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 221062000,
+    "eval_count": 348,
+    "eval_duration": 3229356000
+}

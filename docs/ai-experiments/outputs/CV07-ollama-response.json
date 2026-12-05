@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:25:17.3086018Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"Python\", \"evidence\": \"Kỹ năng: Python\"}, {\"text\": \"PyTorch\", \"evidence\": \"Kỹ năng: Python\"}, {\"text\": \"Pandas\", \"evidence\": \"Kỹ năng: Python\"}, {\"text\": \"Machine Learning\", \"evidence\": \"Kỹ năng: Python\"}], \"professional_roles\": [{\"text\": \"Machine Learning Engineer\", \"evidence\": \"Machine Learning Engineer\"}], \"work_experience\": [{\"text\": \"Huan luyện mô hình phát hiện lỗi sản phẩm\", \"evidence\": \"Huan luyện mô hình phát hiện lỗi sản phẩm\"}, {\"text\": \"Đánh giá sai số trên tập kiểm thử\", \"evidence\": \"Đánh giá sai số trên tập kiểm thử\"}], \"education\": [], \"certifications\": [], \"projects\": [{\"text\": \"Phát hiện lỗi sản phẩm\", \"evidence\": \"Huan luyện mô hình phát hiện lỗi sản phẩm\"}, {\"text\": \"Đánh giá sai số trên tập kiểm thử\", \"evidence\": \"Đánh giá sai số trên tập kiểm thử\"}], \"professional_summary\": []}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4653149200,
+    "load_duration": 2206595600,
+    "prompt_eval_count": 272,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 204517000,
+    "eval_count": 240,
+    "eval_duration": 2230879000
+}

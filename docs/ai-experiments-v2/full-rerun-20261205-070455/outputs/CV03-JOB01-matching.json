@@ -1,0 +1,53 @@
+{
+    "status": "completed",
+    "score": 92.53,
+    "semantic_score": 87.55488915311082,
+    "skill_score": 100,
+    "matched_skills": [
+        {
+            "skill_id": 2,
+            "name": "Git"
+        },
+        {
+            "skill_id": 100,
+            "name": "PHP"
+        },
+        {
+            "skill_id": 101,
+            "name": "Laravel"
+        },
+        {
+            "skill_id": 102,
+            "name": "MySQL"
+        },
+        {
+            "skill_id": 104,
+            "name": "Redis"
+        },
+        {
+            "skill_id": 105,
+            "name": "Docker"
+        }
+    ],
+    "missing_skills": [],
+    "reasons": [
+        "Tìm thấy 6\/6 kỹ năng yêu cầu trong kết quả CV.",
+        "Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.",
+        "Điểm phù hợp không phải xác suất trúng tuyển.",
+        "60% điểm ngữ nghĩa + 40% điểm kỹ năng."
+    ],
+    "missing_data": [],
+    "candidate_id": 1,
+    "resume_id": 3,
+    "resume_revision_id": 3,
+    "resume_revision": 1,
+    "job_id": 1,
+    "job_version_id": 1,
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "formula_version": "v2-required",
+    "analysis_versions": {
+        "resume": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": "qwen3:1.7b\/job-schema-1\/requirements-2"
+    },
+    "input_fingerprint": "0cccc911621d70eeda8c03616ad93906203c5b87a6fa22f4ccecf0f344b499dc"
+}

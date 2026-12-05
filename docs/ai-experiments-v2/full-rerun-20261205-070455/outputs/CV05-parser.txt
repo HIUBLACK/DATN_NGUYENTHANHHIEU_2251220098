@@ -1,0 +1,20 @@
+Võ Nhật Nam
+Fullstack Developer
+cv05@example.com  |  Đà Nẵng, Việt Nam
+TÓM TẮT CHUYÊN MÔN
+Có 3 năm kinh nghiệm phát triển ứng dụng web từ giao diện đến máy chủ, tập trung hệ thống
+quản lý kho.
+KỸ NĂNG CHUYÊN MÔN
+PHP, Laravel, React, MySQL, Git, HTML, CSS, JavaScript
+KINH NGHIỆM LÀM VIỆC
+01/2023 – 12/2025 | Công ty Mẫu E | Fullstack Developer
+Xây dựng REST API bằng PHP và Laravel, thiết kế bảng MySQL và phân quyền người dùng.
+Phát triển React components bằng JavaScript, HTML và CSS; tích hợp biểu mẫu và danh sách sản
+phẩm.
+Kiểm thử tích hợp, xử lý lỗi giao diện và máy chủ, quản lý Git và triển khai tính năng.
+DỰ ÁN
+Hệ thống quản lý kho: xây dựng chức năng nhập xuất hàng, cảnh báo tồn kho, báo cáo và giao diện
+quản trị.
+HỌC VẤN
+Cử nhân Kỹ thuật phần mềm, 2018–2022
+CV giả lập — chỉ phục vụ kiểm thử	CV05

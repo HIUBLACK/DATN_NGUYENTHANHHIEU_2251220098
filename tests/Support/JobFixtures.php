@@ -36,6 +36,17 @@ trait JobFixtures
         ];
     }
 
+    /** Dựng pivot lịch sử độc lập với form mới để kiểm tra tương thích dữ liệu đã lưu. */
+    protected function legacySkillsFixture(JobVersion $version, array $ids = [100]): void
+    {
+        foreach ($ids as $id) {
+            (new \App\Models\JobVersionSkill)->forceFill([
+                'job_version_id' => $version->id, 'skill_id' => $id, 'is_required' => true,
+            ])->save();
+        }
+        $version->unsetRelation('skillRequirements');
+    }
+
     protected function publishFixture(Job $job): JobVersion
     {
         $version = $job->versions()->orderByDesc('version_number')->firstOrFail();

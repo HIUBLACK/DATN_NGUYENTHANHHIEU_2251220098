@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:25:09.6696687Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"required_skills\": [\n    {\n      \"text\": \"SQL\",\n      \"evidence\": \"SQL\"\n    },\n    {\n      \"text\": \"Python\",\n      \"evidence\": \"Python\"\n    },\n    {\n      \"text\": \"Excel\",\n      \"evidence\": \"Excel\"\n    },\n    {\n      \"text\": \"Power BI\",\n      \"evidence\": \"Power BI\"\n    }\n  ],\n  \"preferred_skills\": [],\n  \"professional_roles\": [\n    {\n      \"text\": \"Data Analyst\",\n      \"evidence\": \"Data Analyst\"\n    }\n  ],\n  \"experience_requirements\": [\n    {\n      \"text\": \"1–3 years of experience\",\n      \"evidence\": \"1–3 years of experience\"\n    }\n  ],\n  \"education_certifications\": [\n    {\n      \"text\": \"Bachelor degree\",\n      \"evidence\": \"Bachelor degree required\"\n    }\n  ],\n  \"responsibilities\": [\n    {\n      \"text\": \"Analyze weather and environmental observations\",\n      \"evidence\": \"Analyze weather and environmental observations\"\n    },\n    {\n      \"text\": \"Report air quality trends and rainfall anomalies\",\n      \"evidence\": \"Report air quality trends and rainfall anomalies\"\n    }\n  ],\n  \"other_requirements\": [\n    {\n      \"text\": \"Benefits: insurance and annual bonus\",\n      \"evidence\": \"Benefits: insurance and annual bonus\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4957707600,
+    "load_duration": 2035669700,
+    "prompt_eval_count": 295,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 176393000,
+    "eval_count": 297,
+    "eval_duration": 2737378000
+}

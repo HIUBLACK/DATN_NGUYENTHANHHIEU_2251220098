@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Flutter",
+            "evidence": "Flutter Developer Required skills: Flutter, Dart, Firebase, Git."
+        },
+        {
+            "text": "Dart",
+            "evidence": "Flutter Developer Required skills: Flutter, Dart, Firebase, Git."
+        },
+        {
+            "text": "Firebase",
+            "evidence": "Flutter Developer Required skills: Flutter, Dart, Firebase, Git."
+        },
+        {
+            "text": "Git",
+            "evidence": "Flutter Developer Required skills: Flutter, Dart, Firebase, Git."
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Flutter Developer",
+            "evidence": "Flutter Developer Required skills: Flutter, Dart, Firebase, Git."
+        }
+    ],
+    "experience_requirements": [
+        {
+            "text": "1–3 years of experience",
+            "evidence": "Require 1–3 years of experience."
+        }
+    ],
+    "education_certifications": [
+        {
+            "text": "Bachelor degree required",
+            "evidence": "Bachelor degree required."
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Develop Flutter applications for delivery operations",
+            "evidence": "Develop Flutter applications for delivery operations."
+        },
+        {
+            "text": "Support offline data synchronization",
+            "evidence": "Support offline data synchronization."
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 0,
+    "structured_requirements": {
+        "position": "Flutter Developer",
+        "specialization": "Flutter Developer",
+        "level": "Junior"
+    }
+}

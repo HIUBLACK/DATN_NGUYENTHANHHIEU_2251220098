@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Docker",
+            "evidence": "Kỹ nang: Docker"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "DevOps Engineer",
+            "evidence": "DevOps Engineer Có 2 năm kinh nghiệm chuyên môn"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Triển khai ứng dụng bằng container",
+            "evidence": "Triển khai ứng dụng bằng container"
+        },
+        {
+            "text": "Theo dõi sự cố và tự động hóa phát hành",
+            "evidence": "Theo dõi sự cố và tự động hóa phát hành"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Triển khai ứng dụng bằng container",
+            "evidence": "Triển khai ứng dụng bằng container"
+        },
+        {
+            "text": "Theo dõi sự cố và tự động hóa phát hành",
+            "evidence": "Theo dõi sự cố và tự động hóa phát hành"
+        }
+    ],
+    "professional_summary": [],
+    "rejected_claim_count": 3
+}

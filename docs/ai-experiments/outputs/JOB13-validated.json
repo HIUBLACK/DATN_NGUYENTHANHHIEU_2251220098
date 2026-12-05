@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Kotlin",
+            "evidence": "Kotlin"
+        },
+        {
+            "text": "Android",
+            "evidence": "Android"
+        },
+        {
+            "text": "Firebase",
+            "evidence": "Firebase"
+        },
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "preferred_skills": [
+        {
+            "text": "Tích hợp thông báo Firebase",
+            "evidence": "Tích hợp thông báo Firebase"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Android Developer",
+            "evidence": "Android Developer"
+        }
+    ],
+    "experience_requirements": [],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Xây dựng ứng dụng đặt vé Android bằng Kotlin",
+            "evidence": "Xây dựng ứng dụng đặt vé Android bằng Kotlin"
+        },
+        {
+            "text": "Tích hợp thông báo Firebase",
+            "evidence": "Tích hợp thông báo Firebase"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 1,
+    "structured_requirements": {
+        "position": "Android Developer",
+        "specialization": "Android Developer",
+        "level": "Junior"
+    }
+}

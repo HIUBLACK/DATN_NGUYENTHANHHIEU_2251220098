@@ -1,0 +1,29 @@
+{
+    "status": "insufficient_data",
+    "score": null,
+    "semantic_score": null,
+    "skill_score": null,
+    "matched_skills": [],
+    "missing_skills": [],
+    "reasons": [
+        "Điểm kỹ năng không áp dụng khi phiên bản tin đủ điều kiện tính ngữ nghĩa thuần.",
+        "Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.",
+        "Chưa đủ bằng chứng để chốt danh sách kỹ năng yêu cầu."
+    ],
+    "missing_data": [
+        "job_required_skills_unverified"
+    ],
+    "candidate_id": 1,
+    "resume_id": 10,
+    "resume_revision_id": 10,
+    "resume_revision": 1,
+    "job_id": 13,
+    "job_version_id": 13,
+    "model_version": null,
+    "formula_version": "v2-required",
+    "analysis_versions": {
+        "resume": "ocr-v1\/ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": "qwen3:1.7b\/job-schema-1\/requirements-2"
+    },
+    "input_fingerprint": "f7fcf81d4d0d0e7edee6a1cc7ff9a66bb36630185e8757c56d00ccd80aecba9d"
+}

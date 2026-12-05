@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:05:23.0730429Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"PHP\", \"evidence\": \"Thành thạo PHP, Laravel, MySQL và Git.\"},\n    {\"text\": \"Laravel\", \"evidence\": \"Thành thạo PHP, Laravel, MySQL và Git.\"},\n    {\"text\": \"MySQL\", \"evidence\": \"Thành thạo PHP, Laravel, MySQL và Git.\"},\n    {\"text\": \"Git\", \"evidence\": \"Thành thạo PHP, Laravel, MySQL và Git.\"},\n    {\"text\": \"Redis\", \"evidence\": \"Ưu tiên có kinh nghiệm Redis và Docker.\"},\n    {\"text\": \"Docker\", \"evidence\": \"Ưu tiên có kinh nghiệm Redis và Docker.\"},\n    {\"text\": \"Tối ưu hiệu năng\", \"evidence\": \"Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy.\"},\n    {\"text\": \"Xử lý sự cố production\", \"evidence\": \"Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy.\"},\n    {\"text\": \"Code review\", \"evidence\": \"Dẫn dắt code review, hướng dẫn lập trình viên và chịu trách nhiệm về triển khai kỹ thuật.\"},\n    {\"text\": \"Triển khai kỹ thuật\", \"evidence\": \"Dẫn dắt code review, hướng dẫn lập trình viên và chịu trách nhiệm về triển khai kỹ thuật.\"},\n    {\"text\": \"Kiến trúc dịch vụ Backend\", \"evidence\": \"Thiết kế kiến trúc dịch vụ Backend cho hệ thống thương mại điện tử.\"},\n    {\"text\": \"Truy vấn dữ liệu\", \"evidence\": \"Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy.\"}\n], \"professional_roles\": [\n    {\"text\": \"Lập trình viên PHP\", \"evidence\": \"Lập trình viên PHP\"}\n], \"experience_requirements\": [\n    {\"text\": \"5 năm kinh nghiệm phát triển Backend\", \"evidence\": \"Tối thiểu 5 năm kinh nghiệm phát triển Backend.\"}\n], \"education_certifications\": [], \"responsibilities\": [\n    {\"text\": \"Thiết kế kiến trúc dịch vụ Backend cho hệ thống thương mại điện tử\", \"evidence\": \"Thiết kế kiến trúc dịch vụ Backend cho hệ thống thương mại điện tử.\"},\n    {\"text\": \"Tối ưu truy vấn\", \"evidence\": \"Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy.\"},\n    {\"text\": \"Xử lý giao dịch đồng thời\", \"evidence\": \"Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy.\"},\n    {\"text\": \"Bảo đảm độ tin cậy\", \"evidence\": \"Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy.\"},\n    {\"text\": \"Dẫn dắt code review\", \"evidence\": \"Dẫn dắt code review, hướng dẫn lập trình viên và chịu trách nhiệm về triển khai kỹ thuật.\"},\n    {\"text\": \"Hướng dẫn lập trình viên\", \"evidence\": \"Dẫn dắt code review, hướng dẫn lập trình viên và chịu trách nhiệm về triển khai kỹ thuật.\"},\n    {\"text\": \"Chịu trách nhiệm về triển khai kỹ thuật\", \"evidence\": \"Dẫn dắt code review, hướng dẫn lập trình viên và chịu trách nhiệm về triển khai kỹ thuật.\"}\n], \"other_requirements\": []}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9492185600,
+    "load_duration": 2177433500,
+    "prompt_eval_count": 670,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 246678000,
+    "eval_count": 749,
+    "eval_duration": 7059471000
+}

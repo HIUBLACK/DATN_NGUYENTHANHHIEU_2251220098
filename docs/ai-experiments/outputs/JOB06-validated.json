@@ -1,0 +1,58 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "SQL",
+            "evidence": "SQL"
+        },
+        {
+            "text": "Python",
+            "evidence": "Python"
+        },
+        {
+            "text": "Excel",
+            "evidence": "Excel"
+        },
+        {
+            "text": "Power BI",
+            "evidence": "Power BI"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Data Analyst",
+            "evidence": "Data Analyst"
+        }
+    ],
+    "experience_requirements": [
+        {
+            "text": "1–3 years of experience",
+            "evidence": "1–3 years of experience"
+        }
+    ],
+    "education_certifications": [
+        {
+            "text": "Bachelor degree",
+            "evidence": "Bachelor degree required"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Analyze weather and environmental observations",
+            "evidence": "Analyze weather and environmental observations"
+        },
+        {
+            "text": "Report air quality trends and rainfall anomalies",
+            "evidence": "Report air quality trends and rainfall anomalies"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 0,
+    "structured_requirements": {
+        "position": "Data Analyst Environment",
+        "specialization": "Data Analyst Environment",
+        "level": "Junior"
+    }
+}

@@ -7,8 +7,8 @@ use App\Jobs\AIAnalyzeResumeJob;
 use App\Models\Resume;
 use App\Models\ResumeRevision;
 use App\Models\ResumeSkill;
-use App\Support\JobCatalog;
 use App\Models\User;
+use App\Support\JobCatalog;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
@@ -139,7 +139,7 @@ class AIResumeAnalysisService
                 ])->save();
                 // Chỉ liên kết kỹ năng có trong danh mục; không tự tạo kỹ năng từ câu trả lời AI.
                 $current->skills()->delete();
-                foreach (JobCatalog::skillsInVerifiedClaims($result['technical_skills']) as $skill) {
+                foreach (JobCatalog::skillsInVerifiedClaims($result['technical_skills'], true) as $skill) {
                     $item = new ResumeSkill;
                     $item->forceFill([
                         'resume_id' => $resume->id,

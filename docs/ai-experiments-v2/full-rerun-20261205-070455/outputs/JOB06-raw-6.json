@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:05:58.9608392Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"C#\", \"evidence\": \"Sử dụng C#\"},\n    {\"text\": \"Unity\", \"evidence\": \"Sử dụng C# và Unity\"},\n    {\"text\": \"Git\", \"evidence\": \"Sử dụng C# và Unity\"},\n    {\"text\": \"Lập trình hướng đối tượng\", \"evidence\": \"Hiểu lập trình hướng đối tượng\"},\n    {\"text\": \"Vật lý trò chơi\", \"evidence\": \"Hiểu lập trình hướng đối tượng, vật lý trò chơi, animation và vòng đời đối tượng\"},\n    {\"text\": \"Animation\", \"evidence\": \"Hiểu lập trình hướng đối tượng, vật lý trò chơi, animation và vòng đời đối tượng\"},\n    {\"text\": \"Vòng đời đối tượng\", \"evidence\": \"Hiểu lập trình hướng đối tượng, vật lý trò chơi, animation và vòng đời đối tượng\"},\n    {\"text\": \"Sản phẩm game đã hoàn thành\", \"evidence\": \"Ưu tiên có sản phẩm game đã hoàn thành\"}\n], \"professional_roles\": [{\"text\": \"Lập trình viên Game\", \"evidence\": \"Lập trình viên Game\"}], \"experience_requirements\": [{\"text\": \"1 năm kinh nghiệm phát triển game\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm phát triển game\"}], \"education_certifications\": [], \"responsibilities\": [{\"text\": \"Phát triển trò chơi 2D và 3D\", \"evidence\": \"Phát triển trò chơi 2D và 3D, xây dựng gameplay, điều khiển nhân vật và xử lý va chạm\"}, {\"text\": \"Xây dựng gameplay\", \"evidence\": \"Phát triển trò chơi 2D và 3D, xây dựng gameplay, điều khiển nhân vật và xử lý va chạm\"}, {\"text\": \"Điều khiển nhân vật\", \"evidence\": \"Phát triển trò chơi 2D và 3D, xây dựng gameplay, điều khiển nhân vật và xử lý va chạm\"}, {\"text\": \"Xử lý va chạm\", \"evidence\": \"Phát triển trò chơi 2D và 3D, xây dựng gameplay, điều khiển nhân vật và xử lý va chạm\"}, {\"text\": \"Tối ưu tài nguyên\", \"evidence\": \"Tối ưu tài nguyên\"}, {\"text\": \"Sửa lỗi cơ chế trò chơi\", \"evidence\": \"Sửa lỗi cơ chế trò chơi\"}, {\"text\": \"Phối hợp với nhóm thiết kế màn chơi\", \"evidence\": \"Phối hợp với nhóm thiết kế màn chơi\"}], \"other_requirements\": [{\"text\": \"01 Đường thực nghiệm\", \"evidence\": \"location: 01 Đường thực nghiệm\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7962544700,
+    "load_duration": 2281374400,
+    "prompt_eval_count": 651,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 261822999,
+    "eval_count": 576,
+    "eval_duration": 5410649000
+}

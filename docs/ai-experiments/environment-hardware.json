@@ -1,0 +1,8 @@
+﻿{
+    "cpu":  "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logical_processors":  12,
+    "os":  "Microsoft Windows NT 10.0.26300.0",
+    "gpu":  "NVIDIA GeForce RTX 3050 Laptop GPU, 566.07, 4096 MiB",
+    "ollama":  "ollama version is 0.40.19",
+    "note":  "CIM access denied; physical system RAM not measured. Process working set is sampled separately."
+}

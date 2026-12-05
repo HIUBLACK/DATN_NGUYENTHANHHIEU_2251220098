@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "SQL",
+            "evidence": "SQL"
+        },
+        {
+            "text": "Python",
+            "evidence": "Python"
+        },
+        {
+            "text": "Excel",
+            "evidence": "Excel"
+        },
+        {
+            "text": "Power BI",
+            "evidence": "Power BI"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Data Analyst",
+            "evidence": "Data Analyst"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Phân tích doanh thu và hành vi khách hàng",
+            "evidence": "Phân tích doanh thu và hành vi khách hàng"
+        },
+        {
+            "text": "Xây dựng báo cáo hiệu quả kinh doanh",
+            "evidence": "Xây dựng báo cáo hiệu quả kinh doanh"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Phân tích doanh thu và hành vi khách hàng",
+            "evidence": "Phân tích doanh thu và hành vi khách hàng"
+        },
+        {
+            "text": "Xây dựng báo cáo hiệu quả kinh doanh",
+            "evidence": "Xây dựng báo cáo hiệu quả kinh doanh"
+        }
+    ],
+    "professional_summary": [],
+    "rejected_claim_count": 0
+}

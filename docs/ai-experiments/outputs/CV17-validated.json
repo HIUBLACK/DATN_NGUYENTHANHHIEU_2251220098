@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Figma",
+            "evidence": "Figma"
+        },
+        {
+            "text": "Ul Design",
+            "evidence": "Ul Design"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "UI Designer",
+            "evidence": "UI Designer"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Thiết kế man hình đăng ký và thanh toán",
+            "evidence": "Thiết kế man hình đăng ký và thanh toán"
+        },
+        {
+            "text": "Xây dựng thư viện giao diện nhất quán",
+            "evidence": "Xây dựng thư viện giao diện nhất quán"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Thiết kế man hình đăng ký và thanh toán",
+            "evidence": "Thiết kế man hình đăng ký và thanh toán"
+        },
+        {
+            "text": "Xây dựng thư viện giao diện nhất quán",
+            "evidence": "Xây dựng thư viện giao diện nhất quán"
+        }
+    ],
+    "professional_summary": [],
+    "rejected_claim_count": 2
+}

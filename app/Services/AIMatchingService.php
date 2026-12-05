@@ -6,6 +6,7 @@ use App\Enums\ResumeParsingStatus;
 use App\Enums\UserRole;
 use App\Enums\UserStatus;
 use App\Models\CandidateProfile;
+use App\Models\JobVersion;
 use App\Models\Resume;
 use App\Models\User;
 use App\Support\JobCatalog;
@@ -63,10 +64,10 @@ class AIMatchingService
             return $current;
         }
         $result['semantic_score'] = $semantic['semantic_score'];
-        $result['score'] = $this->totalScore($result['semantic_score'], $result['skill_score']);
+        $result['score'] = $this->totalScore($result['semantic_score'], $result['skill_score'], $result['formula_version'] === 'v2-semantic-only');
         $result['model_version'] = $semantic['model_version'];
         $result['status'] = 'completed';
-        $result['reasons'][] = 'Điểm ngữ nghĩa tính từ cosine của vector embedding; điểm tổng gồm 60% ngữ nghĩa và 40% kỹ năng.';
+        $result['reasons'][] = $this->formulaDescription($result['formula_version']);
 
         return $result;
     }
@@ -118,6 +119,7 @@ class AIMatchingService
                 'resume_skills' => $resumeSkills->toArray(),
                 'job_skills' => $jobSkills->toArray(),
                 'catalog' => config('job-catalog.skills'),
+                'aliases' => config('job-skill-aliases'),
                 'formula' => config('ai.matching'),
                 'embedding' => config('ai.embedding'),
             ], JSON_THROW_ON_ERROR));
@@ -145,11 +147,11 @@ class AIMatchingService
                 return $result;
             }
 
-            // Pivot của Recruiter là nguồn kỹ năng bắt buộc; AI không được ghi đè yêu cầu này.
-            $skills = $this->matchSkills(
+            $resumeIds = array_values(array_unique(array_merge(
                 $resumeSkills->pluck('skill_id')->all(),
-                $jobSkills->where('is_required', true)->pluck('skill_id')->all()
-            );
+                JobCatalog::skillsInVerifiedClaims($revision->analysis_result['technical_skills'], true)->pluck('id')->all()
+            )));
+            $skills = $this->matchJobSkills($version, $resumeIds);
             $result = array_replace($result, $skills);
             if ($skills['missing_data']) {
                 return $result;
@@ -158,7 +160,7 @@ class AIMatchingService
             try {
                 $result['_texts'] = $this->embeddingTexts(
                     $revision->analysis_result, $version->ai_analysis_result,
-                    $resumeSkills->pluck('skill_id')->all(), $jobSkills->pluck('skill_id')->all(), $privateNames
+                    $resumeIds, $jobSkills->pluck('skill_id')->all(), $privateNames
                 );
             } catch (\RuntimeException $exception) {
                 if ($exception->getMessage() !== 'embedding_input_too_long') {
@@ -225,22 +227,25 @@ class AIMatchingService
             $result[$key][] = ['skill_id' => $id, 'name' => $known[$id]->name];
         }
         // Giữ độ chính xác đến bước tính tổng; chỉ tổng cuối cùng mới làm tròn 2 chữ số.
-        $result['skill_score'] = $requiredIds ? 100 * count($result['matched_skills']) / count($requiredIds) : 0.0;
+        $result['skill_score'] = $requiredIds ? 100 * count($result['matched_skills']) / count($requiredIds) : null;
         $result['reasons'][] = $requiredIds
-            ? 'Tìm thấy '.count($result['matched_skills']).'/'.count($requiredIds).' kỹ năng bắt buộc trong kết quả CV.'
-            : 'Tin không có kỹ năng bắt buộc: điểm kỹ năng bằng 0 theo công thức v1.';
+            ? 'Tìm thấy '.count($result['matched_skills']).'/'.count($requiredIds).' kỹ năng yêu cầu trong kết quả CV.'
+            : 'Điểm kỹ năng không áp dụng khi phiên bản tin đủ điều kiện tính ngữ nghĩa thuần.';
         $result['reasons'][] = 'Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.';
 
         return $result;
     }
 
-    /** Chỉ dùng khi có hai điểm thật; NULL không được biến thành điểm 0. */
-    public function totalScore(?float $semanticScore, ?float $skillScore): ?float
+    /** NULL chỉ được bỏ qua khi nguồn đã xác minh đủ điều kiện ngữ nghĩa thuần. */
+    public function totalScore(?float $semanticScore, ?float $skillScore, bool $semanticOnly = false): ?float
     {
         foreach ([$semanticScore, $skillScore] as $score) {
             if ($score !== null && (! is_finite($score) || $score < 0 || $score > 100)) {
                 throw new InvalidArgumentException('Điểm thành phần phải nằm trong khoảng 0–100.');
             }
+        }
+        if ($semanticOnly && $skillScore === null && $semanticScore !== null) {
+            return round($semanticScore, 2);
         }
         if ($semanticScore === null || $skillScore === null) {
             return null;
@@ -251,6 +256,52 @@ class AIMatchingService
             + config('ai.matching.skill_weight') * $skillScore,
             2
         );
+    }
+
+    /** Cả Recommendation và Evaluation phải dùng cùng quyết định và đối chiếu pivot với JSON. */
+    public function matchJobSkills(JobVersion $version, array $resumeSkillIds): array
+    {
+        $ids = $version->skillRequirements->where('is_required', true)->pluck('skill_id')->all();
+        $result = $this->matchSkills($resumeSkillIds, $ids);
+        $resolution = $version->ai_analysis_result['skill_resolution'] ?? null;
+        $result['formula_version'] = $this->formulaForJob($version);
+        if (($resolution['semantic_only_reason'] ?? null) === 'outside_catalog') {
+            $result['reasons'][] = 'Tính theo độ phù hợp ngữ nghĩa vì kỹ năng được nhận diện chưa có trong danh mục.';
+        }
+        if ($resolution !== null) {
+            $claims = array_column($version->ai_analysis_result['required_skills'] ?? [], 'skill_id');
+            sort($claims);
+            sort($ids);
+            $valid = in_array($resolution['version'] ?? null, ['required-1', 'requirements-2'], true)
+                && $claims === $ids
+                && (($resolution['state'] ?? null) === 'required' && $ids
+                    || ($resolution['state'] ?? null) === 'none' && ! $ids);
+        } else {
+            // Tin lịch sử vẫn dùng pivot gốc; không coi danh sách cũ rỗng là rỗng đã xác minh.
+            $valid = count($ids) > 0;
+        }
+        if (! $valid) {
+            $result['skill_score'] = null;
+            $result['missing_data'][] = 'job_required_skills_unverified';
+            $result['reasons'][] = 'Chưa đủ bằng chứng để chốt danh sách kỹ năng yêu cầu.';
+        }
+
+        return $result;
+    }
+
+    public function formulaForJob(JobVersion $version): string
+    {
+        $resolution = $version->ai_analysis_result['skill_resolution'] ?? [];
+
+        return in_array($resolution['version'] ?? null, ['required-1', 'requirements-2'], true) && ($resolution['state'] ?? null) === 'none'
+            ? 'v2-semantic-only' : config('ai.matching.formula_version');
+    }
+
+    public function formulaDescription(string $formula): string
+    {
+        return $formula === 'v2-semantic-only'
+            ? '100% điểm ngữ nghĩa; điểm kỹ năng không áp dụng.'
+            : '60% điểm ngữ nghĩa + 40% điểm kỹ năng.';
     }
 
     /** Kiểm tra lại trước khi dùng kết quả; không phục vụ cache của CV hoặc published version cũ. */

@@ -1,0 +1,100 @@
+{
+    "utc": "2026-12-05T05:29:51+00:00",
+    "php": "8.2.0",
+    "laravel": "12.70.2",
+    "mariadb": "11.5.2-MariaDB",
+    "database": "viejob_models_test_6aff0354445e",
+    "ai": {
+        "ocr": {
+            "enabled": true,
+            "pdfinfo": "C:\/Users\/ADMIN\/AppData\/Local\/VIEJOB-AI\/OCR\/poppler-v26.09.0-0\/poppler-26.09.0\/Library\/bin\/pdfinfo.exe",
+            "pdftoppm": "C:\/Users\/ADMIN\/AppData\/Local\/VIEJOB-AI\/OCR\/poppler-v26.09.0-0\/poppler-26.09.0\/Library\/bin\/pdftoppm.exe",
+            "tesseract": "C:\/Program Files\/Tesseract-OCR\/tesseract.exe",
+            "tessdata": "C:\/Users\/ADMIN\/AppData\/Local\/VIEJOB-AI\/OCR\/tessdata"
+        },
+        "recommendation": {
+            "max_jobs": 20,
+            "page_size": 10,
+            "retry_cooldown": 60
+        },
+        "embedding": {
+            "enabled": true,
+            "model": "embeddinggemma:300m",
+            "preprocessing_version": "career-4",
+            "max_characters": 6000,
+            "chunk_characters": 1000,
+            "timeout": 90,
+            "cache_store": "file",
+            "cache_seconds": 3600
+        },
+        "matching": {
+            "formula_version": "v2-required",
+            "job_skill_policy": "requirements-2.4",
+            "semantic_weight": 0.6,
+            "skill_weight": 0.4
+        },
+        "base_url": "http:\/\/127.0.0.1:11434",
+        "model": "qwen3:1.7b",
+        "timeout": 120,
+        "max_characters": 10000,
+        "context": 8192,
+        "output_tokens": 2500
+    },
+    "mail": "array",
+    "storage": "D:\\ĐỒ ÁN TỐT NGHIỆP\\Project Đồ Án\\VIEJOB_AI_DATN_2026\\storage\\framework\/testing\/viejob_models_test_6aff0354445e",
+    "ollama_version": {
+        "version": "0.40.19"
+    },
+    "models": {
+        "models": [
+            {
+                "name": "embeddinggemma:300m",
+                "model": "embeddinggemma:300m",
+                "modified_at": "2026-11-26T13:34:11.6698942+07:00",
+                "size": 621875917,
+                "digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+                "details": {
+                    "parent_model": "embeddinggemma:300m-bf16",
+                    "format": "gguf",
+                    "family": "gemma3",
+                    "families": [
+                        "gemma3"
+                    ],
+                    "parameter_size": "307.58M",
+                    "quantization_level": "BF16",
+                    "context_length": 2048,
+                    "embedding_length": 768,
+                    "runner": "ggml"
+                },
+                "capabilities": [
+                    "embedding"
+                ]
+            },
+            {
+                "name": "qwen3:1.7b",
+                "model": "qwen3:1.7b",
+                "modified_at": "2026-11-24T11:01:56.3003397+07:00",
+                "size": 1359293444,
+                "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+                "details": {
+                    "parent_model": "",
+                    "format": "gguf",
+                    "family": "qwen3",
+                    "families": [
+                        "qwen3"
+                    ],
+                    "parameter_size": "2.0B",
+                    "quantization_level": "Q4_K_M",
+                    "context_length": 40960,
+                    "embedding_length": 2048,
+                    "runner": "ggml"
+                },
+                "capabilities": [
+                    "completion",
+                    "tools",
+                    "thinking"
+                ]
+            }
+        ]
+    }
+}

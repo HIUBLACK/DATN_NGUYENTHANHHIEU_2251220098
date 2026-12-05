@@ -1,0 +1,44 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "technical_skills": [
+            {
+                "text": "SQL",
+                "evidence": "SQL"
+            },
+            {
+                "text": "Python",
+                "evidence": "Python"
+            },
+            {
+                "text": "Excel",
+                "evidence": "Excel"
+            }
+        ],
+        "professional_roles": [
+            {
+                "text": "Senior analyst",
+                "evidence": "Senior analyst"
+            }
+        ],
+        "work_experience": [
+            {
+                "text": "Led a team of analysts",
+                "evidence": "Led a team of analysts"
+            }
+        ],
+        "education": [],
+        "certifications": [],
+        "projects": [],
+        "professional_summary": [
+            {
+                "text": "Senior analyst",
+                "evidence": "Senior analyst"
+            }
+        ],
+        "rejected_claim_count": 7
+    },
+    "seconds": 5.4568473
+}

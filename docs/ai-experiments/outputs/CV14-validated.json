@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Flutter",
+            "evidence": "Flutter"
+        },
+        {
+            "text": "Dart",
+            "evidence": "Dart"
+        },
+        {
+            "text": "Firebase",
+            "evidence": "Firebase"
+        },
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Flutter Developer",
+            "evidence": "Flutter Developer"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Built cross-platform delivery tracking screens",
+            "evidence": "Built cross-platform delivery tracking screens"
+        },
+        {
+            "text": "Tested offline synchronization",
+            "evidence": "Tested offline synchronization"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [
+        {
+            "text": "Flutter Developer",
+            "evidence": "Flutter Developer"
+        }
+    ],
+    "rejected_claim_count": 2
+}

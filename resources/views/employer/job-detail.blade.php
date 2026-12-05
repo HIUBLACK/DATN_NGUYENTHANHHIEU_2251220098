@@ -92,6 +92,14 @@
             </button>
         </li>
         <li class="nav-item" role="presentation">
+            <button class="nav-link" id="job-analysis-tab" type="button" role="tab"
+                data-bs-toggle="tab" data-bs-target="#job-analysis"
+                aria-controls="job-analysis" aria-selected="false">
+                <i class="bi bi-stars me-1" aria-hidden="true"></i>
+                Phân tích AI
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
             <button class="nav-link" id="job-history-tab" type="button" role="tab"
                 data-bs-toggle="tab" data-bs-target="#job-history"
                 aria-controls="job-history" aria-selected="false">
@@ -110,6 +118,11 @@
     </ul>
 
     <div class="tab-content">
+        <section class="tab-pane card p-4" id="job-analysis" role="tabpanel"
+            aria-labelledby="job-analysis-tab" tabindex="0">
+            <h2 class="h5 mb-3">Dữ liệu phân tích tin tuyển dụng</h2>
+            @include('employer.job-ai-status', ['state' => $version->ai_analysis_status])
+        </section>
         <div @class(['tab-pane', 'show active' => ! $applicantsTab]) id="job-content" role="tabpanel"
             aria-labelledby="job-content-tab" tabindex="0">
             <section class="card p-4 mb-4" aria-labelledby="job-info-title">

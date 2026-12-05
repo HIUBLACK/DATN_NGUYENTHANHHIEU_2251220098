@@ -1,0 +1,1 @@
+Machine Learning Engineer Có 2 năm kinh nghiệm chuyên môn. Kỹ năng: Python, PyTorch, Pandas, Machine Learning. Huan luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.

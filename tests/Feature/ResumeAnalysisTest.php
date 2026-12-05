@@ -41,7 +41,8 @@ class ResumeAnalysisTest extends AuthenticatedDemoTestCase
             'parsing_status' => 'completed', 'parsed_at' => now(), 'parser_version' => 'fixture',
             'extracted_text_path' => 'fixture.txt', 'analysis_result' => ['technical_skills' => [['text' => 'PHP']]],
         ])->save();
-        $this->getJson($url)->assertJsonPath($key, fn ($html) => str_contains($html, '<li>PHP</li>'));
+        $this->getJson($url)->assertJsonPath($key, fn ($html) => str_contains(strip_tags($html), 'PHP')
+            && str_contains($html, 'data-ai-state="completed"'));
         app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf(self::TEXT), $resume->public_id);
         $this->getJson($url)->assertJsonMissingPath($key);
         $resume->refresh()->currentRevision()->firstOrFail()

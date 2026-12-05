@@ -76,6 +76,7 @@ class RecruiterJobTest extends AuthenticatedDemoTestCase
         $input = $this->completeInput();
         $job = $this->createJob($input);
         $published = $this->publishFixture($job);
+        $this->legacySkillsFixture($published);
         $form = $this->get(route('recruiter.job-edit', $job->id))->assertOk();
         $this->assertSame($published->title, $form->viewData('baseline')['values']['title']);
         $token = $this->versionToken($job);
@@ -180,13 +181,9 @@ class RecruiterJobTest extends AuthenticatedDemoTestCase
     public function test_submit_requires_complete_valid_catalogs_skills_and_deadline(): void
     {
         $job = $this->createJob();
-        $this->post(route('recruiter.job-submit', $job->id), $this->versionToken($job))->assertSessionHasErrors(['position', 'skills', 'industry_id']);
+        $this->post(route('recruiter.job-submit', $job->id), $this->versionToken($job))->assertSessionHasErrors(['position', 'industry_id']);
         $input = $this->completeInput();
         $this->put(route('recruiter.job-update', $job->id), $input + $this->versionToken($job))->assertSessionHasNoErrors();
-        $catalog = config('job-catalog.skills');
-        config(['job-catalog.skills' => array_diff_key($catalog, [100 => true])]);
-        $this->post(route('recruiter.job-submit', $job->id), $this->versionToken($job))->assertSessionHasErrors('skills');
-        config(['job-catalog.skills' => $catalog]);
         $version = $job->versions()->first();
         $version->application_deadline = now()->subDay()->toDateString();
         $version->save();
@@ -205,7 +202,7 @@ class RecruiterJobTest extends AuthenticatedDemoTestCase
         $version = $job->versions()->first();
         $this->assertSame('pending', $version->review_status->value);
         $this->assertNotNull($version->submitted_at);
-        $this->assertSame($input['skills'], $version->skills->pluck('id')->all());
+        $this->assertSame([], $version->skills->pluck('id')->all());
         $this->assertNull($job->fresh()->published_version_id);
         $this->get(route('jobs.show', $job->id))->assertNotFound();
         $this->get(route('jobs'))->assertDontSee($input['title']);
@@ -216,6 +213,7 @@ class RecruiterJobTest extends AuthenticatedDemoTestCase
         $input = $this->completeInput();
         $job = $this->createJob($input);
         $published = $this->publishFixture($job);
+        $this->legacySkillsFixture($published);
         $this->get(route('recruiter.job-preview', $job->id))->assertOk();
         $this->assertSame(1, $job->versions()->count());
         $this->put(route('recruiter.job-update', $job->id), array_replace($input, ['title' => 'SECRET DRAFT', 'description' => 'PRIVATE REPLACEMENT', 'skills' => []]) + $this->versionToken($job))->assertSessionHasNoErrors();
@@ -253,7 +251,9 @@ class RecruiterJobTest extends AuthenticatedDemoTestCase
         $input = $this->completeInput();
         $job = $this->createJob();
         $token = $this->versionToken($job);
-        $this->put(route('recruiter.job-update', $job->id), array_replace($input, ['skills' => [$input['skills'][0], $input['skills'][0]]]) + $token)->assertSessionHasErrors('skills.0');
+        $this->put(route('recruiter.job-update', $job->id), array_replace($input, ['skills' => [$input['skills'][0], $input['skills'][0]]]) + $token)->assertSessionHasNoErrors();
+        $this->assertSame(0, $job->versions()->first()->skillRequirements()->count());
+        $token = $this->versionToken($job);
         $this->put(route('recruiter.job-update', $job->id), array_replace($input, ['job_specialization_id' => 99999999]) + $token)->assertSessionHasErrors('job_specialization_id');
         $catalog = config('job-catalog.specializations');
         config(['job-catalog.specializations' => array_diff_key($catalog, [2 => true])]);
@@ -264,6 +264,7 @@ class RecruiterJobTest extends AuthenticatedDemoTestCase
     {
         $job = $this->createJob($this->completeInput());
         $published = $this->publishFixture($job);
+        $this->legacySkillsFixture($published);
         foreach (['pause', 'pause', 'reopen', 'close', 'close'] as $action) {
             $this->post(route('recruiter.job-transition', [$job->id, $action]))->assertSessionHasNoErrors();
         }

@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T04:45:42.321166Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"Use SQL\", \"evidence\": \"Sử dụng SQL, Postman và Git\"},\n    {\"text\": \"Use Postman\", \"evidence\": \"Sử dụng SQL, Postman và Git\"},\n    {\"text\": \"Use Git\", \"evidence\": \"Sử dụng SQL, Postman và Git\"},\n    {\"text\": \"Understand software life cycle\", \"evidence\": \"Hiểu vòng đời lỗi, thiết kế test case và kiểm thử API\"},\n    {\"text\": \"Design test cases\", \"evidence\": \"Hiểu vòng đời lỗi, thiết kế test case và kiểm thử API\"},\n    {\"text\": \"Perform functional testing\", \"evidence\": \"Phân tích yêu cầu, xây dựng test case cho ứng dụng web và API. Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu.\"},\n    {\"text\": \"Track defects with reproduction steps\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện\"},\n    {\"text\": \"Collaborate with developers\", \"evidence\": \"Phối hợp với lập trình viên\"},\n    {\"text\": \"Verify fixes\", \"evidence\": \"Xác nhận bản sửa\"},\n    {\"text\": \"Have ISTQB Foundation certificate\", \"evidence\": \"Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium\"},\n    {\"text\": \"Have Selenium experience\", \"evidence\": \"Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium\"},\n    {\"text\": \"Experience with web and API testing\", \"evidence\": \"Phân tích yêu cầu, xây dựng test case cho ứng dụng web và API. Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu.\"}\n], \"professional_roles\": [\n    {\"text\": \"Software Tester\", \"evidence\": \"Kỹ sư kiểm thử phần mềm\"},\n    {\"text\": \"QA Engineer\", \"evidence\": \"Kỹ sư kiểm thử phần mềm\"}\n], \"experience_requirements\": [\n    {\"text\": \"At least 1 year of experience in software testing\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm\"}\n], \"education_certifications\": [\n    {\"text\": \"ISTQB Foundation certificate\", \"evidence\": \"Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium\"},\n    {\"text\": \"Selenium experience\", \"evidence\": \"Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium\"}\n], \"responsibilities\": [\n    {\"text\": \"Analyze requirements\", \"evidence\": \"Phân tích yêu cầu\"},\n    {\"text\": \"Design test cases for web and API applications\", \"evidence\": \"Xây dựng test case cho ứng dụng web và API\"},\n    {\"text\": \"Perform functional testing, regression testing, and data testing\", \"evidence\": \"Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu\"},\n    {\"text\": \"Track defects with reproduction steps\", \"evidence\": \"Ghi nhận lỗi có bước tái hiện\"},\n    {\"text\": \"Collaborate with developers\", \"evidence\": \"Phối hợp với lập trình viên\"},\n    {\"text\": \"Verify fixes\", \"evidence\": \"Xác nhận bản sửa\"}\n], \"other_requirements\": [\n    {\"text\": \"Experience with web and API testing\", \"evidence\": \"Phân tích yêu cầu, xây dựng test case cho ứng dụng web và API. Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu.\"}\n]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9483875900,
+    "load_duration": 2261454900,
+    "prompt_eval_count": 581,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 227173000,
+    "eval_count": 735,
+    "eval_duration": 6985891000
+}

@@ -2,17 +2,16 @@
 
 namespace App\Services;
 
-use App\Support\JobCatalog;
-
 use App\Enums\JobReviewStatus;
 use App\Enums\JobStatus;
 use App\Models\ActivityLog;
 use App\Models\Company;
 use App\Models\Job;
 use App\Models\JobVersion;
-use App\Models\JobVersionSkill;
 use App\Models\User;
+use App\Support\JobCatalog;
 use App\Support\JobInput;
+use App\Support\VietnamAddress;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Validator;
@@ -27,17 +26,12 @@ class RecruiterJobService
                 [, $record] = $this->lockJob($actor, $jobId, 'update');
                 $original = $this->editableVersion($record, $data);
                 $saved = $this->formData($original);
-                $fields = array_merge(array_diff(JobInput::FIELDS, ['position']), ['job_position_id', 'industry_id', 'job_specialization_id', 'job_level_id', 'skills']);
+                $fields = array_merge(array_diff(JobInput::FIELDS, ['position']), ['job_position_id', 'industry_id', 'job_specialization_id', 'job_level_id']);
                 $changed = false;
                 foreach ($fields as $field) {
                     $old = $saved[$field] ?? null;
                     $new = $data[$field] ?? null;
-                    if ($field === 'skills') {
-                        $old = array_map('intval', $old ?? []);
-                        $new = array_map('intval', $new ?? []);
-                        sort($old);
-                        sort($new);
-                    } elseif (in_array($field, ['salary_min', 'salary_max'], true) && $old !== null && $new !== null) {
+                    if (in_array($field, ['salary_min', 'salary_max'], true) && $old !== null && $new !== null) {
                         $old = bcadd((string) $old, '0', 2);
                         $new = bcadd((string) $new, '0', 2);
                     } else {
@@ -70,12 +64,11 @@ class RecruiterJobService
         $version = $job->publishedVersion ?? $latest;
         $data = $this->formData($version);
         $labels = [
-            'ward_code' => \App\Support\VietnamAddress::ward($version->ward_code)['name'] ?? null,
+            'ward_code' => VietnamAddress::ward($version->ward_code)['name'] ?? null,
             'job_position_id' => $version->position,
             'industry_id' => $version->industry?->name,
             'job_specialization_id' => $version->specialization?->name,
             'job_level_id' => $version->level?->name,
-            'skills' => $version->skills->pluck('name')->all(),
         ];
 
         return [
@@ -251,7 +244,6 @@ class RecruiterJobService
         $data['job_level_id'] = $version->job_level_id;
         $data['job_specialization_id'] = $version->job_specialization_id;
         $data['job_category_id'] = $version->specialization?->job_category_id;
-        $data['skills'] = $version->skills->pluck('id')->all();
         $data['version_id'] = $version->id;
         $data['updated_at'] = $version->getRawOriginal('updated_at');
 
@@ -278,7 +270,7 @@ class RecruiterJobService
     public function catalogOptions(): array
     {
         $options = [];
-        foreach (['positions', 'industries', 'levels', 'categories', 'specializations', 'skills'] as $group) {
+        foreach (['positions', 'industries', 'levels', 'categories', 'specializations'] as $group) {
             $options[$group] = JobCatalog::all($group);
         }
 
@@ -325,15 +317,8 @@ class RecruiterJobService
         }
         $version->updated_at = now();
         $version->save();
-        $skillIds = array_map('intval', $data['skills'] ?? []);
-        $version->skillRequirements()->whereNotIn('skill_id', $skillIds)->delete();
-        foreach ($skillIds as $skillId) {
-            $pivot = $version->skillRequirements()->where('skill_id', $skillId)->first() ?? new JobVersionSkill;
-            $pivot->job_version_id = $version->id;
-            $pivot->skill_id = $skillId;
-            $pivot->is_required = true;
-            $pivot->save();
-        }
+        // Kỹ năng do AI xác định sau kiểm duyệt; không nhận pivot từ request.
+        $version->skillRequirements()->delete();
     }
 
     private function validateCatalogs(array $data): void
@@ -349,11 +334,7 @@ class RecruiterJobService
                 throw ValidationException::withMessages([$field => 'Lựa chọn không hợp lệ. Vui lòng chọn lại.']);
             }
         }
-        foreach ($data['skills'] ?? [] as $id) {
-            if (! JobCatalog::find('skills', $id)) {
-                throw ValidationException::withMessages(['skills' => 'Kỹ năng không hợp lệ.']);
-            }
-        }
+
     }
 
     private function log(User $actor, Job $job, ?JobStatus $old, string $action, array $new = [], array $previous = []): void

@@ -1,0 +1,4 @@
+Linux Administrator
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Linux, Bash, Nginx.
+Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.

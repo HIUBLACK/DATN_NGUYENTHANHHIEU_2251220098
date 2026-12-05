@@ -1,0 +1,28 @@
+{
+    "status": "completed",
+    "score": 36.04,
+    "semantic_score": 36.03741167086784,
+    "skill_score": null,
+    "matched_skills": [],
+    "missing_skills": [],
+    "reasons": [
+        "Điểm kỹ năng không áp dụng khi phiên bản tin đủ điều kiện tính ngữ nghĩa thuần.",
+        "Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.",
+        "Điểm phù hợp không phải xác suất trúng tuyển.",
+        "100% điểm ngữ nghĩa; điểm kỹ năng không áp dụng."
+    ],
+    "missing_data": [],
+    "candidate_id": 2,
+    "resume_id": 11,
+    "resume_revision_id": 11,
+    "resume_revision": 1,
+    "job_id": 11,
+    "job_version_id": 11,
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "formula_version": "v2-semantic-only",
+    "analysis_versions": {
+        "resume": "ocr-v1\/ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": "qwen3:1.7b\/job-schema-1\/requirements-2"
+    },
+    "input_fingerprint": "42c28e35221acf3b745ba1161da9369bf899fdbdf1ff5c1229a9392e980719c6"
+}

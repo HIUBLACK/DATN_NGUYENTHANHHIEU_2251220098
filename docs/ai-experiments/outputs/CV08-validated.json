@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Python",
+            "evidence": "Skills: Python"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Data Engineer",
+            "evidence": "Data Engineer Two years of professional experience."
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Built event ingestion pipelines",
+            "evidence": "Built event ingestion pipelines"
+        },
+        {
+            "text": "Validated data quality and recovered failed daily loads",
+            "evidence": "Validated data quality and recovered failed daily loads"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [
+        {
+            "text": "Data Engineer",
+            "evidence": "Data Engineer Two years of professional experience."
+        }
+    ],
+    "rejected_claim_count": 5
+}

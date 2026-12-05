@@ -13,6 +13,7 @@ use App\Models\Resume;
 use App\Models\User;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use RuntimeException;
 use Throwable;
@@ -155,7 +156,7 @@ class AIRecommendationService
         ];
         $context['key'] = hash('sha256', json_encode([
             $user->id, $resume->id, $resume->updated_at, $revision->getAttributes(), $revision->skills()->orderBy('skill_id')->get()->toArray(),
-            $generation, $pool, config('job-catalog'), config('ai.matching'), config('ai.embedding'),
+            $generation, $pool, config('job-catalog'), config('job-skill-aliases'), config('ai.matching'), config('ai.embedding'),
             config('ai.recommendation.max_jobs'), $digest,
         ], JSON_THROW_ON_ERROR));
         $context['state'] = 'ready';
@@ -235,7 +236,7 @@ class AIRecommendationService
             }
             $result = isset($targets[$index]) ? $this->matching->forCandidate($actor, $targets[$index][0]) : null;
             if ($result && $result['status'] === 'insufficient_data'
-                && array_diff($result['missing_data'], ['completed_job_analysis', 'embedding_input_missing']) !== []) {
+                && array_diff($result['missing_data'], ['completed_job_analysis', 'embedding_input_missing', 'job_required_skills_unverified']) !== []) {
                 $this->failRun($id, $token, 'matching_data_missing');
 
                 return 'failed';
@@ -252,7 +253,13 @@ class AIRecommendationService
                 throw new RuntimeException($result['error_code'] ?? 'embedding_unavailable');
             }
             if ($result && $result['status'] === 'completed') {
-                foreach (['score', 'semantic_score', 'skill_score'] as $field) {
+                $semanticOnly = ($result['formula_version'] ?? null) === 'v2-semantic-only';
+                if ($semanticOnly && ($result['skill_score'] !== null || $result['matched_skills']
+                    || $result['missing_skills'] || $result['score'] !== round($result['semantic_score'], 2))) {
+                    throw new RuntimeException('invalid_matching_score');
+                }
+                $fields = $semanticOnly ? ['score', 'semantic_score'] : ['score', 'semantic_score', 'skill_score'];
+                foreach ($fields as $field) {
                     if (! is_numeric($result[$field]) || ! is_finite((float) $result[$field])
                         || $result[$field] < 0 || $result[$field] > 100) {
                         throw new RuntimeException('invalid_matching_score');
@@ -288,7 +295,7 @@ class AIRecommendationService
                 'embedding_model_changed', 'embedding_disabled', 'invalid_matching_score'];
             $code = in_array($exception->getMessage(), $allowed, true)
                 ? $exception->getMessage() : 'matching_unavailable';
-            \Illuminate\Support\Facades\Log::warning('Recommendation processing failed.', [
+            Log::warning('Recommendation processing failed.', [
                 'run_id' => $id, 'job_version_id' => $targets[$index][1] ?? null,
                 'error_code' => $code, 'exception_class' => get_class($exception),
             ]);

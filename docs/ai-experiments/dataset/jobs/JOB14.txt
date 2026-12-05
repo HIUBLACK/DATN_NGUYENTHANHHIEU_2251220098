@@ -1,0 +1,4 @@
+Flutter Developer
+Required skills: Flutter, Dart, Firebase, Git.
+Develop Flutter applications for delivery operations. Support offline data synchronization.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.

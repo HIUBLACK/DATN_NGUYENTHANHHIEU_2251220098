@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:25:28.2644924Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"technical_skills\": [\n    {\n      \"text\": \"Python\",\n      \"evidence\": \"Skills: Python\"\n    },\n    {\n      \"text\": \"SQL\",\n      \"evidence\": \"Skills: Python\"\n    },\n    {\n      \"text\": \"Kafka\",\n      \"evidence\": \"Skills: Python\"\n    },\n    {\n      \"text\": \"PostgreSQL\",\n      \"evidence\": \"Skills: Python\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Data Engineer\",\n      \"evidence\": \"Data Engineer Two years of professional experience.\"\n    }\n  ],\n  \"work_experience\": [\n    {\n      \"text\": \"Built event ingestion pipelines\",\n      \"evidence\": \"Built event ingestion pipelines\"\n    },\n    {\n      \"text\": \"Validated data quality and recovered failed daily loads\",\n      \"evidence\": \"Validated data quality and recovered failed daily loads\"\n    }\n  ],\n  \"education\": [],\n  \"certifications\": [],\n  \"projects\": [\n    {\n      \"text\": \"Event ingestion pipelines\",\n      \"evidence\": \"Built event ingestion pipelines\"\n    },\n    {\n      \"text\": \"Data quality validation and failed load recovery\",\n      \"evidence\": \"Validated data quality and recovered failed daily loads\"\n    }\n  ],\n  \"professional_summary\": [\n    {\n      \"text\": \"Data Engineer\",\n      \"evidence\": \"Data Engineer Two years of professional experience.\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5354392700,
+    "load_duration": 2056450600,
+    "prompt_eval_count": 255,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 159884000,
+    "eval_count": 308,
+    "eval_duration": 3127654000
+}

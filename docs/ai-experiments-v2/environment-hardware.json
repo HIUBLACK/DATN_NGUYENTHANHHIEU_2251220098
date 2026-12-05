@@ -1,0 +1,11 @@
+﻿{
+    "captured_utc":  "2026-12-05T04:43:25.1768778Z",
+    "cpu":  "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logical_processors":  12,
+    "os":  "Microsoft Windows NT 10.0.26300.0",
+    "gpu":  "NVIDIA GeForce RTX 3050 Laptop GPU, 566.07, 4096 MiB",
+    "commit":  "2b6e6c50f3f8d2e7c800ca1751cd18a0114e002b",
+    "working_tree_dirty":  true,
+    "notes":  "WMI permission denied. Process resource samples aggregate matching PHP/Ollama processes, not experiment-exclusive.",
+    "physical_ram_bytes":  16905977856
+}

@@ -1,0 +1,1 @@
+Android Developer Có 2 năm kinh nghiệm chuyên môn. Kỹ năng: Kotlin, Android, Firebase, Git. Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.

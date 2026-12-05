@@ -1,0 +1,27 @@
+{
+    "status": "insufficient_data",
+    "score": null,
+    "semantic_score": null,
+    "skill_score": null,
+    "matched_skills": [],
+    "missing_skills": [],
+    "reasons": [
+        "Cần kết quả phân tích CV và tin hợp lệ trước khi so khớp."
+    ],
+    "missing_data": [
+        "completed_job_analysis"
+    ],
+    "candidate_id": 1,
+    "resume_id": 4,
+    "resume_revision_id": 4,
+    "resume_revision": 1,
+    "job_id": 9,
+    "job_version_id": 9,
+    "model_version": null,
+    "formula_version": "v2-required",
+    "analysis_versions": {
+        "resume": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": null
+    },
+    "input_fingerprint": "e75439dc53f610fb55ab4834ab46509c6230492585a38f5920f546b417d5f042"
+}

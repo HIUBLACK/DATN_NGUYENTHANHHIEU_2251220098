@@ -1,0 +1,4 @@
+Frontend React
+Chưa có kinh nghiệm làm việc; dự án học tập.
+Kỹ năng: React, TypeScript, CSS, HTML.
+Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.

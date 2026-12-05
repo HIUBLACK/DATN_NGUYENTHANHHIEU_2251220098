@@ -1,0 +1,1 @@
+Unreal Game Developer Two years of professional experience. Skills: Unreal Engine, C++, Git. Implemented multiplayer combat and animation systems. Profiled rendering performance.

@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "MySQL",
+            "evidence": "Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux."
+        },
+        {
+            "text": "PostgreSQL",
+            "evidence": "Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux."
+        },
+        {
+            "text": "SQL",
+            "evidence": "Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux."
+        },
+        {
+            "text": "Linux",
+            "evidence": "Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux."
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Database Administrator",
+            "evidence": "Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux. Administer relational databases. Improve query performance and validate disaster recovery."
+        }
+    ],
+    "experience_requirements": [
+        {
+            "text": "1–3 years of experience",
+            "evidence": "Require 1–3 years of experience."
+        }
+    ],
+    "education_certifications": [],
+    "responsibilities": [
+        {
+            "text": "Administer relational databases",
+            "evidence": "Administer relational databases."
+        },
+        {
+            "text": "Improve query performance",
+            "evidence": "Improve query performance and validate disaster recovery."
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 0,
+    "structured_requirements": {
+        "position": "Database Administrator",
+        "specialization": "Database Administrator",
+        "level": "Junior"
+    }
+}

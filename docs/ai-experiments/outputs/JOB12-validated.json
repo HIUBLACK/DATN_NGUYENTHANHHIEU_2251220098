@@ -1,0 +1,27 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Automation Testing",
+            "evidence": "Automation QA Required skills: Automation Testing"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Automation QA",
+            "evidence": "Automation QA Required skills: Automation Testing"
+        }
+    ],
+    "experience_requirements": [],
+    "education_certifications": [],
+    "responsibilities": [],
+    "other_requirements": [],
+    "rejected_claim_count": 8,
+    "structured_requirements": {
+        "position": "Automation QA",
+        "specialization": "Automation QA",
+        "level": "Junior"
+    }
+}

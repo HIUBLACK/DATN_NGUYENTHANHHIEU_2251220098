@@ -1,0 +1,52 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "technical_skills": [
+            {
+                "text": "SQL",
+                "evidence": "SQL"
+            },
+            {
+                "text": "Python",
+                "evidence": "Python"
+            },
+            {
+                "text": "Excel",
+                "evidence": "Excel"
+            }
+        ],
+        "professional_roles": [
+            {
+                "text": "Chuyên viên phân tích dữ liệu",
+                "evidence": "Chuyên viên phân tích dữ liệu"
+            }
+        ],
+        "work_experience": [
+            {
+                "text": "Phân tích doanh thu và hành vi mua hàng",
+                "evidence": "Phân tích doanh thu và hành vi mua hàng"
+            },
+            {
+                "text": "Xây dựng dashboard và giải thích tỷ lệ khách hàng quay lại",
+                "evidence": "Xây dựng dashboard và giải thích tỷ lệ khách hàng quay lại"
+            }
+        ],
+        "education": [],
+        "certifications": [],
+        "projects": [
+            {
+                "text": "Phân tích doanh thu và hành vi mua hàng",
+                "evidence": "Phân tích doanh thu và hành vi mua hàng"
+            },
+            {
+                "text": "Xây dựng dashboard và giải thích tỷ lệ khách hàng quay lại",
+                "evidence": "Xây dựng dashboard và giải thích tỷ lệ khách hàng quay lại"
+            }
+        ],
+        "professional_summary": [],
+        "rejected_claim_count": 0
+    },
+    "seconds": 4.898202
+}

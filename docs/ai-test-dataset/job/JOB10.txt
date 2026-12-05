@@ -1,0 +1,43 @@
+Tiêu đề: DevOps Engineer
+
+Vị trí đề xuất: DevOps Engineer
+
+Cấp bậc: Middle
+
+Kinh nghiệm: 2–4 năm
+
+Mức lương tham khảo: 23–36 triệu
+
+Mô tả công việc: Xây dựng và vận hành CI/CD cho ứng dụng web. Quản lý môi trường Linux, đóng gói dịch vụ, triển khai lên Kubernetes và giám sát hệ thống. Xử lý sự cố, quản lý cấu hình và cải thiện quy trình phát hành.
+
+Yêu cầu ứng viên: Có ít nhất 2 năm kinh nghiệm DevOps hoặc vận hành hệ thống. Sử dụng Linux, Docker, Kubernetes và Git. Hiểu mạng, logging, monitoring và triển khai tự động. Ưu tiên biết Jenkins hoặc Prometheus.
+
+Quyền lợi: Làm việc toàn thời gian tại Đà Nẵng. Tham gia đào tạo nội bộ, được cấp thiết bị làm việc và hưởng chế độ nghỉ phép, bảo hiểm theo quy định.
+
+Mã kiểm thử: JOB10
+
+Số lượng: 1
+
+Hình thức làm việc: Tại văn phòng (Onsite)
+
+Địa điểm: Đà Nẵng (chọn phường hợp lệ trên form)
+
+Hạn nộp: Chọn cùng một ngày trong tương lai, ví dụ 31/01/2027 nếu còn hợp lệ.
+
+Chuyên môn đề xuất: DevOps
+
+Lĩnh vực đề xuất: Phần mềm / Công nghệ thông tin (chọn mục phù hợp trong danh mục)
+
+Loại việc làm: Toàn thời gian
+
+Lương tối thiểu VND/tháng: 23000000
+
+Lương tối đa VND/tháng: 36000000
+
+Kinh nghiệm tối thiểu (năm): 2
+
+Kinh nghiệm tối đa (năm): 4
+
+Tên kỹ năng cần đối chiếu (không nhập form): Linux, Docker, Kubernetes, Git; Jenkins, Prometheus
+
+Ghi chú kiểm thử: Chỉ lấy tên/alias trong mục yêu cầu; cả kỹ năng ghi là ưu tiên có thể được tính. Danh sách gợi ý chưa xác nhận với JobCatalog.

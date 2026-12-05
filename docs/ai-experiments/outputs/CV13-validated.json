@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Kotlin",
+            "evidence": "Kotlin"
+        },
+        {
+            "text": "Android",
+            "evidence": "Android"
+        },
+        {
+            "text": "Firebase",
+            "evidence": "Firebase"
+        },
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Android Developer",
+            "evidence": "Android Developer"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Phát triển màn hình đặt vé trên Android",
+            "evidence": "Phát triển màn hình đặt vé trên Android"
+        },
+        {
+            "text": "Đồng bộ thông báo và dữ liệu người dùng",
+            "evidence": "Đồng bộ thông báo và dữ liệu người dùng"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Phát triển màn hình đặt vé trên Android",
+            "evidence": "Phát triển màn hình đặt vé trên Android"
+        },
+        {
+            "text": "Đồng bộ thông báo và dữ liệu người dùng",
+            "evidence": "Đồng bộ thông báo và dữ liệu người dùng"
+        }
+    ],
+    "professional_summary": [],
+    "rejected_claim_count": 0
+}

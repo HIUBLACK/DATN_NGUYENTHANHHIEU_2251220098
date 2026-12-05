@@ -1,0 +1,44 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "required_skills": [
+            {
+                "text": "SQL",
+                "evidence": "Required SQL Python Excel"
+            },
+            {
+                "text": "Python",
+                "evidence": "Required SQL Python Excel"
+            },
+            {
+                "text": "Excel",
+                "evidence": "Required SQL Python Excel"
+            }
+        ],
+        "preferred_skills": [],
+        "professional_roles": [
+            {
+                "text": "Head of Analytics",
+                "evidence": "Head of Analytics. Required SQL Python Excel"
+            }
+        ],
+        "experience_requirements": [
+            {
+                "text": "Five years of leadership",
+                "evidence": "Five years of leadership required"
+            }
+        ],
+        "education_certifications": [],
+        "responsibilities": [
+            {
+                "text": "Lead six analysts",
+                "evidence": "Lead six analysts, define analytics strategy and approve production forecasting methods"
+            }
+        ],
+        "other_requirements": [],
+        "rejected_claim_count": 8
+    },
+    "seconds": 6.9213226
+}

@@ -8,10 +8,14 @@ use App\Models\Application;
 use App\Models\ApplicationAiEvaluation;
 use App\Models\User;
 use App\Services\AIApplicationEvaluationService;
+use App\Services\AICvOcrService;
+use App\Services\AIMatchingService;
 use App\Services\AIOllamaService;
+use App\Services\AIResumeAnalysisService;
 use App\Services\CandidateApplicationService;
 use App\Services\CandidateResumeService;
 use App\Services\RecruiterJobService;
+use Illuminate\Database\QueryException;
 use Illuminate\Foundation\Testing\DatabaseTransactionsManager;
 use Illuminate\Http\Client\Factory;
 use Illuminate\Support\Facades\DB;
@@ -51,6 +55,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
         $this->companyFixture($this->owner->id);
         $job = app(RecruiterJobService::class)->create($this->owner, $this->completeInput());
         $version = $this->publishFixture($job);
+        $this->legacySkillsFixture($version);
         $version->forceFill([
             'ai_analysis_status' => 'completed', 'ai_analyzed_at' => now(), 'ai_model_version' => 'test/job',
             'ai_analysis_result' => array_fill_keys(array_keys(AIOllamaService::JOB_SECTIONS), []),
@@ -77,6 +82,45 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
         $claims['technical_skills'] = [['text' => 'PHP', 'evidence' => 'PHP']];
 
         return $claims;
+    }
+
+    public function test_unverified_required_skills_never_become_zero_or_trigger_screening(): void
+    {
+        $this->owner->forceFill(['ai_screening_enabled' => true, 'ai_screening_threshold' => 100])->save();
+        $this->application->forceFill(['ai_screening_enrolled' => true])->save();
+        $version = $this->application->jobVersionQuery()->firstOrFail();
+        $analysis = $version->ai_analysis_result;
+        $analysis['skill_resolution'] = ['version' => 'required-1', 'state' => 'insufficient'];
+        $version->forceFill(['ai_analysis_result' => $analysis])->save();
+        $evaluation = $this->requestEvaluation();
+        $this->assertSame('failed', $this->process($evaluation, automatic: true));
+        $this->assertSame('job_required_skills_unverified', $evaluation->fresh()->error_code);
+        $this->assertNull($evaluation->fresh()->score);
+        $this->assertSame('applied', $this->application->fresh()->status->value);
+    }
+
+    public function test_semantic_only_evaluation_is_saved_polled_and_reused_without_duplicate(): void
+    {
+        $version = $this->application->jobVersionQuery()->firstOrFail();
+        $version->skillRequirements()->delete();
+        $analysis = $version->ai_analysis_result;
+        $analysis['skill_resolution'] = ['version' => 'required-1', 'state' => 'none'];
+        $analysis['responsibilities'] = [['text' => 'Support customers', 'evidence' => 'Support customers']];
+        $version->forceFill(['ai_analysis_result' => $analysis])->save();
+        $this->post(route('recruiter.application-evaluate', $this->application->public_id))->assertRedirect();
+        $evaluation = $this->application->aiEvaluations()->firstOrFail();
+        $this->assertSame('completed', $this->process($evaluation));
+        $evaluation->refresh();
+        $this->assertSame('v2-semantic-only', $evaluation->formula_version);
+        $this->assertSame('80.00', $evaluation->score);
+        $this->assertNull($evaluation->skill_score);
+        $this->get(route('recruiter.application-detail', ['id' => $this->application->public_id]))
+            ->assertOk()->assertSee('Không áp dụng')->assertSee('100% điểm ngữ nghĩa');
+        $this->getJson(route('recruiter.evaluation-status', $this->application->public_id))->assertOk();
+        $this->post(route('recruiter.application-evaluate', $this->application->public_id))->assertRedirect();
+        $this->assertSame(1, $this->application->aiEvaluations()->count());
+        $this->expectException(QueryException::class);
+        DB::table('application_ai_evaluations')->where('id', $evaluation->id)->update(['formula_version' => 'v1']);
     }
 
     public function test_job_applicants_tab_limits_scope_and_sorts_scores_in_both_directions(): void
@@ -148,6 +192,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
     {
         $job = app(RecruiterJobService::class)->create($this->owner, $this->completeInput());
         $version = $this->publishFixture($job);
+        $this->legacySkillsFixture($version);
         $version->forceFill([
             'ai_analysis_status' => 'completed', 'ai_analyzed_at' => now(), 'ai_model_version' => 'test/job',
             'ai_analysis_result' => array_fill_keys(array_keys(AIOllamaService::JOB_SECTIONS), []),
@@ -302,6 +347,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
             $this->assertSame('obsolete', $this->process($evaluation, automatic: true));
             if ($status === 'applied') {
                 $this->assertSame(1, $application->statusHistories()->count());
+
                 continue;
             }
             $event = $application->statusHistories()->where('new_status', 'rejected')->sole();
@@ -369,7 +415,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
         $this->fakeOllama();
         $application = $this->applyToAnotherJob();
         $evaluation = $application->aiEvaluations()->firstOrFail();
-        $this->mock(\App\Services\AIResumeAnalysisService::class)->shouldReceive('extractPrivatePdf')->once()
+        $this->mock(AIResumeAnalysisService::class)->shouldReceive('extractPrivatePdf')->once()
             ->andThrow(new \RuntimeException('ocr_no_text'));
         $this->assertSame('failed', $this->process($evaluation, automatic: true));
         $this->assertSame('ocr_no_text', $evaluation->fresh()->error_code);
@@ -391,7 +437,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
             fn ($html) => str_contains($html, 'data-ai-state="pending"'));
         $evaluation = $this->application->aiEvaluations()->firstOrFail();
         $this->assertSame('completed', $this->process($evaluation));
-        Http::swap(new \Illuminate\Http\Client\Factory);
+        Http::swap(new Factory);
         Http::fake();
         Queue::fake();
         $this->getJson($group)->assertJsonPath($key, fn ($html) => str_contains($html, '88,00/100'));
@@ -427,7 +473,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
                 'skill_id' => $skillId, 'source' => 'model', 'created_at' => now(), 'updated_at' => now(),
             ]);
         }
-        $candidate = app(\App\Services\AIMatchingService::class)
+        $candidate = app(AIMatchingService::class)
             ->forCandidate($this->candidate, $this->application->job_id);
         $evaluation = $this->requestEvaluation();
         $this->assertSame('completed', $this->process($evaluation));
@@ -487,7 +533,7 @@ class AIApplicationEvaluationTest extends AuthenticatedDemoTestCase
             'resume_snapshot_hash' => hash('sha256', $scan),
             'resume_snapshot_size' => strlen($scan),
         ])->save();
-        $this->mock(\App\Services\AICvOcrService::class)->shouldReceive('readPages')->once()
+        $this->mock(AICvOcrService::class)->shouldReceive('readPages')->once()
             ->with($scan, [1], 1)->andReturn([1 => 'Kỹ năng PHP và Laravel. Backend Developer.']);
         $revision = $this->application->resumeRevisionQuery()->firstOrFail();
         $revision->forceFill(['analysis_result' => null, 'parsing_status' => 'pending'])->save();

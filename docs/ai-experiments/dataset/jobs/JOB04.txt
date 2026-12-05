@@ -1,0 +1,4 @@
+Frontend Vue
+Required skills: Vue.js, JavaScript, CSS, HTML.
+Develop warehouse user interfaces. Create accessible reusable Vue components.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.

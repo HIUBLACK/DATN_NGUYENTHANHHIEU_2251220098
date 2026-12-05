@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:08:54.3616057Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"HTML\", \"evidence\": \"HTML\"}, {\"text\": \"CSS\", \"evidence\": \"CSS\"}, {\"text\": \"JavaScript\", \"evidence\": \"JavaScript\"}, {\"text\": \"Git\", \"evidence\": \"Git\"}], \"professional_roles\": [{\"text\": \"Sinh viên Công nghệ thông tin\", \"evidence\": \"Sinh viên Công nghệ thông tin\"}, {\"text\": \"Tìm vị trí thực tập\", \"evidence\": \"Tìm vị trí thực tập\"}], \"work_experience\": [{\"text\": \"Chưa có kinh nghiệm làm việc chính thức\", \"evidence\": \"Chưa có kinh nghiệm làm việc chính thức\"}, {\"text\": \"Trong môn học đã đọc tài liệu về PHP, Laravel, MySQL, React, Python, SQL và Docker\", \"evidence\": \"Trong môn học đã đọc tài liệu về PHP, Laravel, MySQL, React, Python, SQL và Docker\"}, {\"text\": \"Dự án Website giới thiệu câu lạc bộ: xây dựng trang tĩnh bằng HTML, CSS và JavaScript; sử dụng Git để lưu mã nguồn\", \"evidence\": \"Dự án Website giới thiệu câu lạc bộ: xây dựng trang tĩnh bằng HTML, CSS và JavaScript; sử dụng Git để lưu mã nguồn\"}, {\"text\": \"Bài tập nhóm: trình bày khái niệm API và quy trình phát triển phần mềm\", \"evidence\": \"Bài tập nhóm: trình bày khái niệm API và quy trình phát triển phần mềm\"}], \"education\": [{\"text\": \"Sinh viên Công nghệ thông tin\", \"evidence\": \"Sinh viên Công nghệ thông tin\"}, {\"text\": \"2022–2026\", \"evidence\": \"2022–2026\"}], \"certifications\": [], \"projects\": [{\"text\": \"Website giới thiệu câu lạc bộ\", \"evidence\": \"Website giới thiệu câu lạc bộ\"}, {\"text\": \"API và quy trình phát triển phần mềm\", \"evidence\": \"API và quy trình phát triển phần mềm\"}], \"professional_summary\": [{\"text\": \"Sinh viên Công nghệ thông tin, 2022–2026\", \"evidence\": \"Sinh viên Công nghệ thông tin, 2022–2026\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7168427100,
+    "load_duration": 2261164700,
+    "prompt_eval_count": 453,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 224405000,
+    "eval_count": 487,
+    "eval_duration": 4672539000
+}

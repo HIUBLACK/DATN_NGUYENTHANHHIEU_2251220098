@@ -1,0 +1,281 @@
+﻿document_id,section,claims_json,matched_pairs_json,comments,reviewer_id,reviewed_at,status
+CV01,technical_skills,"[{""text"":""PHP"",""evidence"":""Kỹ nang: PHP""},{""text"":""Laravel"",""evidence"":""Kỹ nang: PHP, Laravel""},{""text"":""MySQL"",""evidence"":""Kỹ nang: PHP, Laravel, MySQL""},{""text"":""Git"",""evidence"":""Kỹ nang: PHP, Laravel, MySQL, Git""}]",,,,,unreviewed
+CV01,professional_roles,[],,,,,unreviewed
+CV01,work_experience,"[{""text"":""Tối ưu truy vấn cơ sở dữ liệu"",""evidence"":""Tối ưu truy vấn cơ sở dữ liệu""}]",,,,,unreviewed
+CV01,education,[],,,,,unreviewed
+CV01,certifications,[],,,,,unreviewed
+CV01,projects,"[{""text"":""Tối ưu truy vấn cơ sở dữ liệu"",""evidence"":""Tối ưu truy vấn cơ sở dữ liệu""}]",,,,,unreviewed
+CV01,professional_summary,[],,,,,unreviewed
+JOB01,required_skills,"[{""text"":""PHP"",""evidence"":""PHP""},{""text"":""Laravel"",""evidence"":""Laravel""},{""text"":""MySQL"",""evidence"":""MySQL""},{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+JOB01,preferred_skills,[],,,,,unreviewed
+JOB01,professional_roles,[],,,,,unreviewed
+JOB01,experience_requirements,[],,,,,unreviewed
+JOB01,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học""}]",,,,,unreviewed
+JOB01,responsibilities,"[{""text"":""Xây dựng API thương mại điện tử"",""evidence"":""Xây dựng API thương mại điện tử""},{""text"":""Duy trì tính nhất quán đơn hàng"",""evidence"":""Duy trì tính nhất quán đơn hàng""}]",,,,,unreviewed
+JOB01,other_requirements,[],,,,,unreviewed
+CV02,technical_skills,"[{""text"":""Java"",""evidence"":""Java""},{""text"":""Spring Boot"",""evidence"":""Spring Boot""},{""text"":""PostgreSQL"",""evidence"":""PostgreSQL""},{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+CV02,professional_roles,"[{""text"":""Backend Java"",""evidence"":""Backend Java Two years of professional experience""}]",,,,,unreviewed
+CV02,work_experience,"[{""text"":""Implemented payment services and transaction reconciliation"",""evidence"":""Implemented payment services and transaction reconciliation""},{""text"":""Wrote integration tests"",""evidence"":""Wrote integration tests""}]",,,,,unreviewed
+CV02,education,[],,,,,unreviewed
+CV02,certifications,[],,,,,unreviewed
+CV02,projects,[],,,,,unreviewed
+CV02,professional_summary,[],,,,,unreviewed
+JOB02,required_skills,"[{""text"":""Java"",""evidence"":""Backend Java Required skills: Java""},{""text"":""Spring Boot"",""evidence"":""Backend Java Required skills: Java, Spring Boot""},{""text"":""PostgreSQL"",""evidence"":""Backend Java Required skills: Java, Spring Boot, PostgreSQL""},{""text"":""Git"",""evidence"":""Backend Java Required skills: Java, Spring Boot, PostgreSQL, Git""}]",,,,,unreviewed
+JOB02,preferred_skills,[],,,,,unreviewed
+JOB02,professional_roles,[],,,,,unreviewed
+JOB02,experience_requirements,"[{""text"":""1–3 years of experience"",""evidence"":""Require 1–3 years of experience""}]",,,,,unreviewed
+JOB02,education_certifications,[],,,,,unreviewed
+JOB02,responsibilities,"[{""text"":""Build banking payment APIs"",""evidence"":""Build banking payment APIs""},{""text"":""Reconcile transactions"",""evidence"":""Reconcile transactions and maintain integration tests""}]",,,,,unreviewed
+JOB02,other_requirements,[],,,,,unreviewed
+CV03,technical_skills,"[{""text"":""React"",""evidence"":""Frontend React""},{""text"":""TypeScript"",""evidence"":""Kỹ năng: React, TypeScript, CSS, HTML""},{""text"":""CSS"",""evidence"":""Kỹ năng: React, TypeScript, CSS, HTML""},{""text"":""HTML"",""evidence"":""Kỹ năng: React, TypeScript, CSS, HTML""}]",,,,,unreviewed
+CV03,professional_roles,[],,,,,unreviewed
+CV03,work_experience,"[{""text"":""Xây dựng giao diện quản lý khách hàng"",""evidence"":""Xây dựng giao diện quản lý khách hàng. Kiểm tra hién thị trên điện thoại.""}]",,,,,unreviewed
+CV03,education,[],,,,,unreviewed
+CV03,certifications,[],,,,,unreviewed
+CV03,projects,[],,,,,unreviewed
+CV03,professional_summary,[],,,,,unreviewed
+JOB03,required_skills,"[{""text"":""React"",""evidence"":""React""},{""text"":""TypeScript"",""evidence"":""TypeScript""},{""text"":""CSS"",""evidence"":""CSS""},{""text"":""HTML"",""evidence"":""HTML""}]",,,,,unreviewed
+JOB03,preferred_skills,[],,,,,unreviewed
+JOB03,professional_roles,[],,,,,unreviewed
+JOB03,experience_requirements,[],,,,,unreviewed
+JOB03,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học""}]",,,,,unreviewed
+JOB03,responsibilities,"[{""text"":""Phát triển dashboard khách hàng bằng React"",""evidence"":""Phát triển dashboard khách hàng bằng React""},{""text"":""Bảo đảm giao diện responsive"",""evidence"":""Bảo đảm giao diện responsive""}]",,,,,unreviewed
+JOB03,other_requirements,[],,,,,unreviewed
+CV04,technical_skills,"[{""text"":""Vue.js"",""evidence"":""Vue.js""},{""text"":""JavaScript"",""evidence"":""JavaScript""},{""text"":""CSS"",""evidence"":""CSS""},{""text"":""HTML"",""evidence"":""HTML""}]",,,,,unreviewed
+CV04,professional_roles,[],,,,,unreviewed
+CV04,work_experience,"[{""text"":""Built inventory screens and reusable interface components"",""evidence"":""Built inventory screens and reusable interface components""},{""text"":""Improved keyboard navigation"",""evidence"":""Improved keyboard navigation""}]",,,,,unreviewed
+CV04,education,[],,,,,unreviewed
+CV04,certifications,[],,,,,unreviewed
+CV04,projects,[],,,,,unreviewed
+CV04,professional_summary,[],,,,,unreviewed
+JOB04,required_skills,"[{""text"":""Vue.js"",""evidence"":""Vue.js""},{""text"":""JavaScript"",""evidence"":""JavaScript""},{""text"":""CSS"",""evidence"":""CSS""},{""text"":""HTML"",""evidence"":""HTML""}]",,,,,unreviewed
+JOB04,preferred_skills,[],,,,,unreviewed
+JOB04,professional_roles,[],,,,,unreviewed
+JOB04,experience_requirements,"[{""text"":""1–3 years of experience"",""evidence"":""1–3 years of experience""}]",,,,,unreviewed
+JOB04,education_certifications,"[{""text"":""Bachelor degree"",""evidence"":""Bachelor degree required""}]",,,,,unreviewed
+JOB04,responsibilities,"[{""text"":""Develop warehouse user interfaces"",""evidence"":""Develop warehouse user interfaces""},{""text"":""Create accessible reusable Vue components"",""evidence"":""Create accessible reusable Vue components""}]",,,,,unreviewed
+JOB04,other_requirements,[],,,,,unreviewed
+CV05,technical_skills,"[{""text"":""SQL"",""evidence"":""SQL""},{""text"":""Python"",""evidence"":""Python""},{""text"":""Excel"",""evidence"":""Excel""},{""text"":""Power BI"",""evidence"":""Power BI""}]",,,,,unreviewed
+CV05,professional_roles,"[{""text"":""Data Analyst"",""evidence"":""Data Analyst""}]",,,,,unreviewed
+CV05,work_experience,"[{""text"":""Phân tích doanh thu và hành vi khách hàng"",""evidence"":""Phân tích doanh thu và hành vi khách hàng""},{""text"":""Xây dựng báo cáo hiệu quả kinh doanh"",""evidence"":""Xây dựng báo cáo hiệu quả kinh doanh""}]",,,,,unreviewed
+CV05,education,[],,,,,unreviewed
+CV05,certifications,[],,,,,unreviewed
+CV05,projects,"[{""text"":""Phân tích doanh thu và hành vi khách hàng"",""evidence"":""Phân tích doanh thu và hành vi khách hàng""},{""text"":""Xây dựng báo cáo hiệu quả kinh doanh"",""evidence"":""Xây dựng báo cáo hiệu quả kinh doanh""}]",,,,,unreviewed
+CV05,professional_summary,[],,,,,unreviewed
+JOB05,required_skills,"[{""text"":""SQL"",""evidence"":""SQL""},{""text"":""Python"",""evidence"":""Python""},{""text"":""Excel"",""evidence"":""Excel""},{""text"":""Power BI"",""evidence"":""Power BI""}]",,,,,unreviewed
+JOB05,preferred_skills,[],,,,,unreviewed
+JOB05,professional_roles,"[{""text"":""Data Analyst"",""evidence"":""Data Analyst""}]",,,,,unreviewed
+JOB05,experience_requirements,[],,,,,unreviewed
+JOB05,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học""}]",,,,,unreviewed
+JOB05,responsibilities,"[{""text"":""Phân tích doanh thu bán hàng và phân khúc khách hàng"",""evidence"":""Phân tích doanh thu bán hàng và phân khúc khách hàng""},{""text"":""Xây dựng dashboard cho bộ phận kinh doanh"",""evidence"":""Xây dựng dashboard cho bộ phận kinh doanh""}]",,,,,unreviewed
+JOB05,other_requirements,[],,,,,unreviewed
+CV06,technical_skills,"[{""text"":""SQL"",""evidence"":""SQL""},{""text"":""Python"",""evidence"":""Python""},{""text"":""Excel"",""evidence"":""Excel""},{""text"":""Power BI"",""evidence"":""Power BI""}]",,,,,unreviewed
+CV06,professional_roles,"[{""text"":""Data Analyst"",""evidence"":""Data Analyst""}]",,,,,unreviewed
+CV06,work_experience,"[{""text"":""Analyzed rainfall and temperature records"",""evidence"":""Analyzed rainfall and temperature records""},{""text"":""Built dashboards for air quality monitoring"",""evidence"":""Built dashboards for air quality monitoring""}]",,,,,unreviewed
+CV06,education,[],,,,,unreviewed
+CV06,certifications,[],,,,,unreviewed
+CV06,projects,[],,,,,unreviewed
+CV06,professional_summary,[],,,,,unreviewed
+JOB06,required_skills,"[{""text"":""SQL"",""evidence"":""SQL""},{""text"":""Python"",""evidence"":""Python""},{""text"":""Excel"",""evidence"":""Excel""},{""text"":""Power BI"",""evidence"":""Power BI""}]",,,,,unreviewed
+JOB06,preferred_skills,[],,,,,unreviewed
+JOB06,professional_roles,"[{""text"":""Data Analyst"",""evidence"":""Data Analyst""}]",,,,,unreviewed
+JOB06,experience_requirements,"[{""text"":""1–3 years of experience"",""evidence"":""1–3 years of experience""}]",,,,,unreviewed
+JOB06,education_certifications,"[{""text"":""Bachelor degree"",""evidence"":""Bachelor degree required""}]",,,,,unreviewed
+JOB06,responsibilities,"[{""text"":""Analyze weather and environmental observations"",""evidence"":""Analyze weather and environmental observations""},{""text"":""Report air quality trends and rainfall anomalies"",""evidence"":""Report air quality trends and rainfall anomalies""}]",,,,,unreviewed
+JOB06,other_requirements,[],,,,,unreviewed
+CV07,technical_skills,"[{""text"":""Python"",""evidence"":""Kỹ năng: Python""}]",,,,,unreviewed
+CV07,professional_roles,"[{""text"":""Machine Learning Engineer"",""evidence"":""Machine Learning Engineer""}]",,,,,unreviewed
+CV07,work_experience,"[{""text"":""Huan luyện mô hình phát hiện lỗi sản phẩm"",""evidence"":""Huan luyện mô hình phát hiện lỗi sản phẩm""},{""text"":""Đánh giá sai số trên tập kiểm thử"",""evidence"":""Đánh giá sai số trên tập kiểm thử""}]",,,,,unreviewed
+CV07,education,[],,,,,unreviewed
+CV07,certifications,[],,,,,unreviewed
+CV07,projects,"[{""text"":""Đánh giá sai số trên tập kiểm thử"",""evidence"":""Đánh giá sai số trên tập kiểm thử""}]",,,,,unreviewed
+CV07,professional_summary,[],,,,,unreviewed
+JOB07,required_skills,"[{""text"":""Python"",""evidence"":""Python""},{""text"":""PyTorch"",""evidence"":""PyTorch""},{""text"":""Pandas"",""evidence"":""Pandas""},{""text"":""Machine Learning"",""evidence"":""Machine Learning""}]",,,,,unreviewed
+JOB07,preferred_skills,[],,,,,unreviewed
+JOB07,professional_roles,"[{""text"":""Machine Learning Engineer"",""evidence"":""Machine Learning Engineer Yêu cầu""}]",,,,,unreviewed
+JOB07,experience_requirements,[],,,,,unreviewed
+JOB07,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học""}]",,,,,unreviewed
+JOB07,responsibilities,"[{""text"":""Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp"",""evidence"":""Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp""}]",,,,,unreviewed
+JOB07,other_requirements,[],,,,,unreviewed
+CV08,technical_skills,"[{""text"":""Python"",""evidence"":""Skills: Python""}]",,,,,unreviewed
+CV08,professional_roles,"[{""text"":""Data Engineer"",""evidence"":""Data Engineer Two years of professional experience.""}]",,,,,unreviewed
+CV08,work_experience,"[{""text"":""Built event ingestion pipelines"",""evidence"":""Built event ingestion pipelines""},{""text"":""Validated data quality and recovered failed daily loads"",""evidence"":""Validated data quality and recovered failed daily loads""}]",,,,,unreviewed
+CV08,education,[],,,,,unreviewed
+CV08,certifications,[],,,,,unreviewed
+CV08,projects,[],,,,,unreviewed
+CV08,professional_summary,"[{""text"":""Data Engineer"",""evidence"":""Data Engineer Two years of professional experience.""}]",,,,,unreviewed
+JOB08,required_skills,"[{""text"":""Python"",""evidence"":""Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL.""},{""text"":""SQL"",""evidence"":""Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL.""},{""text"":""Kafka"",""evidence"":""Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL.""},{""text"":""PostgreSQL"",""evidence"":""Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL.""}]",,,,,unreviewed
+JOB08,preferred_skills,[],,,,,unreviewed
+JOB08,professional_roles,"[{""text"":""Data Engineer"",""evidence"":""Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL.""}]",,,,,unreviewed
+JOB08,experience_requirements,[],,,,,unreviewed
+JOB08,education_certifications,[],,,,,unreviewed
+JOB08,responsibilities,"[{""text"":""Maintain streaming data pipelines"",""evidence"":""Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL. Maintain streaming data pipelines.""}]",,,,,unreviewed
+JOB08,other_requirements,[],,,,,unreviewed
+CV09,technical_skills,"[{""text"":""Docker"",""evidence"":""Kỹ nang: Docker""}]",,,,,unreviewed
+CV09,professional_roles,"[{""text"":""DevOps Engineer"",""evidence"":""DevOps Engineer Có 2 năm kinh nghiệm chuyên môn""}]",,,,,unreviewed
+CV09,work_experience,"[{""text"":""Triển khai ứng dụng bằng container"",""evidence"":""Triển khai ứng dụng bằng container""},{""text"":""Theo dõi sự cố và tự động hóa phát hành"",""evidence"":""Theo dõi sự cố và tự động hóa phát hành""}]",,,,,unreviewed
+CV09,education,[],,,,,unreviewed
+CV09,certifications,[],,,,,unreviewed
+CV09,projects,"[{""text"":""Triển khai ứng dụng bằng container"",""evidence"":""Triển khai ứng dụng bằng container""},{""text"":""Theo dõi sự cố và tự động hóa phát hành"",""evidence"":""Theo dõi sự cố và tự động hóa phát hành""}]",,,,,unreviewed
+CV09,professional_summary,[],,,,,unreviewed
+JOB09,required_skills,"[{""text"":""Docker"",""evidence"":""DevOps Engineer Yêu cầu: Docker""}]",,,,,unreviewed
+JOB09,preferred_skills,[],,,,,unreviewed
+JOB09,professional_roles,[],,,,,unreviewed
+JOB09,experience_requirements,[],,,,,unreviewed
+JOB09,education_certifications,[],,,,,unreviewed
+JOB09,responsibilities,[],,,,,unreviewed
+JOB09,other_requirements,[],,,,,unreviewed
+CV10,technical_skills,"[{""text"":""AWS"",""evidence"":""AWS""},{""text"":""Terraform"",""evidence"":""Terraform""},{""text"":""Linux"",""evidence"":""Linux""},{""text"":""Docker"",""evidence"":""Docker""}]",,,,,unreviewed
+CV10,professional_roles,"[{""text"":""Cloud Engineer"",""evidence"":""Cloud Engineer Two years of professional experience""}]",,,,,unreviewed
+CV10,work_experience,"[{""text"":""Provisioned cloud networks and compute instances"",""evidence"":""Provisioned cloud networks and compute instances""},{""text"":""Reviewed infrastructure cost and access controls"",""evidence"":""Reviewed infrastructure cost and access controls""}]",,,,,unreviewed
+CV10,education,[],,,,,unreviewed
+CV10,certifications,[],,,,,unreviewed
+CV10,projects,[],,,,,unreviewed
+CV10,professional_summary,[],,,,,unreviewed
+JOB10,required_skills,"[{""text"":""AWS"",""evidence"":""Cloud Engineer Required skills: AWS""},{""text"":""Terraform"",""evidence"":""Cloud Engineer Required skills: AWS, Terraform""},{""text"":""Linux"",""evidence"":""Cloud Engineer Required skills: AWS, Terraform, Linux""},{""text"":""Docker"",""evidence"":""Cloud Engineer Required skills: AWS, Terraform, Linux, Docker""}]",,,,,unreviewed
+JOB10,preferred_skills,[],,,,,unreviewed
+JOB10,professional_roles,"[{""text"":""Cloud Engineer"",""evidence"":""Cloud Engineer Required skills: AWS, Terraform, Linux, Docker""}]",,,,,unreviewed
+JOB10,experience_requirements,[],,,,,unreviewed
+JOB10,education_certifications,[],,,,,unreviewed
+JOB10,responsibilities,"[{""text"":""Design AWS infrastructure with Terraform"",""evidence"":""Design AWS infrastructure with Terraform""},{""text"":""Manage network security and cloud cost"",""evidence"":""Manage network security and cloud cost""}]",,,,,unreviewed
+JOB10,other_requirements,[],,,,,unreviewed
+CV11,technical_skills,"[{""text"":""Jira"",""evidence"":""Jira""},{""text"":""Postman"",""evidence"":""Postman""}]",,,,,unreviewed
+CV11,professional_roles,"[{""text"":""Manual QA"",""evidence"":""Manual QA Có 2 năm kinh nghiệm chuyên môn""}]",,,,,unreviewed
+CV11,work_experience,"[{""text"":""Báo cáo và xác nhận lỗi phần mềm"",""evidence"":""Báo cáo và xác nhận lỗi phần mềm""}]",,,,,unreviewed
+CV11,education,[],,,,,unreviewed
+CV11,certifications,[],,,,,unreviewed
+CV11,projects,"[{""text"":""Báo cáo và xác nhận lỗi phần mềm"",""evidence"":""Báo cáo và xác nhận lỗi phần mềm""}]",,,,,unreviewed
+CV11,professional_summary,"[{""text"":""Báo cáo và xác nhận lỗi phần mềm"",""evidence"":""Báo cáo và xác nhận lỗi phần mềm""}]",,,,,unreviewed
+JOB11,required_skills,"[{""text"":""Manual QA"",""evidence"":""Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.""},{""text"":""Testing"",""evidence"":""Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.""},{""text"":""Jira"",""evidence"":""Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.""},{""text"":""Postman"",""evidence"":""Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.""}]",,,,,unreviewed
+JOB11,preferred_skills,[],,,,,unreviewed
+JOB11,professional_roles,[],,,,,unreviewed
+JOB11,experience_requirements,[],,,,,unreviewed
+JOB11,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học.""}]",,,,,unreviewed
+JOB11,responsibilities,"[{""text"":""Kiểm thử chức năng ứng dụng bán hàng"",""evidence"":""Kiểm thử chức năng ứng dụng bán hàng.""},{""text"":""Quản lý lỗi và kiểm tra API bằng Postman"",""evidence"":""Quản lý lỗi và kiểm tra API bằng Postman.""}]",,,,,unreviewed
+JOB11,other_requirements,[],,,,,unreviewed
+CV12,technical_skills,[],,,,,unreviewed
+CV12,professional_roles,"[{""text"":""Automation QA"",""evidence"":""Automation QA Two years of professional experience.""}]",,,,,unreviewed
+CV12,work_experience,"[{""text"":""Automated browser regression tests"",""evidence"":""Automated browser regression tests.""},{""text"":""Investigated flaky tests"",""evidence"":""Investigated flaky tests and published Cl test reports.""}]",,,,,unreviewed
+CV12,education,[],,,,,unreviewed
+CV12,certifications,[],,,,,unreviewed
+CV12,projects,"[{""text"":""Cl test reports"",""evidence"":""Investigated flaky tests and published Cl test reports.""}]",,,,,unreviewed
+CV12,professional_summary,"[{""text"":""Automation QA"",""evidence"":""Automation QA Two years of professional experience.""}]",,,,,unreviewed
+JOB12,required_skills,"[{""text"":""Automation Testing"",""evidence"":""Automation QA Required skills: Automation Testing""}]",,,,,unreviewed
+JOB12,preferred_skills,[],,,,,unreviewed
+JOB12,professional_roles,"[{""text"":""Automation QA"",""evidence"":""Automation QA Required skills: Automation Testing""}]",,,,,unreviewed
+JOB12,experience_requirements,[],,,,,unreviewed
+JOB12,education_certifications,[],,,,,unreviewed
+JOB12,responsibilities,[],,,,,unreviewed
+JOB12,other_requirements,[],,,,,unreviewed
+CV13,technical_skills,"[{""text"":""Kotlin"",""evidence"":""Kotlin""},{""text"":""Android"",""evidence"":""Android""},{""text"":""Firebase"",""evidence"":""Firebase""},{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+CV13,professional_roles,"[{""text"":""Android Developer"",""evidence"":""Android Developer""}]",,,,,unreviewed
+CV13,work_experience,"[{""text"":""Phát triển màn hình đặt vé trên Android"",""evidence"":""Phát triển màn hình đặt vé trên Android""},{""text"":""Đồng bộ thông báo và dữ liệu người dùng"",""evidence"":""Đồng bộ thông báo và dữ liệu người dùng""}]",,,,,unreviewed
+CV13,education,[],,,,,unreviewed
+CV13,certifications,[],,,,,unreviewed
+CV13,projects,"[{""text"":""Phát triển màn hình đặt vé trên Android"",""evidence"":""Phát triển màn hình đặt vé trên Android""},{""text"":""Đồng bộ thông báo và dữ liệu người dùng"",""evidence"":""Đồng bộ thông báo và dữ liệu người dùng""}]",,,,,unreviewed
+CV13,professional_summary,[],,,,,unreviewed
+JOB13,required_skills,"[{""text"":""Kotlin"",""evidence"":""Kotlin""},{""text"":""Android"",""evidence"":""Android""},{""text"":""Firebase"",""evidence"":""Firebase""},{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+JOB13,preferred_skills,"[{""text"":""Tích hợp thông báo Firebase"",""evidence"":""Tích hợp thông báo Firebase""}]",,,,,unreviewed
+JOB13,professional_roles,"[{""text"":""Android Developer"",""evidence"":""Android Developer""}]",,,,,unreviewed
+JOB13,experience_requirements,[],,,,,unreviewed
+JOB13,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học""}]",,,,,unreviewed
+JOB13,responsibilities,"[{""text"":""Xây dựng ứng dụng đặt vé Android bằng Kotlin"",""evidence"":""Xây dựng ứng dụng đặt vé Android bằng Kotlin""},{""text"":""Tích hợp thông báo Firebase"",""evidence"":""Tích hợp thông báo Firebase""}]",,,,,unreviewed
+JOB13,other_requirements,[],,,,,unreviewed
+CV14,technical_skills,"[{""text"":""Flutter"",""evidence"":""Flutter""},{""text"":""Dart"",""evidence"":""Dart""},{""text"":""Firebase"",""evidence"":""Firebase""},{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+CV14,professional_roles,"[{""text"":""Flutter Developer"",""evidence"":""Flutter Developer""}]",,,,,unreviewed
+CV14,work_experience,"[{""text"":""Built cross-platform delivery tracking screens"",""evidence"":""Built cross-platform delivery tracking screens""},{""text"":""Tested offline synchronization"",""evidence"":""Tested offline synchronization""}]",,,,,unreviewed
+CV14,education,[],,,,,unreviewed
+CV14,certifications,[],,,,,unreviewed
+CV14,projects,[],,,,,unreviewed
+CV14,professional_summary,"[{""text"":""Flutter Developer"",""evidence"":""Flutter Developer""}]",,,,,unreviewed
+JOB14,required_skills,"[{""text"":""Flutter"",""evidence"":""Flutter Developer Required skills: Flutter, Dart, Firebase, Git.""},{""text"":""Dart"",""evidence"":""Flutter Developer Required skills: Flutter, Dart, Firebase, Git.""},{""text"":""Firebase"",""evidence"":""Flutter Developer Required skills: Flutter, Dart, Firebase, Git.""},{""text"":""Git"",""evidence"":""Flutter Developer Required skills: Flutter, Dart, Firebase, Git.""}]",,,,,unreviewed
+JOB14,preferred_skills,[],,,,,unreviewed
+JOB14,professional_roles,"[{""text"":""Flutter Developer"",""evidence"":""Flutter Developer Required skills: Flutter, Dart, Firebase, Git.""}]",,,,,unreviewed
+JOB14,experience_requirements,"[{""text"":""1–3 years of experience"",""evidence"":""Require 1–3 years of experience.""}]",,,,,unreviewed
+JOB14,education_certifications,"[{""text"":""Bachelor degree required"",""evidence"":""Bachelor degree required.""}]",,,,,unreviewed
+JOB14,responsibilities,"[{""text"":""Develop Flutter applications for delivery operations"",""evidence"":""Develop Flutter applications for delivery operations.""},{""text"":""Support offline data synchronization"",""evidence"":""Support offline data synchronization.""}]",,,,,unreviewed
+JOB14,other_requirements,[],,,,,unreviewed
+CV15,technical_skills,"[{""text"":""Unity"",""evidence"":""Unity""},{""text"":""C#"",""evidence"":""C#""},{""text"":""Firebase"",""evidence"":""Firebase""},{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+CV15,professional_roles,"[{""text"":""Unity Game Developer"",""evidence"":""Unity Game Developer""}]",,,,,unreviewed
+CV15,work_experience,"[{""text"":""Phát triển điều khiển nhân vật và hệ thống nhiệm vụ"",""evidence"":""Phát triển điều khiển nhân vật và hệ thống nhiệm vụ""},{""text"":""Tối ưu tốc độ khung hình"",""evidence"":""Tối ưu tốc độ khung hình""}]",,,,,unreviewed
+CV15,education,[],,,,,unreviewed
+CV15,certifications,[],,,,,unreviewed
+CV15,projects,"[{""text"":""Phát triển điều khiển nhân vật và hệ thống nhiệm vụ"",""evidence"":""Phát triển điều khiển nhân vật và hệ thống nhiệm vụ""},{""text"":""Tối ưu tốc độ khung hình"",""evidence"":""Tối ưu tốc độ khung hình""}]",,,,,unreviewed
+CV15,professional_summary,"[{""text"":""Unity Game Developer"",""evidence"":""Unity Game Developer""}]",,,,,unreviewed
+JOB15,required_skills,"[{""text"":""Unity"",""evidence"":""Unity Game Developer""},{""text"":""C#"",""evidence"":""C#""},{""text"":""Firebase"",""evidence"":""Firebase""}]",,,,,unreviewed
+JOB15,preferred_skills,"[{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+JOB15,professional_roles,"[{""text"":""Unity Game Developer"",""evidence"":""Unity Game Developer""}]",,,,,unreviewed
+JOB15,experience_requirements,[],,,,,unreviewed
+JOB15,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học""}]",,,,,unreviewed
+JOB15,responsibilities,"[{""text"":""Xây dựng gameplay Unity bằng C#"",""evidence"":""Xây dựng gameplay Unity bằng C#""},{""text"":""Tối ưu trò chơi di động"",""evidence"":""Tối ưu trò chơi di động""}]",,,,,unreviewed
+JOB15,other_requirements,[],,,,,unreviewed
+CV16,technical_skills,"[{""text"":""Unreal Engine"",""evidence"":""Unreal Engine""},{""text"":""C++"",""evidence"":""C++""},{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+CV16,professional_roles,"[{""text"":""Unreal Game Developer"",""evidence"":""Unreal Game Developer""}]",,,,,unreviewed
+CV16,work_experience,"[{""text"":""Implemented multiplayer combat and animation systems"",""evidence"":""Implemented multiplayer combat and animation systems""},{""text"":""Profiled rendering performance"",""evidence"":""Profiled rendering performance""}]",,,,,unreviewed
+CV16,education,[],,,,,unreviewed
+CV16,certifications,[],,,,,unreviewed
+CV16,projects,[],,,,,unreviewed
+CV16,professional_summary,"[{""text"":""Unreal Game Developer"",""evidence"":""Unreal Game Developer""}]",,,,,unreviewed
+JOB16,required_skills,"[{""text"":""C++"",""evidence"":""Develop Unreal gameplay in C++""}]",,,,,unreviewed
+JOB16,preferred_skills,"[{""text"":""Git"",""evidence"":""Git""}]",,,,,unreviewed
+JOB16,professional_roles,"[{""text"":""Unreal Game Developer"",""evidence"":""Unreal Game Developer""}]",,,,,unreviewed
+JOB16,experience_requirements,"[{""text"":""1–3 years of experience"",""evidence"":""Require 1–3 years of experience""}]",,,,,unreviewed
+JOB16,education_certifications,"[{""text"":""Bachelor degree"",""evidence"":""Bachelor degree required""}]",,,,,unreviewed
+JOB16,responsibilities,"[{""text"":""Develop Unreal gameplay in C++"",""evidence"":""Develop Unreal gameplay in C++""},{""text"":""Optimize multiplayer combat and rendering"",""evidence"":""Optimize multiplayer combat and rendering""}]",,,,,unreviewed
+JOB16,other_requirements,[],,,,,unreviewed
+CV17,technical_skills,"[{""text"":""Figma"",""evidence"":""Figma""},{""text"":""Ul Design"",""evidence"":""Ul Design""}]",,,,,unreviewed
+CV17,professional_roles,"[{""text"":""UI Designer"",""evidence"":""UI Designer""}]",,,,,unreviewed
+CV17,work_experience,"[{""text"":""Thiết kế man hình đăng ký và thanh toán"",""evidence"":""Thiết kế man hình đăng ký và thanh toán""},{""text"":""Xây dựng thư viện giao diện nhất quán"",""evidence"":""Xây dựng thư viện giao diện nhất quán""}]",,,,,unreviewed
+CV17,education,[],,,,,unreviewed
+CV17,certifications,[],,,,,unreviewed
+CV17,projects,"[{""text"":""Thiết kế man hình đăng ký và thanh toán"",""evidence"":""Thiết kế man hình đăng ký và thanh toán""},{""text"":""Xây dựng thư viện giao diện nhất quán"",""evidence"":""Xây dựng thư viện giao diện nhất quán""}]",,,,,unreviewed
+CV17,professional_summary,[],,,,,unreviewed
+JOB17,required_skills,"[{""text"":""Figma"",""evidence"":""Thiết kế giao diện ứng dụng bằng Figma.""}]",,,,,unreviewed
+JOB17,preferred_skills,"[{""text"":""Bàn giao hệ thống giao diện cho nhóm phát triển"",""evidence"":""Bàn giao hệ thống giao diện cho nhóm phát triển.""}]",,,,,unreviewed
+JOB17,professional_roles,"[{""text"":""UI Designer"",""evidence"":""UI Designer Yêu cầu: Figma, UI Design.""}]",,,,,unreviewed
+JOB17,experience_requirements,"[{""text"":""1–3 năm kinh nghiệm"",""evidence"":""Yêu cầu 1–3 năm kinh nghiệm.""}]",,,,,unreviewed
+JOB17,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học.""}]",,,,,unreviewed
+JOB17,responsibilities,"[{""text"":""Thiết kế giao diện ứng dụng bằng Figma"",""evidence"":""Thiết kế giao diện ứng dụng bằng Figma.""},{""text"":""Bàn giao hệ thống giao diện cho nhóm phát triển"",""evidence"":""Bàn giao hệ thống giao diện cho nhóm phát triển.""}]",,,,,unreviewed
+JOB17,other_requirements,[],,,,,unreviewed
+CV18,technical_skills,"[{""text"":""Figma"",""evidence"":""Skills: Figma, UX Research""}]",,,,,unreviewed
+CV18,professional_roles,"[{""text"":""UX Researcher"",""evidence"":""UX Researcher Two years of professional experience""}]",,,,,unreviewed
+CV18,work_experience,"[{""text"":""Interviewed product users and tested onboarding prototypes"",""evidence"":""Interviewed product users and tested onboarding prototypes""},{""text"":""Summarized usability findings"",""evidence"":""Summarized usability findings""}]",,,,,unreviewed
+CV18,education,[],,,,,unreviewed
+CV18,certifications,[],,,,,unreviewed
+CV18,projects,[],,,,,unreviewed
+CV18,professional_summary,[],,,,,unreviewed
+JOB18,required_skills,[],,,,,unreviewed
+JOB18,preferred_skills,[],,,,,unreviewed
+JOB18,professional_roles,"[{""text"":""UX Researcher"",""evidence"":""UX Researcher Required skills: Figma, UX Research. Conduct user research and usability studies. Translate evidence into prototype improvements.""}]",,,,,unreviewed
+JOB18,experience_requirements,"[{""text"":""1–3 years of experience"",""evidence"":""Require 1–3 years of experience.""}]",,,,,unreviewed
+JOB18,education_certifications,"[{""text"":""Bachelor degree"",""evidence"":""Bachelor degree required.""}]",,,,,unreviewed
+JOB18,responsibilities,"[{""text"":""Conduct user research and usability studies"",""evidence"":""Conduct user research and usability studies. Translate evidence into prototype improvements.""}]",,,,,unreviewed
+JOB18,other_requirements,[],,,,,unreviewed
+CV19,technical_skills,"[{""text"":""Linux"",""evidence"":""Linux Administrator""}]",,,,,unreviewed
+CV19,professional_roles,"[{""text"":""Linux Administrator"",""evidence"":""Linux Administrator""}]",,,,,unreviewed
+CV19,work_experience,"[{""text"":""Cấu hình máy chủ"",""evidence"":""Cấu hình máy chủ và sao lưu dữ liệu""},{""text"":""Phân tích nhật ký để xử lý sự có"",""evidence"":""Phân tích nhật ký để xử lý sự có""}]",,,,,unreviewed
+CV19,education,[],,,,,unreviewed
+CV19,certifications,[],,,,,unreviewed
+CV19,projects,"[{""text"":""Cấu hình máy chủ và sao lưu dữ liệu"",""evidence"":""Cấu hình máy chủ và sao lưu dữ liệu""},{""text"":""Phân tích nhật ký để xử lý sự có"",""evidence"":""Phân tích nhật ký để xử lý sự có""}]",,,,,unreviewed
+CV19,professional_summary,"[{""text"":""Linux Administrator"",""evidence"":""Linux Administrator""}]",,,,,unreviewed
+JOB19,required_skills,"[{""text"":""Linux"",""evidence"":""Linux Administrator""},{""text"":""Bash"",""evidence"":""Kiểm tra sao lưu và tự động hóa quản trị bằng Bash""},{""text"":""Nginx"",""evidence"":""Vận hành Linux và Nginx""}]",,,,,unreviewed
+JOB19,preferred_skills,[],,,,,unreviewed
+JOB19,professional_roles,"[{""text"":""Linux Administrator"",""evidence"":""Linux Administrator Yêu cầu: Linux, Bash, Nginx.""}]",,,,,unreviewed
+JOB19,experience_requirements,"[{""text"":""1–3 năm kinh nghiệm"",""evidence"":""Yêu cầu 1–3 năm kinh nghiệm.""}]",,,,,unreviewed
+JOB19,education_certifications,"[{""text"":""Tốt nghiệp đại học"",""evidence"":""Tốt nghiệp đại học.""}]",,,,,unreviewed
+JOB19,responsibilities,"[{""text"":""Vận hành Linux và Nginx"",""evidence"":""Vận hành Linux và Nginx.""},{""text"":""Kiểm tra sao lưu và tự động hóa quản trị bằng Bash"",""evidence"":""Kiểm tra sao lưu và tự động hóa quản trị bằng Bash""}]",,,,,unreviewed
+JOB19,other_requirements,[],,,,,unreviewed
+CV20,technical_skills,"[{""text"":""MySQL"",""evidence"":""MySQL""},{""text"":""PostgreSQL"",""evidence"":""PostgreSQL""},{""text"":""SQL"",""evidence"":""SQL""},{""text"":""Linux"",""evidence"":""Linux""}]",,,,,unreviewed
+CV20,professional_roles,"[{""text"":""Database Administrator"",""evidence"":""Database Administrator""}]",,,,,unreviewed
+CV20,work_experience,"[{""text"":""Maintained database backups and replication"",""evidence"":""Maintained database backups and replication""},{""text"":""Diagnosed slow queries and recovery failures"",""evidence"":""Diagnosed slow queries and recovery failures""}]",,,,,unreviewed
+CV20,education,[],,,,,unreviewed
+CV20,certifications,[],,,,,unreviewed
+CV20,projects,[],,,,,unreviewed
+CV20,professional_summary,"[{""text"":""Maintained database backups and replication"",""evidence"":""Maintained database backups and replication""},{""text"":""Diagnosed slow queries and recovery failures"",""evidence"":""Diagnosed slow queries and recovery failures""}]",,,,,unreviewed
+JOB20,required_skills,"[{""text"":""MySQL"",""evidence"":""Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux.""},{""text"":""PostgreSQL"",""evidence"":""Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux.""},{""text"":""SQL"",""evidence"":""Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux.""},{""text"":""Linux"",""evidence"":""Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux.""}]",,,,,unreviewed
+JOB20,preferred_skills,[],,,,,unreviewed
+JOB20,professional_roles,"[{""text"":""Database Administrator"",""evidence"":""Database Administrator Required skills: MySQL, PostgreSQL, SQL, Linux. Administer relational databases. Improve query performance and validate disaster recovery.""}]",,,,,unreviewed
+JOB20,experience_requirements,"[{""text"":""1–3 years of experience"",""evidence"":""Require 1–3 years of experience.""}]",,,,,unreviewed
+JOB20,education_certifications,[],,,,,unreviewed
+JOB20,responsibilities,"[{""text"":""Administer relational databases"",""evidence"":""Administer relational databases.""},{""text"":""Improve query performance"",""evidence"":""Improve query performance and validate disaster recovery.""}]",,,,,unreviewed
+JOB20,other_requirements,[],,,,,unreviewed

@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "React",
+            "evidence": "React"
+        },
+        {
+            "text": "TypeScript",
+            "evidence": "TypeScript"
+        },
+        {
+            "text": "CSS",
+            "evidence": "CSS"
+        },
+        {
+            "text": "HTML",
+            "evidence": "HTML"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [],
+    "experience_requirements": [],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Phát triển dashboard khách hàng bằng React",
+            "evidence": "Phát triển dashboard khách hàng bằng React"
+        },
+        {
+            "text": "Bảo đảm giao diện responsive",
+            "evidence": "Bảo đảm giao diện responsive"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 3,
+    "structured_requirements": {
+        "position": "Frontend React",
+        "specialization": "Frontend React",
+        "level": "Junior"
+    }
+}

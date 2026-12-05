@@ -1,0 +1,4 @@
+Cloud Engineer
+Required skills: AWS, Terraform, Linux, Docker.
+Design AWS infrastructure with Terraform. Manage network security and cloud cost.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.

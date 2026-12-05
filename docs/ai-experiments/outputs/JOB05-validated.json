@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "SQL",
+            "evidence": "SQL"
+        },
+        {
+            "text": "Python",
+            "evidence": "Python"
+        },
+        {
+            "text": "Excel",
+            "evidence": "Excel"
+        },
+        {
+            "text": "Power BI",
+            "evidence": "Power BI"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Data Analyst",
+            "evidence": "Data Analyst"
+        }
+    ],
+    "experience_requirements": [],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Phân tích doanh thu bán hàng và phân khúc khách hàng",
+            "evidence": "Phân tích doanh thu bán hàng và phân khúc khách hàng"
+        },
+        {
+            "text": "Xây dựng dashboard cho bộ phận kinh doanh",
+            "evidence": "Xây dựng dashboard cho bộ phận kinh doanh"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 4,
+    "structured_requirements": {
+        "position": "Data Analyst Business",
+        "specialization": "Data Analyst Business",
+        "level": "Junior"
+    }
+}

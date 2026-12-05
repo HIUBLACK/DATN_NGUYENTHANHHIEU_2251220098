@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Vue.js",
+            "evidence": "Vue.js"
+        },
+        {
+            "text": "JavaScript",
+            "evidence": "JavaScript"
+        },
+        {
+            "text": "CSS",
+            "evidence": "CSS"
+        },
+        {
+            "text": "HTML",
+            "evidence": "HTML"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [],
+    "experience_requirements": [
+        {
+            "text": "1–3 years of experience",
+            "evidence": "1–3 years of experience"
+        }
+    ],
+    "education_certifications": [
+        {
+            "text": "Bachelor degree",
+            "evidence": "Bachelor degree required"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Develop warehouse user interfaces",
+            "evidence": "Develop warehouse user interfaces"
+        },
+        {
+            "text": "Create accessible reusable Vue components",
+            "evidence": "Create accessible reusable Vue components"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 1,
+    "structured_requirements": {
+        "position": "Frontend Vue",
+        "specialization": "Frontend Vue",
+        "level": "Junior"
+    }
+}

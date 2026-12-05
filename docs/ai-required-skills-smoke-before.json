@@ -1,0 +1,174 @@
+{
+    "measured_at": "2026-12-04T18:09:08+00:00",
+    "model": "qwen3:1.7b",
+    "results": [
+        {
+            "sample": "required_vi",
+            "seconds": 9.298,
+            "state": "insufficient",
+            "skills": [
+                "PHP",
+                "MySQL"
+            ],
+            "resolution": {
+                "version": "required-1",
+                "state": "insufficient",
+                "unmapped_claims": [],
+                "omitted_skill_ids": [
+                    101
+                ],
+                "excluded_skill_ids": [
+                    105
+                ],
+                "conflicting_skill_ids": []
+            },
+            "analysis": {
+                "schema_version": 1,
+                "extraction_version": "coverage-1",
+                "required_skills": [
+                    {
+                        "text": "Thành thạo PHP",
+                        "evidence": "Thành thạo PHP"
+                    },
+                    {
+                        "text": "Biết sử dụng MySQL",
+                        "evidence": "Biết sử dụng MySQL"
+                    },
+                    {
+                        "text": "Docker là lợi thế",
+                        "evidence": "Docker là lợi thế"
+                    }
+                ],
+                "preferred_skills": [],
+                "professional_roles": [],
+                "experience_requirements": [],
+                "education_certifications": [
+                    {
+                        "text": "Thành thạo PHP",
+                        "evidence": "Thành thạo PHP"
+                    },
+                    {
+                        "text": "Biết sử dụng MySQL",
+                        "evidence": "Biết sử dụng MySQL"
+                    }
+                ],
+                "responsibilities": [],
+                "other_requirements": [],
+                "rejected_claim_count": 9
+            }
+        },
+        {
+            "sample": "required_en",
+            "seconds": 5.44,
+            "state": "insufficient",
+            "skills": [
+                "React"
+            ],
+            "resolution": {
+                "version": "required-1",
+                "state": "insufficient",
+                "unmapped_claims": [],
+                "omitted_skill_ids": [
+                    107
+                ],
+                "excluded_skill_ids": [
+                    105
+                ],
+                "conflicting_skill_ids": []
+            },
+            "analysis": {
+                "schema_version": 1,
+                "extraction_version": "coverage-1",
+                "required_skills": [
+                    {
+                        "text": "ReactJS",
+                        "evidence": "Must know ReactJS"
+                    }
+                ],
+                "preferred_skills": [
+                    {
+                        "text": "Docker",
+                        "evidence": "Docker is nice to have, not required"
+                    }
+                ],
+                "professional_roles": [],
+                "experience_requirements": [],
+                "education_certifications": [],
+                "responsibilities": [],
+                "other_requirements": [],
+                "rejected_claim_count": 8
+            }
+        },
+        {
+            "sample": "optional_only",
+            "seconds": 4.357,
+            "state": "insufficient",
+            "skills": [],
+            "resolution": {
+                "version": "required-1",
+                "state": "insufficient",
+                "unmapped_claims": [],
+                "omitted_skill_ids": [],
+                "excluded_skill_ids": [
+                    105
+                ],
+                "conflicting_skill_ids": []
+            },
+            "analysis": {
+                "schema_version": 1,
+                "extraction_version": "coverage-1",
+                "required_skills": [],
+                "preferred_skills": [
+                    {
+                        "text": "Docker",
+                        "evidence": "Docker là lợi thế, không bắt buộc."
+                    }
+                ],
+                "professional_roles": [],
+                "experience_requirements": [],
+                "education_certifications": [],
+                "responsibilities": [],
+                "other_requirements": [],
+                "rejected_claim_count": 4
+            }
+        },
+        {
+            "sample": "outside_catalog",
+            "seconds": 3.993,
+            "state": "insufficient",
+            "skills": [],
+            "resolution": {
+                "version": "required-1",
+                "state": "insufficient",
+                "unmapped_claims": [
+                    "thành thạo UnknownToolXYZ"
+                ],
+                "omitted_skill_ids": [],
+                "excluded_skill_ids": [],
+                "conflicting_skill_ids": []
+            },
+            "analysis": {
+                "schema_version": 1,
+                "extraction_version": "coverage-1",
+                "required_skills": [
+                    {
+                        "text": "thành thạo UnknownToolXYZ",
+                        "evidence": "Bắt buộc thành thạo UnknownToolXYZ"
+                    }
+                ],
+                "preferred_skills": [],
+                "professional_roles": [],
+                "experience_requirements": [],
+                "education_certifications": [],
+                "responsibilities": [
+                    {
+                        "text": "thành thạo UnknownToolXYZ",
+                        "evidence": "Bắt buộc thành thạo UnknownToolXYZ"
+                    }
+                ],
+                "other_requirements": [],
+                "rejected_claim_count": 2
+            }
+        }
+    ]
+}

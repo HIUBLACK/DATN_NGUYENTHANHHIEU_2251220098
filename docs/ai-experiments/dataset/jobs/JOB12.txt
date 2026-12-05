@@ -1,0 +1,4 @@
+Automation QA
+Required skills: Automation Testing, Selenium, Java, CI/CD.
+Build Selenium regression suites. Integrate automated checks into release pipelines.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.

@@ -1,0 +1,49 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Python",
+            "evidence": "Python"
+        },
+        {
+            "text": "PyTorch",
+            "evidence": "PyTorch"
+        },
+        {
+            "text": "Pandas",
+            "evidence": "Pandas"
+        },
+        {
+            "text": "Machine Learning",
+            "evidence": "Machine Learning"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Machine Learning Engineer",
+            "evidence": "Machine Learning Engineer Yêu cầu"
+        }
+    ],
+    "experience_requirements": [],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp",
+            "evidence": "Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 3,
+    "structured_requirements": {
+        "position": "Machine Learning Engineer",
+        "specialization": "Machine Learning Engineer",
+        "level": "Junior"
+    }
+}

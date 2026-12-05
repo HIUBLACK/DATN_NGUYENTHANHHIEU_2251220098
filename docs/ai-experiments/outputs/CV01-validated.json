@@ -1,0 +1,39 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "PHP",
+            "evidence": "Kỹ nang: PHP"
+        },
+        {
+            "text": "Laravel",
+            "evidence": "Kỹ nang: PHP, Laravel"
+        },
+        {
+            "text": "MySQL",
+            "evidence": "Kỹ nang: PHP, Laravel, MySQL"
+        },
+        {
+            "text": "Git",
+            "evidence": "Kỹ nang: PHP, Laravel, MySQL, Git"
+        }
+    ],
+    "professional_roles": [],
+    "work_experience": [
+        {
+            "text": "Tối ưu truy vấn cơ sở dữ liệu",
+            "evidence": "Tối ưu truy vấn cơ sở dữ liệu"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Tối ưu truy vấn cơ sở dữ liệu",
+            "evidence": "Tối ưu truy vấn cơ sở dữ liệu"
+        }
+    ],
+    "professional_summary": [],
+    "rejected_claim_count": 3
+}

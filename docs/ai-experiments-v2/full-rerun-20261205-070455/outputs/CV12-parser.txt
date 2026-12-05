@@ -1,0 +1,19 @@
+Nguyễn Khánh Linh
+Sinh viên Công nghệ thông tin
+cv12@example.com  |  Đà Nẵng, Việt Nam
+TÓM TẮT CHUYÊN MÔN
+Sinh viên năm cuối, đang tìm vị trí thực tập. Chưa từng làm việc toàn thời gian hoặc phụ trách hệ
+thống production.
+KỸ NĂNG CHUYÊN MÔN
+HTML, CSS, JavaScript, Git
+KINH NGHIỆM LÀM VIỆC
+Chưa có kinh nghiệm làm việc chính thức.
+Trong môn học đã đọc tài liệu về PHP, Laravel, MySQL, React, Python, SQL và Docker nhưng chưa
+triển khai các công nghệ này trong dự án thực tế.
+DỰ ÁN
+Website giới thiệu câu lạc bộ: xây dựng trang tĩnh bằng HTML, CSS và JavaScript; sử dụng Git để lưu
+mã nguồn.
+Bài tập nhóm: trình bày khái niệm API và quy trình phát triển phần mềm.
+HỌC VẤN
+Sinh viên Công nghệ thông tin, 2022–2026
+CV giả lập — chỉ phục vụ kiểm thử	CV12

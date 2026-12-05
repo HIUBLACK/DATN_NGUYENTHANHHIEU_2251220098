@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:05:49.809784Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"Flutter\", \"evidence\": \"Sử dụng Flutter.\"},\n    {\"text\": \"Dart\", \"evidence\": \"Sử dụng Dart.\"},\n    {\"text\": \"Git\", \"evidence\": \"Sử dụng Git.\"},\n    {\"text\": \"Firebase\", \"evidence\": \"Ưu tiên biết Firebase.\"},\n    {\"text\": \"REST API\", \"evidence\": \"tích hợp REST API.\"},\n    {\"text\": \"vòng đời widget\", \"evidence\": \"Hiểu vòng đời widget.\"},\n    {\"text\": \"bất đồng bộ\", \"evidence\": \"Hiểu bất đồng bộ.\"},\n    {\"text\": \"tích hợp API\", \"evidence\": \"tích hợp API.\"},\n    {\"text\": \"thông báo\", \"evidence\": \"Xử lý thông báo.\"},\n    {\"text\": \"lưu dữ liệu cục bộ\", \"evidence\": \"lưu dữ liệu cục bộ.\"},\n    {\"text\": \"kiểm thử trên thiết bị\", \"evidence\": \"kiểm thử trên thiết bị.\"},\n    {\"text\": \"Android\", \"evidence\": \"Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS.\"}\n], \"professional_roles\": [{\"text\": \"Lập trình viên Mobile\", \"evidence\": \"Lập trình viên Mobile\"}, {\"text\": \"Mobile Developer\", \"evidence\": \"Mobile Developer\"}], \"experience_requirements\": [{\"text\": \"1 năm kinh nghiệm Flutter\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm Flutter.\"}], \"education_certifications\": [], \"responsibilities\": [{\"text\": \"Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS.\", \"evidence\": \"Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS.\"}, {\"text\": \"Xây dựng màn hình, điều hướng, quản lý trạng thái và tích hợp API.\", \"evidence\": \"Xây dựng màn hình, điều hướng, quản lý trạng thái và tích hợp API.\"}, {\"text\": \"Xử lý thông báo, lưu dữ liệu cục bộ và kiểm thử trên thiết bị.\", \"evidence\": \"Xử lý thông báo, lưu dữ liệu cục bộ và kiểm thử trên thiết bị.\"}], \"other_requirements\": [{\"text\": \"Android\", \"evidence\": \"Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS.\"}, {\"text\": \"iOS\", \"evidence\": \"Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS.\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7890307900,
+    "load_duration": 2612671000,
+    "prompt_eval_count": 642,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 264779000,
+    "eval_count": 534,
+    "eval_duration": 5002170000
+}

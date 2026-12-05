@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T04:46:29.0253106Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"HTML\", \"evidence\": \"HTML\"}, {\"text\": \"CSS\", \"evidence\": \"CSS\"}, {\"text\": \"JavaScript\", \"evidence\": \"JavaScript\"}, {\"text\": \"React\", \"evidence\": \"React\"}, {\"text\": \"TypeScript\", \"evidence\": \"TypeScript\"}, {\"text\": \"Git\", \"evidence\": \"Git\"}], \"professional_roles\": [{\"text\": \"Frontend Developer\", \"evidence\": \"Frontend Developer\"}, {\"text\": \"Developer\", \"evidence\": \"Developer\"}], \"work_experience\": [{\"text\": \"Built responsive product dashboards using HTML, CSS, JavaScript and React.\", \"evidence\": \"Built responsive product dashboards using HTML, CSS, JavaScript and React.\"}, {\"text\": \"Integrated REST endpoints, implemented forms, validation, loading and error states.\", \"evidence\": \"Integrated REST endpoints, implemented forms, validation, loading and error states.\"}, {\"text\": \"Used TypeScript for component types and Git for branch-based collaboration.\", \"evidence\": \"Used TypeScript for component types and Git for branch-based collaboration.\"}, {\"text\": \"Developed reusable components, filters, accessible form controls and responsive layouts.\", \"evidence\": \"Developed reusable components, filters, accessible form controls and responsive layouts.\"}], \"education\": [{\"text\": \"Bachelor of Software Engineering\", \"evidence\": \"Bachelor of Software Engineering, 2019–2023\"}], \"certifications\": [], \"projects\": [{\"text\": \"Inventory dashboard: reusable components, filters, accessible form controls and responsive layouts.\", \"evidence\": \"Inventory dashboard: reusable components, filters, accessible form controls and responsive layouts.\"}], \"professional_summary\": [{\"text\": \"Frontend developer with two years of experience building responsive web interfaces and integrating backend services.\", \"evidence\": \"Frontend developer with two years of experience building responsive web interfaces and integrating backend services.\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6477795800,
+    "load_duration": 2206997300,
+    "prompt_eval_count": 386,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 198048000,
+    "eval_count": 404,
+    "eval_duration": 4058453000
+}

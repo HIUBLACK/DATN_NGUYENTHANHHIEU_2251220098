@@ -26,7 +26,8 @@ return [
     ],
     // Công thức đã chốt; thay trọng số cần phê duyệt và phiên bản công thức mới.
     'matching' => [
-        'formula_version' => 'v1',
+        'formula_version' => 'v2-required',
+        'job_skill_policy' => 'requirements-2.4',
         'semantic_weight' => 0.6,
         'skill_weight' => 0.4,
     ],

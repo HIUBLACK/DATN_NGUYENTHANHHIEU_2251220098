@@ -49,11 +49,7 @@ class JobInput
         if ($submit) {
             $rules['application_deadline'][] = 'after_or_equal:'.now('Asia/Ho_Chi_Minh')->format('Y-m-d');
         }
-        $rules['skills'] = [$submit ? 'required' : 'sometimes', 'array', 'max:100'];
-        if ($submit) {
-            $rules['skills'][] = 'min:1';
-        }
-        $rules['skills.*'] = ['integer', 'min:1', 'distinct'];
+        $rules['skills'] = ['exclude'];
 
         return $rules;
     }

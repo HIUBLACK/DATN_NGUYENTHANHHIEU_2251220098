@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:27:02.492851Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"technical_skills\": [\n    {\n      \"text\": \"Unity\",\n      \"evidence\": \"Unity\"\n    },\n    {\n      \"text\": \"C#\",\n      \"evidence\": \"C#\"\n    },\n    {\n      \"text\": \"Firebase\",\n      \"evidence\": \"Firebase\"\n    },\n    {\n      \"text\": \"Git\",\n      \"evidence\": \"Git\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Unity Game Developer\",\n      \"evidence\": \"Unity Game Developer\"\n    }\n  ],\n  \"work_experience\": [\n    {\n      \"text\": \"Phát triển điều khiển nhân vật và hệ thống nhiệm vụ\",\n      \"evidence\": \"Phát triển điều khiển nhân vật và hệ thống nhiệm vụ\"\n    },\n    {\n      \"text\": \"Tối ưu tốc độ khung hình\",\n      \"evidence\": \"Tối ưu tốc độ khung hình\"\n    }\n  ],\n  \"education\": [],\n  \"certifications\": [],\n  \"projects\": [\n    {\n      \"text\": \"Phát triển điều khiển nhân vật và hệ thống nhiệm vụ\",\n      \"evidence\": \"Phát triển điều khiển nhân vật và hệ thống nhiệm vụ\"\n    },\n    {\n      \"text\": \"Tối ưu tốc độ khung hình\",\n      \"evidence\": \"Tối ưu tốc độ khung hình\"\n    }\n  ],\n  \"professional_summary\": [\n    {\n      \"text\": \"Unity Game Developer\",\n      \"evidence\": \"Unity Game Developer\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5372815100,
+    "load_duration": 2101059600,
+    "prompt_eval_count": 268,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 183982000,
+    "eval_count": 325,
+    "eval_duration": 3077473000
+}

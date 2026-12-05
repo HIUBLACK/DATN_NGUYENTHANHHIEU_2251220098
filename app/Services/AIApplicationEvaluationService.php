@@ -2,12 +2,12 @@
 
 namespace App\Services;
 
+use App\Enums\UserRole;
+use App\Enums\UserStatus;
 use App\Jobs\AIEvaluateApplicationJob;
 use App\Models\Application;
 use App\Models\ApplicationAiEvaluation;
 use App\Models\User;
-use App\Enums\UserRole;
-use App\Enums\UserStatus;
 use App\Support\JobCatalog;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Database\Eloquent\Builder;
@@ -98,7 +98,7 @@ class AIApplicationEvaluationService
             $identity = $this->identity($application, $digest);
             $evaluation = $application->aiEvaluations()->where('model_version', $identity)
                 ->where('job_version_id', $application->job_version_id)
-                ->where('formula_version', config('ai.matching.formula_version'))->lockForUpdate()->first();
+                ->where('formula_version', $this->matching->formulaForJob($application->jobVersionQuery()->firstOrFail()))->lockForUpdate()->first();
             if ($evaluation && $evaluation->error_code !== 'evaluation_disabled') {
                 if ($evaluation->evaluation_status->value === 'completed'
                     || $evaluation->evaluation_status->value === 'pending'
@@ -113,7 +113,7 @@ class AIApplicationEvaluationService
                     'application_id' => $application->id, 'job_id' => $application->job_id,
                     'job_version_id' => $application->job_version_id,
                     'resume_snapshot_hash' => $application->resume_snapshot_hash,
-                    'model_version' => $identity, 'formula_version' => config('ai.matching.formula_version'),
+                    'model_version' => $identity, 'formula_version' => $this->matching->formulaForJob($application->jobVersionQuery()->firstOrFail()),
                 ]);
             }
             $evaluation->forceFill([
@@ -157,7 +157,7 @@ class AIApplicationEvaluationService
             $version->skillRequirements->map(fn ($skill) => [$skill->skill_id, $skill->is_required])->sort()->values()->all(),
             $application->candidate->name, $application->candidate->email, $application->job->company->name,
             $digest, config('ai.model'), config('ai.max_characters'), config('ai.context'), config('ai.output_tokens'),
-            config('ai.embedding'), config('ai.matching'), config('job-catalog.skills'),
+            config('ai.embedding'), config('ai.matching'), config('job-catalog.skills'), config('job-skill-aliases'),
         ], JSON_THROW_ON_ERROR));
     }
 
@@ -215,7 +215,7 @@ class AIApplicationEvaluationService
             $evaluation = $latest->get($application->id);
             if ($evaluation && ! $storedOnly && $digest !== null) {
                 $current = $application->aiEvaluations()->where('model_version', $this->identity($application, $digest))
-                    ->where('formula_version', config('ai.matching.formula_version'))->first();
+                    ->where('formula_version', $this->matching->formulaForJob($application->jobVersionQuery()->firstOrFail()))->first();
                 $evaluation = $current ?? $evaluation;
             }
             $state = $evaluation?->evaluation_status->value ?? 'not_evaluated';
@@ -227,7 +227,7 @@ class AIApplicationEvaluationService
             } elseif ($evaluation && $digest === null) {
                 $state = 'unavailable';
             } elseif ($evaluation && ($evaluation->model_version !== $this->identity($application, $digest)
-                || $evaluation->formula_version !== config('ai.matching.formula_version')
+                || $evaluation->formula_version !== $this->matching->formulaForJob($application->jobVersionQuery()->firstOrFail())
                 || $evaluation->resume_snapshot_hash !== $application->resume_snapshot_hash)) {
                 $state = 'stale';
             }
@@ -244,8 +244,8 @@ class AIApplicationEvaluationService
                     $state === 'disabled' => $enabled
                         ? 'Lượt đánh giá đã dừng khi cài đặt AI bị tắt. Bạn có thể yêu cầu đánh giá lại.'
                         : self::DISABLED_MESSAGE,
-                    $state === 'failed' && $evaluation->error_code === 'historical_job_analysis_missing'
-                        => 'Phiên bản tin lúc ứng tuyển chưa có phân tích AI hợp lệ. Cần hoàn tất phân tích phiên bản đó trước.',
+                    $state === 'failed' && $evaluation->error_code === 'historical_job_analysis_missing' => 'Phiên bản tin lúc ứng tuyển chưa có phân tích AI hợp lệ. Cần hoàn tất phân tích phiên bản đó trước.',
+                    $state === 'failed' && $evaluation->error_code === 'job_required_skills_unverified' => 'Chưa đủ bằng chứng để chốt kỹ năng yêu cầu của tin. Chưa tính điểm cho hồ sơ này.',
                     default => null,
                 },
                 'evaluation_enabled' => $enabled,
@@ -273,7 +273,7 @@ class AIApplicationEvaluationService
         if ($evaluation->job_id !== $application->job_id
             || $evaluation->job_version_id !== $application->job_version_id
             || $evaluation->resume_snapshot_hash !== $application->resume_snapshot_hash
-            || $evaluation->formula_version !== config('ai.matching.formula_version')) {
+            || $evaluation->formula_version !== $this->matching->formulaForJob($application->jobVersionQuery()->firstOrFail())) {
             return 'stale';
         }
         if ($state === 'completed') {
@@ -363,10 +363,12 @@ class AIApplicationEvaluationService
             }
             // Thiếu phân tích tương ứng: xử lý snapshot riêng trong bộ nhớ, không ghi đè revision hoặc file lịch sử.
             $analysis ??= $this->ollama->analyze($text);
-            $cvSkills = JobCatalog::skillsInVerifiedClaims($analysis['technical_skills']);
-            $required = $version->skillRequirements->where('is_required', true)->pluck('skill_id')->all();
-            $scores = $this->matching->matchSkills($cvSkills->pluck('id')->all(), $required);
+            $cvSkills = JobCatalog::skillsInVerifiedClaims($analysis['technical_skills'], true);
+            $scores = $this->matching->matchJobSkills($version, $cvSkills->pluck('id')->all());
             if ($scores['missing_data']) {
+                if (in_array('job_required_skills_unverified', $scores['missing_data'], true)) {
+                    throw new RuntimeException('job_required_skills_unverified');
+                }
                 throw new RuntimeException('invalid_skill_catalog');
             }
             $private = [$application->candidate->name, $application->candidate->email, $application->job->company->name];
@@ -377,7 +379,7 @@ class AIApplicationEvaluationService
             $semantic = $this->semantic->compare($texts['resume'], $texts['job'], [
                 'application', $application->id, $evaluation->model_version, $application->resume_snapshot_hash,
             ]);
-            $score = $this->matching->totalScore($semantic['semantic_score'], $scores['skill_score']);
+            $score = $this->matching->totalScore($semantic['semantic_score'], $scores['skill_score'], $scores['formula_version'] === 'v2-semantic-only');
             $fresh = $application->fresh();
             Gate::forUser($actor->fresh())->authorize('viewNotes', $fresh);
             if ($this->identity($fresh, $this->digest()) !== $evaluation->model_version
@@ -386,12 +388,12 @@ class AIApplicationEvaluationService
             }
             // Kiểm tra lại hash trước khi lưu, không render/OCR snapshot lần thứ hai.
             $this->resumeAnalysis->verifiedPrivatePdf($this->snapshotPath($fresh), $fresh->resume_snapshot_hash);
-            $explanation = implode("\n", $scores['reasons'])."\n60% ngữ nghĩa + 40% kỹ năng; không phải xác suất trúng tuyển."
+            $explanation = implode("\n", $scores['reasons'])."\n".$this->matching->formulaDescription($scores['formula_version'])
                 ."\nCV snapshot revision ".$application->resume_revision.'; JobVersion '.$version->id
                 .'; '.$semantic['model_version'];
             $result = [
                 'evaluation_status' => 'completed', 'score' => $score, 'semantic_score' => $semantic['semantic_score'],
-                'skill_score' => $scores['skill_score'],
+                'skill_score' => $scores['skill_score'], 'formula_version' => $scores['formula_version'],
                 'matched_skills' => json_encode($scores['matched_skills'], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR),
                 'missing_skills' => json_encode($scores['missing_skills'], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR),
                 'explanation' => $explanation, 'evaluated_at' => now(), 'lease_expires_at' => null,
@@ -418,7 +420,7 @@ class AIApplicationEvaluationService
             return $saved ? 'completed' : 'obsolete';
         } catch (Throwable $exception) {
             $permanent = ['stale_inputs', 'invalid_application_snapshot', 'invalid_private_pdf', 'pdf_hash_mismatch',
-                'no_extractable_text', 'historical_job_analysis_missing', 'invalid_skill_catalog',
+                'no_extractable_text', 'historical_job_analysis_missing', 'invalid_skill_catalog', 'job_required_skills_unverified',
                 'embedding_input_missing', 'embedding_input_too_long', 'embedding_invalid_vectors',
                 'embedding_zero_vector', 'embedding_dimension_mismatch', 'invalid_local_endpoint'];
             $permanent = array_merge($permanent, array_keys(AICvOcrService::ERROR_MESSAGES));

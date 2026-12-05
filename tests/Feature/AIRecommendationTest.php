@@ -45,6 +45,28 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         ]);
     }
 
+    public function test_semantic_only_result_is_saved_with_null_skill_and_database_rejects_fake_total(): void
+    {
+        [$candidate, $jobs] = $this->fixtures(1);
+        $version = $jobs[0]->publishedVersion;
+        $version->skillRequirements()->delete();
+        $analysis = $version->ai_analysis_result;
+        $analysis['skill_resolution'] = ['version' => 'required-1', 'state' => 'none'];
+        $analysis['responsibilities'] = [['text' => 'Support customers', 'evidence' => 'Support customers']];
+        $version->forceFill(['ai_analysis_result' => $analysis])->save();
+        $service = app(AIRecommendationService::class);
+        $service->page($candidate);
+        $run = RecommendationRun::latest('id')->firstOrFail();
+        $this->finish($run, $this->targets($jobs));
+        $item = $run->items()->firstOrFail();
+        $this->assertSame('80.00', $item->score);
+        $this->assertNull($item->skill_score);
+        $this->assertSame([], $item->matched_skills);
+        $this->get(route('candidate.recommendations'))->assertOk()->assertSee('Không áp dụng')->assertSee('100% điểm ngữ nghĩa');
+        $this->expectException(\Illuminate\Database\QueryException::class);
+        DB::table('recommendation_items')->where('id', $item->id)->update(['score' => 100]);
+    }
+
     private function fixtures(int $count = 2): array
     {
         $candidate = auth()->user();
@@ -58,6 +80,7 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
             $input['skills'] = $index === 0 ? [100] : [100, 101];
             $job = app(RecruiterJobService::class)->create($owner, $input);
             $version = $this->publishFixture($job);
+            $this->legacySkillsFixture($version, $input['skills']);
             $version->forceFill([
                 'ai_analysis_status' => 'completed', 'ai_analyzed_at' => now(), 'ai_model_version' => 'test/job',
                 'ai_analysis_result' => array_fill_keys(array_keys(AIOllamaService::JOB_SECTIONS), []),
@@ -124,7 +147,7 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         Http::swap(new \Illuminate\Http\Client\Factory);
         Http::fake();
         Queue::fake();
-        $this->getJson($url)->assertJsonPath('fragments.recommendations', fn ($html) => str_contains($html, 'Điểm phù hợp 88.00'));
+        $this->getJson($url)->assertJsonPath('fragments.recommendations', fn ($html) => str_contains($html, 'aria-valuenow="88.00"'));
         $revision->forceFill(['parser_version' => 'changed'])->save();
         $this->getJson($url)->assertJsonPath('fragments.recommendations',
             fn ($html) => str_contains($html, 'data-ai-state="stale"') && ! str_contains($html, '88.00'));
@@ -153,7 +176,7 @@ class AIRecommendationTest extends AuthenticatedDemoTestCase
         $this->assertSame([$jobs[0]->id, $jobs[1]->id], $page['recommendations']->pluck('job.id')->all());
         $this->assertSame(['88.00', '68.00'], $page['recommendations']->pluck('score')->all());
         $this->get(route('candidate.recommendations'))->assertOk()
-            ->assertSee('Điểm phù hợp 88.00 phần trăm')->assertDontSee('minh họa');
+            ->assertSee('88,00')->assertSee('Điểm phù hợp')->assertDontSee('minh họa');
     }
 
     public function test_duplicate_retry_token_and_partial_results_are_safe(): void

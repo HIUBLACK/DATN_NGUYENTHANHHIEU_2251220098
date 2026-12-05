@@ -1,0 +1,50 @@
+{
+    "status": "completed",
+    "score": 63.37,
+    "semantic_score": 65.62150365004943,
+    "skill_score": 60,
+    "matched_skills": [
+        {
+            "skill_id": 5,
+            "name": "HTML"
+        },
+        {
+            "skill_id": 108,
+            "name": "CSS"
+        },
+        {
+            "skill_id": 123,
+            "name": "JavaScript"
+        }
+    ],
+    "missing_skills": [
+        {
+            "skill_id": 106,
+            "name": "React"
+        },
+        {
+            "skill_id": 107,
+            "name": "TypeScript"
+        }
+    ],
+    "reasons": [
+        "Tìm thấy 3\/5 kỹ năng yêu cầu trong kết quả CV.",
+        "Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.",
+        "Điểm phù hợp không phải xác suất trúng tuyển.",
+        "60% điểm ngữ nghĩa + 40% điểm kỹ năng."
+    ],
+    "missing_data": [],
+    "candidate_id": 2,
+    "resume_id": 12,
+    "resume_revision_id": 12,
+    "resume_revision": 1,
+    "job_id": 3,
+    "job_version_id": 3,
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "formula_version": "v2-required",
+    "analysis_versions": {
+        "resume": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": "qwen3:1.7b\/job-schema-1\/requirements-2"
+    },
+    "input_fingerprint": "feb5f4c17f251b21356f14e2d1fc2be1049c6f2e7df2de5f9411dc82d2f1508d"
+}

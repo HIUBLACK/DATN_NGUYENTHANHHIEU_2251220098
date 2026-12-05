@@ -1,0 +1,490 @@
+[
+    {
+        "cv_id": "CV01",
+        "job_id": "JOB01",
+        "role": "Backend Laravel",
+        "family": "web",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            100,
+            101,
+            102,
+            2
+        ],
+        "skill_names": [
+            "PHP",
+            "Laravel",
+            "MySQL",
+            "Git"
+        ],
+        "cv_text": "Backend Laravel\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: PHP, Laravel, MySQL, Git.\nPhát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.",
+        "job_text": "Backend Laravel\nYêu cầu: PHP, Laravel, MySQL, Git.\nXây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Phát triển API đặt hàng và xử lý giao dịch bán hàng. Tối ưu truy vấn cơ sở dữ liệu.",
+        "job_duties": "Xây dựng API thương mại điện tử. Duy trì tính nhất quán đơn hàng và tối ưu MySQL.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV02",
+        "job_id": "JOB02",
+        "role": "Backend Java",
+        "family": "web",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            121,
+            135,
+            133,
+            2
+        ],
+        "skill_names": [
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            "Git"
+        ],
+        "cv_text": "Backend Java\nTwo years of professional experience.\nSkills: Java, Spring Boot, PostgreSQL, Git.\nImplemented payment services and transaction reconciliation. Wrote integration tests.",
+        "job_text": "Backend Java\nRequired skills: Java, Spring Boot, PostgreSQL, Git.\nBuild banking payment APIs. Reconcile transactions and maintain integration tests.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Implemented payment services and transaction reconciliation. Wrote integration tests.",
+        "job_duties": "Build banking payment APIs. Reconcile transactions and maintain integration tests.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV03",
+        "job_id": "JOB03",
+        "role": "Frontend React",
+        "family": "frontend",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            106,
+            107,
+            108,
+            5
+        ],
+        "skill_names": [
+            "React",
+            "TypeScript",
+            "CSS",
+            "HTML"
+        ],
+        "cv_text": "Frontend React\nChưa có kinh nghiệm làm việc; dự án học tập.\nKỹ năng: React, TypeScript, CSS, HTML.\nXây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.",
+        "job_text": "Frontend React\nYêu cầu: React, TypeScript, CSS, HTML.\nPhát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Xây dựng giao diện quản lý khách hàng. Kiểm tra hiển thị trên điện thoại.",
+        "job_duties": "Phát triển dashboard khách hàng bằng React. Bảo đảm giao diện responsive.",
+        "experience": "Chưa có kinh nghiệm làm việc; dự án học tập."
+    },
+    {
+        "cv_id": "CV04",
+        "job_id": "JOB04",
+        "role": "Frontend Vue",
+        "family": "frontend",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            127,
+            123,
+            108,
+            5
+        ],
+        "skill_names": [
+            "Vue.js",
+            "JavaScript",
+            "CSS",
+            "HTML"
+        ],
+        "cv_text": "Frontend Vue\nTwo years of professional experience.\nSkills: Vue.js, JavaScript, CSS, HTML.\nBuilt inventory screens and reusable interface components. Improved keyboard navigation.",
+        "job_text": "Frontend Vue\nRequired skills: Vue.js, JavaScript, CSS, HTML.\nDevelop warehouse user interfaces. Create accessible reusable Vue components.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Built inventory screens and reusable interface components. Improved keyboard navigation.",
+        "job_duties": "Develop warehouse user interfaces. Create accessible reusable Vue components.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV05",
+        "job_id": "JOB05",
+        "role": "Data Analyst Business",
+        "family": "analytics",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            114,
+            118,
+            143,
+            119
+        ],
+        "skill_names": [
+            "SQL",
+            "Python",
+            "Excel",
+            "Power BI"
+        ],
+        "cv_text": "Data Analyst Business\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: SQL, Python, Excel, Power BI.\nPhân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.",
+        "job_text": "Data Analyst Business\nYêu cầu: SQL, Python, Excel, Power BI.\nPhân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Phân tích doanh thu và hành vi khách hàng. Xây dựng báo cáo hiệu quả kinh doanh.",
+        "job_duties": "Phân tích doanh thu bán hàng và phân khúc khách hàng. Xây dựng dashboard cho bộ phận kinh doanh.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV06",
+        "job_id": "JOB06",
+        "role": "Data Analyst Environment",
+        "family": "analytics",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            114,
+            118,
+            143,
+            119
+        ],
+        "skill_names": [
+            "SQL",
+            "Python",
+            "Excel",
+            "Power BI"
+        ],
+        "cv_text": "Data Analyst Environment\nTwo years of professional experience.\nSkills: SQL, Python, Excel, Power BI.\nAnalyzed rainfall and temperature records. Built dashboards for air quality monitoring.",
+        "job_text": "Data Analyst Environment\nRequired skills: SQL, Python, Excel, Power BI.\nAnalyze weather and environmental observations. Report air quality trends and rainfall anomalies.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Analyzed rainfall and temperature records. Built dashboards for air quality monitoring.",
+        "job_duties": "Analyze weather and environmental observations. Report air quality trends and rainfall anomalies.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV07",
+        "job_id": "JOB07",
+        "role": "Machine Learning Engineer",
+        "family": "data",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            118,
+            120,
+            141,
+            175
+        ],
+        "skill_names": [
+            "Python",
+            "PyTorch",
+            "Pandas",
+            "Machine Learning"
+        ],
+        "cv_text": "Machine Learning Engineer\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: Python, PyTorch, Pandas, Machine Learning.\nHuấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.",
+        "job_text": "Machine Learning Engineer\nYêu cầu: Python, PyTorch, Pandas, Machine Learning.\nPhát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Huấn luyện mô hình phát hiện lỗi sản phẩm. Đánh giá sai số trên tập kiểm thử.",
+        "job_duties": "Phát triển mô hình nhận diện lỗi hình ảnh công nghiệp. Quản lý tập dữ liệu và đánh giá mô hình.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV08",
+        "job_id": "JOB08",
+        "role": "Data Engineer",
+        "family": "data",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            118,
+            114,
+            159,
+            133
+        ],
+        "skill_names": [
+            "Python",
+            "SQL",
+            "Kafka",
+            "PostgreSQL"
+        ],
+        "cv_text": "Data Engineer\nTwo years of professional experience.\nSkills: Python, SQL, Kafka, PostgreSQL.\nBuilt event ingestion pipelines. Validated data quality and recovered failed daily loads.",
+        "job_text": "Data Engineer\nRequired skills: Python, SQL, Kafka, PostgreSQL.\nMaintain streaming data pipelines. Implement schema validation and reliable ETL jobs.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Built event ingestion pipelines. Validated data quality and recovered failed daily loads.",
+        "job_duties": "Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV09",
+        "job_id": "JOB09",
+        "role": "DevOps Engineer",
+        "family": "operations",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            105,
+            110,
+            109,
+            145
+        ],
+        "skill_names": [
+            "Docker",
+            "Kubernetes",
+            "Linux",
+            "CI\/CD"
+        ],
+        "cv_text": "DevOps Engineer\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: Docker, Kubernetes, Linux, CI\/CD.\nTriển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.",
+        "job_text": "DevOps Engineer\nYêu cầu: Docker, Kubernetes, Linux, CI\/CD.\nVận hành Kubernetes và pipeline CI\/CD. Giảm lỗi triển khai và giám sát hệ thống.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.",
+        "job_duties": "Vận hành Kubernetes và pipeline CI\/CD. Giảm lỗi triển khai và giám sát hệ thống.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV10",
+        "job_id": "JOB10",
+        "role": "Cloud Engineer",
+        "family": "operations",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            129,
+            146,
+            109,
+            105
+        ],
+        "skill_names": [
+            "AWS",
+            "Terraform",
+            "Linux",
+            "Docker"
+        ],
+        "cv_text": "Cloud Engineer\nTwo years of professional experience.\nSkills: AWS, Terraform, Linux, Docker.\nProvisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.\nProvisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.",
+        "job_text": "Cloud Engineer\nRequired skills: AWS, Terraform, Linux, Docker.\nDesign AWS infrastructure with Terraform. Manage network security and cloud cost.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Provisioned cloud networks and compute instances. Reviewed infrastructure cost and access controls.",
+        "job_duties": "Design AWS infrastructure with Terraform. Manage network security and cloud cost.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV11",
+        "job_id": "JOB11",
+        "role": "Manual QA",
+        "family": "testing",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            169,
+            113,
+            151,
+            115
+        ],
+        "skill_names": [
+            "Manual Testing",
+            "Testing",
+            "Jira",
+            "Postman"
+        ],
+        "cv_text": "Manual QA\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: Manual Testing, Testing, Jira, Postman.\nViết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.",
+        "job_text": "Manual QA\nYêu cầu: Manual Testing, Testing, Jira, Postman.\nKiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.",
+        "job_duties": "Kiểm thử chức năng ứng dụng bán hàng. Quản lý lỗi và kiểm tra API bằng Postman.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV12",
+        "job_id": "JOB12",
+        "role": "Automation QA",
+        "family": "testing",
+        "language": "en",
+        "format": "scan",
+        "skill_ids": [
+            172,
+            122,
+            121,
+            145
+        ],
+        "skill_names": [
+            "Automation Testing",
+            "Selenium",
+            "Java",
+            "CI\/CD"
+        ],
+        "cv_text": "Automation QA\nTwo years of professional experience.\nSkills: Automation Testing, Selenium, Java, CI\/CD.\nAutomated browser regression tests. Investigated flaky tests and published CI test reports.",
+        "job_text": "Automation QA\nRequired skills: Automation Testing, Selenium, Java, CI\/CD.\nBuild Selenium regression suites. Integrate automated checks into release pipelines.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Automated browser regression tests. Investigated flaky tests and published CI test reports.",
+        "job_duties": "Build Selenium regression suites. Integrate automated checks into release pipelines.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV13",
+        "job_id": "JOB13",
+        "role": "Android Developer",
+        "family": "mobile",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            136,
+            167,
+            166,
+            2
+        ],
+        "skill_names": [
+            "Kotlin",
+            "Android",
+            "Firebase",
+            "Git"
+        ],
+        "cv_text": "Android Developer\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: Kotlin, Android, Firebase, Git.\nPhát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.",
+        "job_text": "Android Developer\nYêu cầu: Kotlin, Android, Firebase, Git.\nXây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Phát triển màn hình đặt vé trên Android. Đồng bộ thông báo và dữ liệu người dùng.",
+        "job_duties": "Xây dựng ứng dụng đặt vé Android bằng Kotlin. Tích hợp thông báo Firebase.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV14",
+        "job_id": "JOB14",
+        "role": "Flutter Developer",
+        "family": "mobile",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            116,
+            117,
+            166,
+            2
+        ],
+        "skill_names": [
+            "Flutter",
+            "Dart",
+            "Firebase",
+            "Git"
+        ],
+        "cv_text": "Flutter Developer\nNo professional experience; student project.\nSkills: Flutter, Dart, Firebase, Git.\nBuilt cross-platform delivery tracking screens. Tested offline synchronization.",
+        "job_text": "Flutter Developer\nRequired skills: Flutter, Dart, Firebase, Git.\nDevelop Flutter applications for delivery operations. Support offline data synchronization.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Built cross-platform delivery tracking screens. Tested offline synchronization.",
+        "job_duties": "Develop Flutter applications for delivery operations. Support offline data synchronization.",
+        "experience": "No professional experience; student project."
+    },
+    {
+        "cv_id": "CV15",
+        "job_id": "JOB15",
+        "role": "Unity Game Developer",
+        "family": "game",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            149,
+            124,
+            166,
+            2
+        ],
+        "skill_names": [
+            "Unity",
+            "C#",
+            "Firebase",
+            "Git"
+        ],
+        "cv_text": "Unity Game Developer\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: Unity, C#, Firebase, Git.\nPhát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.",
+        "job_text": "Unity Game Developer\nYêu cầu: Unity, C#, Firebase, Git.\nXây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Phát triển điều khiển nhân vật và hệ thống nhiệm vụ. Tối ưu tốc độ khung hình.",
+        "job_duties": "Xây dựng gameplay Unity bằng C#. Tối ưu trò chơi di động và tích hợp Firebase.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV16",
+        "job_id": "JOB16",
+        "role": "Unreal Game Developer",
+        "family": "game",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            150,
+            1,
+            2
+        ],
+        "skill_names": [
+            "Unreal Engine",
+            "C++",
+            "Git"
+        ],
+        "cv_text": "Unreal Game Developer\nTwo years of professional experience.\nSkills: Unreal Engine, C++, Git.\nImplemented multiplayer combat and animation systems. Profiled rendering performance.",
+        "job_text": "Unreal Game Developer\nRequired skills: Unreal Engine, C++, Git.\nDevelop Unreal gameplay in C++. Optimize multiplayer combat and rendering.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Implemented multiplayer combat and animation systems. Profiled rendering performance.",
+        "job_duties": "Develop Unreal gameplay in C++. Optimize multiplayer combat and rendering.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV17",
+        "job_id": "JOB17",
+        "role": "UI Designer",
+        "family": "design",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            4,
+            111
+        ],
+        "skill_names": [
+            "Figma",
+            "UI Design"
+        ],
+        "cv_text": "UI Designer\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: Figma, UI Design.\nThiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.",
+        "job_text": "UI Designer\nYêu cầu: Figma, UI Design.\nThiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Thiết kế màn hình đăng ký và thanh toán. Xây dựng thư viện giao diện nhất quán.",
+        "job_duties": "Thiết kế giao diện ứng dụng bằng Figma. Bàn giao hệ thống giao diện cho nhóm phát triển.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV18",
+        "job_id": "JOB18",
+        "role": "UX Researcher",
+        "family": "design",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            4,
+            112
+        ],
+        "skill_names": [
+            "Figma",
+            "UX Research"
+        ],
+        "cv_text": "UX Researcher\nTwo years of professional experience.\nSkills: Figma, UX Research.\nInterviewed product users and tested onboarding prototypes. Summarized usability findings.",
+        "job_text": "UX Researcher\nRequired skills: Figma, UX Research.\nConduct user research and usability studies. Translate evidence into prototype improvements.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Interviewed product users and tested onboarding prototypes. Summarized usability findings.",
+        "job_duties": "Conduct user research and usability studies. Translate evidence into prototype improvements.",
+        "experience": "Two years of professional experience."
+    },
+    {
+        "cv_id": "CV19",
+        "job_id": "JOB19",
+        "role": "Linux Administrator",
+        "family": "systems",
+        "language": "vi",
+        "format": "scan",
+        "skill_ids": [
+            109,
+            174,
+            173
+        ],
+        "skill_names": [
+            "Linux",
+            "Bash",
+            "Nginx"
+        ],
+        "cv_text": "Linux Administrator\nCó 2 năm kinh nghiệm chuyên môn.\nKỹ năng: Linux, Bash, Nginx.\nCấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.",
+        "job_text": "Linux Administrator\nYêu cầu: Linux, Bash, Nginx.\nVận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.\nYêu cầu 1–3 năm kinh nghiệm. Tốt nghiệp đại học. Phúc lợi: bảo hiểm và thưởng cuối năm.",
+        "cv_duties": "Cấu hình máy chủ và sao lưu dữ liệu. Phân tích nhật ký để xử lý sự cố.",
+        "job_duties": "Vận hành Linux và Nginx. Kiểm tra sao lưu và tự động hóa quản trị bằng Bash.",
+        "experience": "Có 2 năm kinh nghiệm chuyên môn."
+    },
+    {
+        "cv_id": "CV20",
+        "job_id": "JOB20",
+        "role": "Database Administrator",
+        "family": "systems",
+        "language": "en",
+        "format": "text",
+        "skill_ids": [
+            102,
+            133,
+            114,
+            109
+        ],
+        "skill_names": [
+            "MySQL",
+            "PostgreSQL",
+            "SQL",
+            "Linux"
+        ],
+        "cv_text": "Database Administrator\nTwo years of professional experience.\nSkills: MySQL, PostgreSQL, SQL, Linux.\nMaintained database backups and replication. Diagnosed slow queries and recovery failures.",
+        "job_text": "Database Administrator\nRequired skills: MySQL, PostgreSQL, SQL, Linux.\nAdminister relational databases. Improve query performance and validate disaster recovery.\nRequire 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.",
+        "cv_duties": "Maintained database backups and replication. Diagnosed slow queries and recovery failures.",
+        "job_duties": "Administer relational databases. Improve query performance and validate disaster recovery.",
+        "experience": "Two years of professional experience."
+    }
+]

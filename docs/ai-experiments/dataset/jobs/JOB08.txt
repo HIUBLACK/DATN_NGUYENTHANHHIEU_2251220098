@@ -1,0 +1,4 @@
+Data Engineer
+Required skills: Python, SQL, Kafka, PostgreSQL.
+Maintain streaming data pipelines. Implement schema validation and reliable ETL jobs.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.

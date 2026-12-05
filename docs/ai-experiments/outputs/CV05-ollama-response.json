@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:24:53.6328791Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"technical_skills\": [\n    {\n      \"text\": \"SQL\",\n      \"evidence\": \"SQL\"\n    },\n    {\n      \"text\": \"Python\",\n      \"evidence\": \"Python\"\n    },\n    {\n      \"text\": \"Excel\",\n      \"evidence\": \"Excel\"\n    },\n    {\n      \"text\": \"Power BI\",\n      \"evidence\": \"Power BI\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Data Analyst\",\n      \"evidence\": \"Data Analyst\"\n    }\n  ],\n  \"work_experience\": [\n    {\n      \"text\": \"Phân tích doanh thu và hành vi khách hàng\",\n      \"evidence\": \"Phân tích doanh thu và hành vi khách hàng\"\n    },\n    {\n      \"text\": \"Xây dựng báo cáo hiệu quả kinh doanh\",\n      \"evidence\": \"Xây dựng báo cáo hiệu quả kinh doanh\"\n    }\n  ],\n  \"education\": [],\n  \"certifications\": [],\n  \"projects\": [\n    {\n      \"text\": \"Phân tích doanh thu và hành vi khách hàng\",\n      \"evidence\": \"Phân tích doanh thu và hành vi khách hàng\"\n    },\n    {\n      \"text\": \"Xây dựng báo cáo hiệu quả kinh doanh\",\n      \"evidence\": \"Xây dựng báo cáo hiệu quả kinh doanh\"\n    }\n  ],\n  \"professional_summary\": []\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5697107300,
+    "load_duration": 2594957700,
+    "prompt_eval_count": 272,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 201112000,
+    "eval_count": 306,
+    "eval_duration": 2886593000
+}

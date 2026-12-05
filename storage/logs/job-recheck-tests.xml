@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="D:\ĐỒ ÁN TỐT NGHIỆP\Project Đồ Án\VIEJOB_AI_DATN_2026\tests\Auth\phpunit.xml" tests="1" assertions="2" errors="0" failures="0" skipped="0" time="327.320861">
+    <testsuite name="Authentication and model regression" tests="1" assertions="2" errors="0" failures="0" skipped="0" time="327.320861">
+      <testsuite name="Tests\Feature\AIExperimentV2Test" file="D:\ĐỒ ÁN TỐT NGHIỆP\Project Đồ Án\VIEJOB_AI_DATN_2026\tests\Feature\AIExperimentV2Test.php" tests="1" assertions="2" errors="0" failures="0" skipped="0" time="327.320861">
+        <testcase name="test_current_dataset_with_real_ai_and_database_queue" file="D:\ĐỒ ÁN TỐT NGHIỆP\Project Đồ Án\VIEJOB_AI_DATN_2026\tests\Feature\AIExperimentV2Test.php" line="106" class="Tests\Feature\AIExperimentV2Test" classname="Tests.Feature.AIExperimentV2Test" assertions="2" time="327.320861"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

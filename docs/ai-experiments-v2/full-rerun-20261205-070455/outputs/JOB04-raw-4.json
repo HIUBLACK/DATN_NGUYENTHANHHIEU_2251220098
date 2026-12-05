@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:05:40.7467245Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"PHP\", \"evidence\": \"Thành thạo PHP\"},\n    {\"text\": \"Laravel\", \"evidence\": \"Thành thạo PHP, Laravel\"},\n    {\"text\": \"React\", \"evidence\": \"Thành thạo PHP, Laravel, React\"},\n    {\"text\": \"MySQL\", \"evidence\": \"Thành thạo PHP, Laravel, React, MySQL\"},\n    {\"text\": \"Git\", \"evidence\": \"Thành thạo PHP, Laravel, React, MySQL, Git\"},\n    {\"text\": \"Docker\", \"evidence\": \"Ưu tiên có kinh nghiệm Docker\"},\n    {\"text\": \"TypeScript\", \"evidence\": \"Ưu tiên có kinh nghiệm Docker và TypeScript\"}\n], \"professional_roles\": [\n    {\"text\": \"Lập trình viên Fullstack\", \"evidence\": \"Lập trình viên Fullstack\"}\n], \"experience_requirements\": [\n    {\"text\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack\", \"evidence\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack\"}\n], \"education_certifications\": [], \"responsibilities\": [\n    {\"text\": \"Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho\", \"evidence\": \"Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho\"},\n    {\"text\": \"Phát triển REST API\", \"evidence\": \"Phát triển REST API\"},\n    {\"text\": \"Thiết kế cơ sở dữ liệu\", \"evidence\": \"Thiết kế cơ sở dữ liệu\"},\n    {\"text\": \"Xây dựng React components\", \"evidence\": \"Xây dựng React components\"},\n    {\"text\": \"Thực hiện kiểm thử tích hợp\", \"evidence\": \"Thực hiện kiểm thử tích hợp\"},\n    {\"text\": \"Xử lý lỗi và triển khai tính năng\", \"evidence\": \"Xử lý lỗi và triển khai tính năng\"}\n], \"other_requirements\": []}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6551116500,
+    "load_duration": 2171324400,
+    "prompt_eval_count": 667,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 257745999,
+    "eval_count": 434,
+    "eval_duration": 4113399000
+}

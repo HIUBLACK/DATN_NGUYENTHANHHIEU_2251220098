@@ -21,20 +21,14 @@
                 <button class="btn btn-outline-primary" type="submit">Phân tích lại</button>
             </form>
         @elseif ($analysis->parsing_status->value === 'completed' && $analysis->analysis_result)
-            <details class="mb-3">
+            <details class="mb-3" open>
                 <summary>Xem kết quả phân tích</summary>
                 <p class="small mt-2">Thông tin AI chỉ để tham khảo, không tự thay đổi hồ sơ của bạn. Kết quả dựa trên phần văn bản được đọc trong giới hạn xử lý.</p>
                 <p class="small">{{ App\Support\DisplayDate::format($analysis->parsed_at) }} · {{ $analysis->parser_version }}</p>
-                @foreach (App\Services\AIOllamaService::SECTIONS as $key => $label)
-                    <h4 class="h6">{{ $label }}</h4>
-                    <ul>
-                        @forelse ($analysis->analysis_result[$key] ?? [] as $item)
-                            <li>{{ $item['text'] }}</li>
-                        @empty
-                            <li>Chưa có thông tin được trích xuất.</li>
-                        @endforelse
-                    </ul>
-                @endforeach
+                @include('partials.ai-analysis-result', [
+                    'sections' => App\Services\AIOllamaService::SECTIONS,
+                    'result' => $analysis->analysis_result,
+                ])
             </details>
         @endif
     @endif

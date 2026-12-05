@@ -1,0 +1,23 @@
+{
+    "cvs": {
+        "HC01": "Business analyst. SQL Python Excel. Investigated why shoppers stopped buying and explained changes in sales to store managers. Built weekly reports on repeat purchases.",
+        "HC02": "Student. SQL Python Excel. Completed a classroom exercise making three simple charts. No employment history, no team management and no production analytics experience.",
+        "HC03": "Technical writer. SQL Python Excel. Wrote an introductory glossary containing the terms customer segmentation, retention, revenue forecasting, dashboard and predictive modeling. Did not build these systems or perform commercial analysis.",
+        "HC04": "Chuyên viên phân tích dữ liệu. SQL Python Excel. Phân tích doanh thu và hành vi mua hàng. Xây dựng dashboard và giải thích tỷ lệ khách hàng quay lại cho phòng kinh doanh.",
+        "HC05": "Senior analyst. SQL Python Excel. Led a team of analysts, reviewed experiments and maintained sales forecasts. Also implemented customer dashboards and trained junior analysts."
+    },
+    "jobs": {
+        "HJ01": "Customer retention analyst. Required SQL Python Excel. Quantify churn and customer lifetime value. Recommend actions to improve repeat purchase rates.",
+        "HJ02": "Head of Analytics. Required SQL Python Excel. Lead six analysts, define analytics strategy and approve production forecasting methods. Five years of leadership required.",
+        "HJ03": "Data Analyst. Required SQL Python Excel. Build business dashboards, analyze sales revenue and communicate customer purchasing trends.",
+        "HJ04": "Chuyên viên báo cáo kinh doanh. Yêu cầu SQL Python Excel. Phân tích doanh thu, lập báo cáo khách hàng và đánh giá hiệu quả bán hàng.",
+        "HJ05": "Weather analyst. Required SQL Python Excel. Analyze rainfall, air quality and temperature records. Produce environmental forecasts and validate sensor readings."
+    },
+    "purpose": {
+        "HC01\/HJ01": "Different wording, related business meaning",
+        "HC02\/HJ02": "Same skills, different seniority and experience",
+        "HC03\/HJ03": "Keyword-rich but describes writing a glossary, not doing analysis",
+        "HC04\/HJ03": "Cross-language CV and Job",
+        "HC05\/HJ01,HJ02,HJ03,HJ04": "One CV plausibly relates to several jobs; requires human review"
+    }
+}

@@ -154,29 +154,7 @@
                             <textarea id="{{ $field }}" name="{{ $field }}" class="form-control-custom" required rows="5" maxlength="10000">{{ old($field, $form[$field] ?? '') }}</textarea>
                         </div>
                     @endforeach
-                    <div class="col-12 form-group-custom" data-job-skills>
-                        <label class="form-label-custom" for="skills" id="job-skills-label">Kỹ năng yêu cầu</label>
-                        <select id="skills" name="skills[]" class="form-select-custom" required multiple size="6">
-                            @foreach ($options['skills'] as $skill)
-                                <option value="{{ $skill->id }}" @selected(in_array($skill->id, old('skills', $form['skills'] ?? [])))>{{ $skill->name }}</option>
-                            @endforeach
-                        </select>
-                        <div class="job-skill-picker" data-skill-picker hidden>
-                            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
-                                <p class="small text-muted mb-0" id="job-skills-help">Tìm và tích chọn các kỹ năng bắt buộc.</p>
-                                <span class="badge bg-primary-subtle text-primary-emphasis" data-skill-count role="status"></span>
-                            </div>
-                            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-2" data-skill-selected aria-label="Kỹ năng đã chọn"></ul>
-                            <div class="job-skill-search">
-                                <i class="bi bi-search" aria-hidden="true"></i>
-                                <input type="search" id="job-skills-search" class="form-control-custom"
-                                    placeholder="Tìm kỹ năng, ví dụ: Laravel" autocomplete="off"
-                                    aria-labelledby="job-skills-label" aria-describedby="job-skills-help">
-                            </div>
-                            <div class="job-skill-options" data-skill-options role="group" aria-label="Danh sách kỹ năng"></div>
-                            <p class="small text-muted mb-0 mt-2" data-skill-empty hidden>Không tìm thấy kỹ năng phù hợp.</p>
-                        </div>
-                    </div>
+                    <p class="small text-muted mb-0">AI sẽ xác định kỹ năng yêu cầu từ yêu cầu ứng viên sau khi tin được duyệt.</p>
                 </div>
             </section>
         </fieldset>
@@ -202,5 +180,4 @@
     </form>
     @include('employer.component.job-review-modal')
     <script src="{{ asset('recruiter/js/job-salary.js') }}"></script>
-    <script src="{{ asset('recruiter/js/job-skills.js') }}" defer></script>
 @endsection

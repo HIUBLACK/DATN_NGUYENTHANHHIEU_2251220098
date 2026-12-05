@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Jira",
+            "evidence": "Jira"
+        },
+        {
+            "text": "Postman",
+            "evidence": "Postman"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Manual QA",
+            "evidence": "Manual QA Có 2 năm kinh nghiệm chuyên môn"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Báo cáo và xác nhận lỗi phần mềm",
+            "evidence": "Báo cáo và xác nhận lỗi phần mềm"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Báo cáo và xác nhận lỗi phần mềm",
+            "evidence": "Báo cáo và xác nhận lỗi phần mềm"
+        }
+    ],
+    "professional_summary": [
+        {
+            "text": "Báo cáo và xác nhận lỗi phần mềm",
+            "evidence": "Báo cáo và xác nhận lỗi phần mềm"
+        }
+    ],
+    "rejected_claim_count": 5
+}
