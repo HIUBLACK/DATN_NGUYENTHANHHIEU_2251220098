@@ -2625,3 +2625,5 @@
 #64 D:/ĐỒ ÁN TỐT NGHIỆP/Project Đồ Án/VIEJOB_AI_DATN_2026/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('D:///xC4/x90/xE1/xBB/x92 /xC3/x81N T/xE1...')
 #65 {main}
 "} 
+[2026-12-06 14:53:14] local.INFO: Job AI queue trace. {"queue_job_id":661,"queue_uuid":"5a38dad5-c1b3-47f7-8f61-de234de98a7a","queue_attempts":1,"job_version_id":127,"token_hash":"017854e32356","token_matches":true,"attempt_count":0,"status":"pending","error_code":null,"has_result":false,"outcome":"started","database":"db_job"} 
+[2026-12-06 14:53:22] local.INFO: Job AI queue trace. {"queue_job_id":661,"queue_uuid":"5a38dad5-c1b3-47f7-8f61-de234de98a7a","queue_attempts":1,"job_version_id":127,"token_hash":"017854e32356","token_matches":true,"attempt_count":1,"status":"completed","error_code":null,"has_result":true,"outcome":"completed","database":"db_job"} 

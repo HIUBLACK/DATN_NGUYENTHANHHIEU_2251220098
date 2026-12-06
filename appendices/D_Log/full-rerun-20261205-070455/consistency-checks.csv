@@ -1,0 +1,187 @@
+check,sample,status,detail
+job_terminal,JOB01,PASS,completed
+skill_pivot_consistency,JOB01,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB02,PASS,completed
+skill_pivot_consistency,JOB02,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB03,PASS,completed
+skill_pivot_consistency,JOB03,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB04,PASS,completed
+skill_pivot_consistency,JOB04,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB05,PASS,completed
+skill_pivot_consistency,JOB05,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB06,PASS,completed
+skill_pivot_consistency,JOB06,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB07,PASS,completed
+skill_pivot_consistency,JOB07,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB08,PASS,completed
+skill_pivot_consistency,JOB08,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB09,PASS,completed
+skill_pivot_consistency,JOB09,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB10,PASS,completed
+skill_pivot_consistency,JOB10,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB11,PASS,completed
+skill_pivot_consistency,JOB11,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB12,PASS,completed
+skill_pivot_consistency,JOB12,PASS,"Exact normalized skill IDs versus stored pivot"
+job_terminal,JOB13,PASS,completed
+skill_pivot_consistency,JOB13,PASS,"Exact normalized skill IDs versus stored pivot"
+formula_and_null,CV01-JOB01,PASS,v2-required
+formula_and_null,CV01-JOB02,PASS,v2-required
+formula_and_null,CV01-JOB03,PASS,v2-required
+formula_and_null,CV01-JOB04,PASS,v2-required
+formula_and_null,CV01-JOB05,PASS,v2-required
+formula_and_null,CV01-JOB06,PASS,v2-required
+formula_and_null,CV01-JOB07,PASS,v2-required
+formula_and_null,CV01-JOB08,PASS,v2-required
+formula_and_null,CV01-JOB09,PASS,v2-required
+formula_and_null,CV01-JOB10,PASS,v2-required
+formula_and_null,CV01-JOB11,PASS,v2-semantic-only
+formula_and_null,CV01-JOB12,PASS,v2-required
+formula_and_null,CV01-JOB13,PASS,v2-required
+formula_and_null,CV02-JOB01,PASS,v2-required
+formula_and_null,CV02-JOB02,PASS,v2-required
+formula_and_null,CV02-JOB03,PASS,v2-required
+formula_and_null,CV02-JOB04,PASS,v2-required
+formula_and_null,CV02-JOB05,PASS,v2-required
+formula_and_null,CV02-JOB06,PASS,v2-required
+formula_and_null,CV02-JOB07,PASS,v2-required
+formula_and_null,CV02-JOB08,PASS,v2-required
+formula_and_null,CV02-JOB09,PASS,v2-required
+formula_and_null,CV02-JOB10,PASS,v2-required
+formula_and_null,CV02-JOB11,PASS,v2-semantic-only
+formula_and_null,CV02-JOB12,PASS,v2-required
+formula_and_null,CV02-JOB13,PASS,v2-required
+formula_and_null,CV03-JOB01,PASS,v2-required
+formula_and_null,CV03-JOB02,PASS,v2-required
+formula_and_null,CV03-JOB03,PASS,v2-required
+formula_and_null,CV03-JOB04,PASS,v2-required
+formula_and_null,CV03-JOB05,PASS,v2-required
+formula_and_null,CV03-JOB06,PASS,v2-required
+formula_and_null,CV03-JOB07,PASS,v2-required
+formula_and_null,CV03-JOB08,PASS,v2-required
+formula_and_null,CV03-JOB09,PASS,v2-required
+formula_and_null,CV03-JOB10,PASS,v2-required
+formula_and_null,CV03-JOB11,PASS,v2-semantic-only
+formula_and_null,CV03-JOB12,PASS,v2-required
+formula_and_null,CV03-JOB13,PASS,v2-required
+formula_and_null,CV04-JOB01,PASS,v2-required
+formula_and_null,CV04-JOB02,PASS,v2-required
+formula_and_null,CV04-JOB03,PASS,v2-required
+formula_and_null,CV04-JOB04,PASS,v2-required
+formula_and_null,CV04-JOB05,PASS,v2-required
+formula_and_null,CV04-JOB06,PASS,v2-required
+formula_and_null,CV04-JOB07,PASS,v2-required
+formula_and_null,CV04-JOB08,PASS,v2-required
+formula_and_null,CV04-JOB09,PASS,v2-required
+formula_and_null,CV04-JOB10,PASS,v2-required
+formula_and_null,CV04-JOB11,PASS,v2-semantic-only
+formula_and_null,CV04-JOB12,PASS,v2-required
+formula_and_null,CV04-JOB13,PASS,v2-required
+formula_and_null,CV05-JOB01,PASS,v2-required
+formula_and_null,CV05-JOB02,PASS,v2-required
+formula_and_null,CV05-JOB03,PASS,v2-required
+formula_and_null,CV05-JOB04,PASS,v2-required
+formula_and_null,CV05-JOB05,PASS,v2-required
+formula_and_null,CV05-JOB06,PASS,v2-required
+formula_and_null,CV05-JOB07,PASS,v2-required
+formula_and_null,CV05-JOB08,PASS,v2-required
+formula_and_null,CV05-JOB09,PASS,v2-required
+formula_and_null,CV05-JOB10,PASS,v2-required
+formula_and_null,CV05-JOB11,PASS,v2-semantic-only
+formula_and_null,CV05-JOB12,PASS,v2-required
+formula_and_null,CV05-JOB13,PASS,v2-required
+formula_and_null,CV06-JOB01,PASS,v2-required
+formula_and_null,CV06-JOB02,PASS,v2-required
+formula_and_null,CV06-JOB03,PASS,v2-required
+formula_and_null,CV06-JOB04,PASS,v2-required
+formula_and_null,CV06-JOB05,PASS,v2-required
+formula_and_null,CV06-JOB06,PASS,v2-required
+formula_and_null,CV06-JOB07,PASS,v2-required
+formula_and_null,CV06-JOB08,PASS,v2-required
+formula_and_null,CV06-JOB09,PASS,v2-required
+formula_and_null,CV06-JOB10,PASS,v2-required
+formula_and_null,CV06-JOB11,PASS,v2-semantic-only
+formula_and_null,CV06-JOB12,PASS,v2-required
+formula_and_null,CV06-JOB13,PASS,v2-required
+formula_and_null,CV07-JOB01,PASS,v2-required
+formula_and_null,CV07-JOB02,PASS,v2-required
+formula_and_null,CV07-JOB03,PASS,v2-required
+formula_and_null,CV07-JOB04,PASS,v2-required
+formula_and_null,CV07-JOB05,PASS,v2-required
+formula_and_null,CV07-JOB06,PASS,v2-required
+formula_and_null,CV07-JOB07,PASS,v2-required
+formula_and_null,CV07-JOB08,PASS,v2-required
+formula_and_null,CV07-JOB09,PASS,v2-required
+formula_and_null,CV07-JOB10,PASS,v2-required
+formula_and_null,CV07-JOB11,PASS,v2-semantic-only
+formula_and_null,CV07-JOB12,PASS,v2-required
+formula_and_null,CV07-JOB13,PASS,v2-required
+formula_and_null,CV08-JOB01,PASS,v2-required
+formula_and_null,CV08-JOB02,PASS,v2-required
+formula_and_null,CV08-JOB03,PASS,v2-required
+formula_and_null,CV08-JOB04,PASS,v2-required
+formula_and_null,CV08-JOB05,PASS,v2-required
+formula_and_null,CV08-JOB06,PASS,v2-required
+formula_and_null,CV08-JOB07,PASS,v2-required
+formula_and_null,CV08-JOB08,PASS,v2-required
+formula_and_null,CV08-JOB09,PASS,v2-required
+formula_and_null,CV08-JOB10,PASS,v2-required
+formula_and_null,CV08-JOB11,PASS,v2-semantic-only
+formula_and_null,CV08-JOB12,PASS,v2-required
+formula_and_null,CV08-JOB13,PASS,v2-required
+formula_and_null,CV09-JOB01,PASS,v2-required
+formula_and_null,CV09-JOB02,PASS,v2-required
+formula_and_null,CV09-JOB03,PASS,v2-required
+formula_and_null,CV09-JOB04,PASS,v2-required
+formula_and_null,CV09-JOB05,PASS,v2-required
+formula_and_null,CV09-JOB06,PASS,v2-required
+formula_and_null,CV09-JOB07,PASS,v2-required
+formula_and_null,CV09-JOB08,PASS,v2-required
+formula_and_null,CV09-JOB09,PASS,v2-required
+formula_and_null,CV09-JOB10,PASS,v2-required
+formula_and_null,CV09-JOB11,PASS,v2-semantic-only
+formula_and_null,CV09-JOB12,PASS,v2-required
+formula_and_null,CV09-JOB13,PASS,v2-required
+formula_and_null,CV10-JOB01,PASS,v2-required
+formula_and_null,CV10-JOB02,PASS,v2-required
+formula_and_null,CV10-JOB03,PASS,v2-required
+formula_and_null,CV10-JOB04,PASS,v2-required
+formula_and_null,CV10-JOB05,PASS,v2-required
+formula_and_null,CV10-JOB06,PASS,v2-required
+formula_and_null,CV10-JOB07,PASS,v2-required
+formula_and_null,CV10-JOB08,PASS,v2-required
+formula_and_null,CV10-JOB09,PASS,v2-required
+formula_and_null,CV10-JOB10,PASS,v2-required
+formula_and_null,CV10-JOB11,PASS,v2-semantic-only
+formula_and_null,CV10-JOB12,PASS,v2-required
+formula_and_null,CV10-JOB13,PASS,v2-required
+formula_and_null,CV11-JOB01,PASS,v2-required
+formula_and_null,CV11-JOB02,PASS,v2-required
+formula_and_null,CV11-JOB03,PASS,v2-required
+formula_and_null,CV11-JOB04,PASS,v2-required
+formula_and_null,CV11-JOB05,PASS,v2-required
+formula_and_null,CV11-JOB06,PASS,v2-required
+formula_and_null,CV11-JOB07,PASS,v2-required
+formula_and_null,CV11-JOB08,PASS,v2-required
+formula_and_null,CV11-JOB09,PASS,v2-required
+formula_and_null,CV11-JOB10,PASS,v2-required
+formula_and_null,CV11-JOB11,PASS,v2-semantic-only
+formula_and_null,CV11-JOB12,PASS,v2-required
+formula_and_null,CV11-JOB13,PASS,v2-required
+formula_and_null,CV12-JOB01,PASS,v2-required
+formula_and_null,CV12-JOB02,PASS,v2-required
+formula_and_null,CV12-JOB03,PASS,v2-required
+formula_and_null,CV12-JOB04,PASS,v2-required
+formula_and_null,CV12-JOB05,PASS,v2-required
+formula_and_null,CV12-JOB06,PASS,v2-required
+formula_and_null,CV12-JOB07,PASS,v2-required
+formula_and_null,CV12-JOB08,PASS,v2-required
+formula_and_null,CV12-JOB09,PASS,v2-required
+formula_and_null,CV12-JOB10,PASS,v2-required
+formula_and_null,CV12-JOB11,PASS,v2-semantic-only
+formula_and_null,CV12-JOB12,PASS,v2-required
+formula_and_null,CV12-JOB13,PASS,v2-required
+evaluation_matching_consistency,CV01,PASS,"Compare same CV and JobVersion, persisted decimal tolerance 0.01"
+evaluation_matching_consistency,CV06,PASS,"Compare same CV and JobVersion, persisted decimal tolerance 0.01"
+evaluation_matching_consistency,CV10,PASS,"Compare same CV and JobVersion, persisted decimal tolerance 0.01"
+evaluation_matching_consistency,CV11,PASS,"Compare same CV and JobVersion, persisted decimal tolerance 0.01"

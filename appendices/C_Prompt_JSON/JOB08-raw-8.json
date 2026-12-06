@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:06:20.6459623Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"Python\", \"evidence\": \"Sử dụng Python, SQL, Apache Spark và Docker.\"},\n    {\"text\": \"SQL\", \"evidence\": \"Sử dụng Python, SQL, Apache Spark và Docker.\"},\n    {\"text\": \"Apache Spark\", \"evidence\": \"Sử dụng Python, SQL, Apache Spark và Docker.\"},\n    {\"text\": \"Docker\", \"evidence\": \"Sử dụng Python, SQL, Apache Spark và Docker.\"},\n    {\"text\": \"ETL\", \"evidence\": \"Hiểu mô hình dữ liệu, ETL, phân vùng dữ liệu và vận hành pipeline.\"},\n    {\"text\": \"Pipeline\", \"evidence\": \"Hiểu mô hình dữ liệu, ETL, phân vùng dữ liệu và vận hành pipeline.\"},\n    {\"text\": \"Data pipeline\", \"evidence\": \"Xây dựng pipeline ETL xử lý dữ liệu từ nhiều nguồn.\"},\n    {\"text\": \"Batch processing\", \"evidence\": \"Xử lý batch bằng Apache Spark.\"},\n    {\"text\": \"Quality monitoring\", \"evidence\": \"Giám sát chất lượng pipeline.\"},\n    {\"text\": \"Task packaging\", \"evidence\": \"Đóng gói tác vụ.\"},\n    {\"text\": \"Error handling\", \"evidence\": \"Xử lý lỗi.\"},\n    {\"text\": \"Time optimization\", \"evidence\": \"Tối ưu thời gian xử lý.\"}\n], \"professional_roles\": [{\"text\": \"Data Engineer\", \"evidence\": \"Kỹ sư dữ liệu\"}], \"experience_requirements\": [{\"text\": \"2 years\", \"evidence\": \"Có ít nhất 2 năm kinh nghiệm kỹ thuật dữ liệu.\"}], \"education_certifications\": [], \"responsibilities\": [{\"text\": \"Xây dựng pipeline ETL\", \"evidence\": \"Xây dựng pipeline ETL xử lý dữ liệu từ nhiều nguồn.\"}, {\"text\": \"Thiết kế luồng nạp dữ liệu vào kho dữ liệu\", \"evidence\": \"Thiết kế luồng nạp dữ liệu vào kho dữ liệu\"}, {\"text\": \"Xử lý batch bằng Apache Spark\", \"evidence\": \"Xử lý batch bằng Apache Spark\"}, {\"text\": \"Giám sát chất lượng pipeline\", \"evidence\": \"Giám sát chất lượng pipeline\"}, {\"text\": \"Đóng gói tác vụ\", \"evidence\": \"Đóng gói tác vụ\"}, {\"text\": \"Xử lý lỗi\", \"evidence\": \"Xử lý lỗi\"}, {\"text\": \"Tối ưu thời gian xử lý\", \"evidence\": \"Tối ưu thời gian xử lý\"}], \"other_requirements\": [{\"text\": \"Apache Airflow\", \"evidence\": \"Ưu tiên biết Apache Airflow\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8121668500,
+    "load_duration": 2499807700,
+    "prompt_eval_count": 660,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 262012000,
+    "eval_count": 571,
+    "eval_duration": 5351377000
+}

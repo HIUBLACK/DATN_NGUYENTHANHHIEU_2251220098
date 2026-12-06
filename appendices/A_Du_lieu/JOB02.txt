@@ -1,0 +1,43 @@
+Tiêu đề: Senior Backend PHP Developer
+
+Vị trí đề xuất: Senior Backend PHP Developer
+
+Cấp bậc: Senior
+
+Kinh nghiệm: Tối thiểu 5 năm
+
+Mức lương tham khảo: 30–45 triệu
+
+Mô tả công việc: Thiết kế kiến trúc dịch vụ Backend cho hệ thống thương mại điện tử. Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy. Dẫn dắt code review, hướng dẫn lập trình viên và chịu trách nhiệm về triển khai kỹ thuật.
+
+Yêu cầu ứng viên: Tối thiểu 5 năm kinh nghiệm phát triển Backend. Thành thạo PHP, Laravel, MySQL và Git. Có kinh nghiệm thiết kế kiến trúc, tối ưu hiệu năng, xử lý sự cố production và hướng dẫn thành viên trong nhóm. Ưu tiên có kinh nghiệm Redis và Docker.
+
+Quyền lợi: Làm việc toàn thời gian tại Đà Nẵng. Tham gia đào tạo nội bộ, được cấp thiết bị làm việc và hưởng chế độ nghỉ phép, bảo hiểm theo quy định.
+
+Mã kiểm thử: JOB02
+
+Số lượng: 1
+
+Hình thức làm việc: Tại văn phòng (Onsite)
+
+Địa điểm: Đà Nẵng (chọn phường hợp lệ trên form)
+
+Hạn nộp: Chọn cùng một ngày trong tương lai, ví dụ 31/01/2027 nếu còn hợp lệ.
+
+Chuyên môn đề xuất: Backend
+
+Lĩnh vực đề xuất: Phần mềm / Công nghệ thông tin (chọn mục phù hợp trong danh mục)
+
+Loại việc làm: Toàn thời gian
+
+Lương tối thiểu VND/tháng: 30000000
+
+Lương tối đa VND/tháng: 45000000
+
+Kinh nghiệm tối thiểu (năm): 5
+
+Kinh nghiệm tối đa (năm): Không giới hạn nếu form cho phép
+
+Tên kỹ năng cần đối chiếu (không nhập form): PHP, Laravel, MySQL, Git; Redis, Docker
+
+Ghi chú kiểm thử: Chỉ lấy tên/alias trong mục yêu cầu; cả kỹ năng ghi là ưu tiên có thể được tính. Danh sách gợi ý chưa xác nhận với JobCatalog.

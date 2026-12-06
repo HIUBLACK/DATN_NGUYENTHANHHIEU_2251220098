@@ -1,0 +1,1733 @@
+{
+    "JOB01": {
+        "job_id": 1,
+        "version_id": 1,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng MySQL để thiết kế bảng và truy vấn.",
+                    "evidence": "Sử dụng MySQL để thiết kế bảng và truy vấn.",
+                    "skill_id": 102,
+                    "name": "MySQL"
+                },
+                {
+                    "text": "Thành thạo Git trong quy trình làm việc nhóm.",
+                    "evidence": "Thành thạo Git trong quy trình làm việc nhóm.",
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "text": "Ưu tiên có kinh nghiệm Docker và Redis.",
+                    "evidence": "Ưu tiên có kinh nghiệm Docker và Redis.",
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "text": "Ưu tiên có kinh nghiệm Docker và Redis.",
+                    "evidence": "Ưu tiên có kinh nghiệm Docker và Redis.",
+                    "skill_id": 104,
+                    "name": "Redis"
+                },
+                {
+                    "text": "Có từ 1 đến 2 năm kinh nghiệm phát triển Backend với PHP và Laravel.",
+                    "evidence": "Có từ 1 đến 2 năm kinh nghiệm phát triển Backend với PHP và Laravel.",
+                    "skill_id": 101,
+                    "name": "Laravel",
+                    "source": "catalog_evidence"
+                },
+                {
+                    "text": "Có từ 1 đến 2 năm kinh nghiệm phát triển Backend với PHP và Laravel.",
+                    "evidence": "Có từ 1 đến 2 năm kinh nghiệm phát triển Backend với PHP và Laravel.",
+                    "skill_id": 100,
+                    "name": "PHP",
+                    "source": "catalog_evidence"
+                }
+            ],
+            "professional_roles": [],
+            "experience_requirements": [
+                {
+                    "text": "1 đến 2 năm kinh nghiệm phát triển Backend với PHP và Laravel",
+                    "evidence": "Có từ 1 đến 2 năm kinh nghiệm phát triển Backend với PHP và Laravel."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Phát triển RESTful API cho hệ thống quản lý đơn hàng",
+                    "evidence": "Phát triển RESTful API cho hệ thống quản lý đơn hàng."
+                },
+                {
+                    "text": "Thiết kế truy vấn, kiểm tra dữ liệu và sửa lỗi nghiệp vụ",
+                    "evidence": "Thiết kế truy vấn, kiểm tra dữ liệu và sửa lỗi nghiệp vụ."
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 17,
+            "rejected_claim_counts": {
+                "required_skills": 7,
+                "professional_roles": 4,
+                "experience_requirements": 4,
+                "responsibilities": 2
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [
+                    101,
+                    100
+                ],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 1,
+                "job_position_id": 2,
+                "position": "Lập trình viên PHP",
+                "job_specialization_id": 2,
+                "specialization": "Backend Developer",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 2,
+                "job_version_id": 1,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:12.314017Z",
+                "updated_at": "2026-12-05T07:05:12.314017Z"
+            },
+            {
+                "id": 6,
+                "job_version_id": 1,
+                "skill_id": 100,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:12.319348Z",
+                "updated_at": "2026-12-05T07:05:12.319348Z"
+            },
+            {
+                "id": 5,
+                "job_version_id": 1,
+                "skill_id": 101,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:12.318071Z",
+                "updated_at": "2026-12-05T07:05:12.318071Z"
+            },
+            {
+                "id": 1,
+                "job_version_id": 1,
+                "skill_id": 102,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:12.311919Z",
+                "updated_at": "2026-12-05T07:05:12.311919Z"
+            },
+            {
+                "id": 4,
+                "job_version_id": 1,
+                "skill_id": 104,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:12.316783Z",
+                "updated_at": "2026-12-05T07:05:12.316783Z"
+            },
+            {
+                "id": 3,
+                "job_version_id": 1,
+                "skill_id": 105,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:12.315424Z",
+                "updated_at": "2026-12-05T07:05:12.315424Z"
+            }
+        ]
+    },
+    "JOB02": {
+        "job_id": 2,
+        "version_id": 2,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "text": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "skill_id": 101,
+                    "name": "Laravel"
+                },
+                {
+                    "text": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "skill_id": 102,
+                    "name": "MySQL"
+                },
+                {
+                    "text": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, MySQL và Git.",
+                    "skill_id": 100,
+                    "name": "PHP"
+                },
+                {
+                    "text": "Ưu tiên có kinh nghiệm Redis và Docker.",
+                    "evidence": "Ưu tiên có kinh nghiệm Redis và Docker.",
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "text": "Ưu tiên có kinh nghiệm Redis và Docker.",
+                    "evidence": "Ưu tiên có kinh nghiệm Redis và Docker.",
+                    "skill_id": 104,
+                    "name": "Redis"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Lập trình viên PHP",
+                    "evidence": "Lập trình viên PHP"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "5 năm kinh nghiệm phát triển Backend",
+                    "evidence": "Tối thiểu 5 năm kinh nghiệm phát triển Backend."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Thiết kế kiến trúc dịch vụ Backend cho hệ thống thương mại điện tử",
+                    "evidence": "Thiết kế kiến trúc dịch vụ Backend cho hệ thống thương mại điện tử."
+                },
+                {
+                    "text": "Tối ưu truy vấn",
+                    "evidence": "Tối ưu truy vấn, xử lý giao dịch đồng thời và bảo đảm độ tin cậy."
+                },
+                {
+                    "text": "Dẫn dắt code review",
+                    "evidence": "Dẫn dắt code review, hướng dẫn lập trình viên và chịu trách nhiệm về triển khai kỹ thuật."
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 10,
+            "rejected_claim_counts": {
+                "required_skills": 6,
+                "responsibilities": 4
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 2,
+                "job_position_id": 2,
+                "position": "Lập trình viên PHP",
+                "job_specialization_id": 2,
+                "specialization": "Backend Developer",
+                "job_level_id": 4,
+                "level": "Senior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 7,
+                "job_version_id": 2,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:23.090194Z",
+                "updated_at": "2026-12-05T07:05:23.090194Z"
+            },
+            {
+                "id": 10,
+                "job_version_id": 2,
+                "skill_id": 100,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:23.094683Z",
+                "updated_at": "2026-12-05T07:05:23.094683Z"
+            },
+            {
+                "id": 8,
+                "job_version_id": 2,
+                "skill_id": 101,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:23.091848Z",
+                "updated_at": "2026-12-05T07:05:23.091848Z"
+            },
+            {
+                "id": 9,
+                "job_version_id": 2,
+                "skill_id": 102,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:23.093307Z",
+                "updated_at": "2026-12-05T07:05:23.093307Z"
+            },
+            {
+                "id": 12,
+                "job_version_id": 2,
+                "skill_id": 104,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:23.098058Z",
+                "updated_at": "2026-12-05T07:05:23.098058Z"
+            },
+            {
+                "id": 11,
+                "job_version_id": 2,
+                "skill_id": 105,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:23.096152Z",
+                "updated_at": "2026-12-05T07:05:23.096152Z"
+            }
+        ]
+    },
+    "JOB03": {
+        "job_id": 3,
+        "version_id": 3,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "evidence": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "skill_id": 108,
+                    "name": "CSS"
+                },
+                {
+                    "text": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "evidence": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "skill_id": 5,
+                    "name": "HTML"
+                },
+                {
+                    "text": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "evidence": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "skill_id": 123,
+                    "name": "JavaScript"
+                },
+                {
+                    "text": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "evidence": "Sử dụng HTML, CSS, JavaScript và React.",
+                    "skill_id": 106,
+                    "name": "React"
+                },
+                {
+                    "text": "Ưu tiên biết TypeScript.",
+                    "evidence": "Ưu tiên biết TypeScript.",
+                    "skill_id": 107,
+                    "name": "TypeScript"
+                }
+            ],
+            "professional_roles": [],
+            "experience_requirements": [
+                {
+                    "text": "1 năm kinh nghiệm Frontend",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm Frontend."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Xây dựng giao diện quản lý sản phẩm và đơn hàng",
+                    "evidence": "Xây dựng giao diện quản lý sản phẩm và đơn hàng."
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 14,
+            "rejected_claim_counts": {
+                "required_skills": 7,
+                "professional_roles": 1,
+                "responsibilities": 6
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 3,
+                "job_position_id": 100,
+                "position": "Lập trình viên Frontend",
+                "job_specialization_id": 100,
+                "specialization": "Frontend Developer",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 14,
+                "job_version_id": 3,
+                "skill_id": 5,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:33.035147Z",
+                "updated_at": "2026-12-05T07:05:33.035147Z"
+            },
+            {
+                "id": 16,
+                "job_version_id": 3,
+                "skill_id": 106,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:33.038646Z",
+                "updated_at": "2026-12-05T07:05:33.038646Z"
+            },
+            {
+                "id": 17,
+                "job_version_id": 3,
+                "skill_id": 107,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:33.040643Z",
+                "updated_at": "2026-12-05T07:05:33.040643Z"
+            },
+            {
+                "id": 13,
+                "job_version_id": 3,
+                "skill_id": 108,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:33.033274Z",
+                "updated_at": "2026-12-05T07:05:33.033274Z"
+            },
+            {
+                "id": 15,
+                "job_version_id": 3,
+                "skill_id": 123,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:33.036980Z",
+                "updated_at": "2026-12-05T07:05:33.036980Z"
+            }
+        ]
+    },
+    "JOB04": {
+        "job_id": 4,
+        "version_id": 4,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "text": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "skill_id": 101,
+                    "name": "Laravel"
+                },
+                {
+                    "text": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "skill_id": 102,
+                    "name": "MySQL"
+                },
+                {
+                    "text": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "skill_id": 100,
+                    "name": "PHP"
+                },
+                {
+                    "text": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "evidence": "Thành thạo PHP, Laravel, React, MySQL và Git.",
+                    "skill_id": 106,
+                    "name": "React"
+                },
+                {
+                    "text": "Ưu tiên có kinh nghiệm Docker và TypeScript.",
+                    "evidence": "Ưu tiên có kinh nghiệm Docker và TypeScript.",
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "text": "Ưu tiên có kinh nghiệm Docker và TypeScript.",
+                    "evidence": "Ưu tiên có kinh nghiệm Docker và TypeScript.",
+                    "skill_id": 107,
+                    "name": "TypeScript"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Lập trình viên Fullstack",
+                    "evidence": "Lập trình viên Fullstack"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có từ 2 năm kinh nghiệm phát triển web Fullstack",
+                    "evidence": "Có từ 2 năm kinh nghiệm phát triển web Fullstack"
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho",
+                    "evidence": "Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho"
+                },
+                {
+                    "text": "Phát triển REST API",
+                    "evidence": "Phát triển REST API"
+                },
+                {
+                    "text": "Thực hiện kiểm thử tích hợp",
+                    "evidence": "Thực hiện kiểm thử tích hợp"
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 4,
+            "rejected_claim_counts": {
+                "required_skills": 1,
+                "responsibilities": 3
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 4,
+                "job_position_id": 102,
+                "position": "Lập trình viên Fullstack",
+                "job_specialization_id": 101,
+                "specialization": "Fullstack Developer",
+                "job_level_id": 6,
+                "level": "Middle",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 18,
+                "job_version_id": 4,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:40.760313Z",
+                "updated_at": "2026-12-05T07:05:40.760313Z"
+            },
+            {
+                "id": 21,
+                "job_version_id": 4,
+                "skill_id": 100,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:40.765582Z",
+                "updated_at": "2026-12-05T07:05:40.765582Z"
+            },
+            {
+                "id": 19,
+                "job_version_id": 4,
+                "skill_id": 101,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:40.762245Z",
+                "updated_at": "2026-12-05T07:05:40.762245Z"
+            },
+            {
+                "id": 20,
+                "job_version_id": 4,
+                "skill_id": 102,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:40.764003Z",
+                "updated_at": "2026-12-05T07:05:40.764003Z"
+            },
+            {
+                "id": 23,
+                "job_version_id": 4,
+                "skill_id": 105,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:40.769671Z",
+                "updated_at": "2026-12-05T07:05:40.769671Z"
+            },
+            {
+                "id": 22,
+                "job_version_id": 4,
+                "skill_id": 106,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:40.767896Z",
+                "updated_at": "2026-12-05T07:05:40.767896Z"
+            },
+            {
+                "id": 24,
+                "job_version_id": 4,
+                "skill_id": 107,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:40.771165Z",
+                "updated_at": "2026-12-05T07:05:40.771165Z"
+            }
+        ]
+    },
+    "JOB05": {
+        "job_id": 5,
+        "version_id": 5,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Ưu tiên biết Firebase.",
+                    "evidence": "Ưu tiên biết Firebase.",
+                    "skill_id": 166,
+                    "name": "Firebase"
+                },
+                {
+                    "text": "Hiểu vòng đời widget, bất đồng bộ và tích hợp REST API.",
+                    "evidence": "Hiểu vòng đời widget, bất đồng bộ và tích hợp REST API.",
+                    "skill_id": 103,
+                    "name": "REST API"
+                },
+                {
+                    "text": "Có ít nhất 1 năm kinh nghiệm Flutter.",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm Flutter.",
+                    "skill_id": 116,
+                    "name": "Flutter",
+                    "source": "catalog_evidence"
+                },
+                {
+                    "text": "Sử dụng Dart, Flutter và Git.",
+                    "evidence": "Sử dụng Dart, Flutter và Git.",
+                    "skill_id": 117,
+                    "name": "Dart",
+                    "source": "catalog_evidence"
+                },
+                {
+                    "text": "Sử dụng Dart, Flutter và Git.",
+                    "evidence": "Sử dụng Dart, Flutter và Git.",
+                    "skill_id": 2,
+                    "name": "Git",
+                    "source": "catalog_evidence"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Lập trình viên Mobile",
+                    "evidence": "Lập trình viên Mobile"
+                },
+                {
+                    "text": "Mobile Developer",
+                    "evidence": "Mobile Developer"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "1 năm kinh nghiệm Flutter",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm Flutter."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS.",
+                    "evidence": "Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS."
+                },
+                {
+                    "text": "Xây dựng màn hình, điều hướng, quản lý trạng thái và tích hợp API.",
+                    "evidence": "Xây dựng màn hình, điều hướng, quản lý trạng thái và tích hợp API."
+                },
+                {
+                    "text": "Xử lý thông báo, lưu dữ liệu cục bộ và kiểm thử trên thiết bị.",
+                    "evidence": "Xử lý thông báo, lưu dữ liệu cục bộ và kiểm thử trên thiết bị."
+                }
+            ],
+            "other_requirements": [
+                {
+                    "text": "Android",
+                    "evidence": "Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS."
+                },
+                {
+                    "text": "iOS",
+                    "evidence": "Phát triển ứng dụng di động quản lý lịch hẹn trên Android và iOS."
+                }
+            ],
+            "preferred_skills": [],
+            "rejected_claim_count": 7,
+            "rejected_claim_counts": {
+                "required_skills": 7
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [
+                    116,
+                    117,
+                    2
+                ],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 5,
+                "job_position_id": 103,
+                "position": "Lập trình viên Mobile",
+                "job_specialization_id": 102,
+                "specialization": "Mobile Developer",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 29,
+                "job_version_id": 5,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:49.830657Z",
+                "updated_at": "2026-12-05T07:05:49.830657Z"
+            },
+            {
+                "id": 26,
+                "job_version_id": 5,
+                "skill_id": 103,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:49.825943Z",
+                "updated_at": "2026-12-05T07:05:49.825943Z"
+            },
+            {
+                "id": 27,
+                "job_version_id": 5,
+                "skill_id": 116,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:49.827447Z",
+                "updated_at": "2026-12-05T07:05:49.827447Z"
+            },
+            {
+                "id": 28,
+                "job_version_id": 5,
+                "skill_id": 117,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:49.829040Z",
+                "updated_at": "2026-12-05T07:05:49.829040Z"
+            },
+            {
+                "id": 25,
+                "job_version_id": 5,
+                "skill_id": 166,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:49.824298Z",
+                "updated_at": "2026-12-05T07:05:49.824298Z"
+            }
+        ]
+    },
+    "JOB06": {
+        "job_id": 6,
+        "version_id": 6,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng C#, Unity và Git.",
+                    "evidence": "Sử dụng C#, Unity và Git.",
+                    "skill_id": 124,
+                    "name": "C#"
+                },
+                {
+                    "text": "Sử dụng C#, Unity và Git.",
+                    "evidence": "Sử dụng C#, Unity và Git.",
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "text": "Sử dụng C#, Unity và Git.",
+                    "evidence": "Sử dụng C#, Unity và Git.",
+                    "skill_id": 149,
+                    "name": "Unity"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Lập trình viên Game",
+                    "evidence": "Lập trình viên Game"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "1 năm kinh nghiệm phát triển game",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm phát triển game"
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Phát triển trò chơi 2D và 3D",
+                    "evidence": "Phát triển trò chơi 2D và 3D, xây dựng gameplay, điều khiển nhân vật và xử lý va chạm"
+                },
+                {
+                    "text": "Tối ưu tài nguyên",
+                    "evidence": "Tối ưu tài nguyên"
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 13,
+            "rejected_claim_counts": {
+                "required_skills": 7,
+                "responsibilities": 5,
+                "other_requirements": 1
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 6,
+                "job_position_id": 120,
+                "position": "Lập trình viên Game",
+                "job_specialization_id": 103,
+                "specialization": "Game Developer",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 31,
+                "job_version_id": 6,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:58.980213Z",
+                "updated_at": "2026-12-05T07:05:58.980213Z"
+            },
+            {
+                "id": 30,
+                "job_version_id": 6,
+                "skill_id": 124,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:58.978495Z",
+                "updated_at": "2026-12-05T07:05:58.978495Z"
+            },
+            {
+                "id": 32,
+                "job_version_id": 6,
+                "skill_id": 149,
+                "is_required": true,
+                "created_at": "2026-12-05T07:05:58.981879Z",
+                "updated_at": "2026-12-05T07:05:58.981879Z"
+            }
+        ]
+    },
+    "JOB07": {
+        "job_id": 7,
+        "version_id": 7,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 143,
+                    "name": "Excel"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 119,
+                    "name": "Power BI"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 118,
+                    "name": "Python"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "evidence": "Sử dụng Python, SQL, Excel và Power BI.",
+                    "skill_id": 114,
+                    "name": "SQL"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Chuyên viên phân tích dữ liệu",
+                    "evidence": "Chuyên viên phân tích dữ liệu"
+                },
+                {
+                    "text": "Data Analyst",
+                    "evidence": "Data Analyst"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có ít nhất 1 năm kinh nghiệm phân tích dữ liệu",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm phân tích dữ liệu."
+                },
+                {
+                    "text": "Ưu tiên biết thống kê ứng dụng hoặc phân tích nhóm khách hàng",
+                    "evidence": "Ưu tiên biết thống kê ứng dụng hoặc phân tích nhóm khách hàng."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Phân tích dữ liệu bán hàng và hành vi khách hàng",
+                    "evidence": "Phân tích dữ liệu bán hàng và hành vi khách hàng."
+                },
+                {
+                    "text": "Xây dựng báo cáo doanh thu",
+                    "evidence": "Xây dựng báo cáo doanh thu, theo dõi KPI, phân tích xu hướng và trình bày đề xuất cải thiện hoạt động kinh doanh."
+                },
+                {
+                    "text": "Làm sạch dữ liệu",
+                    "evidence": "Làm sạch dữ liệu và kiểm tra chất lượng số liệu."
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 7,
+            "rejected_claim_counts": {
+                "required_skills": 3,
+                "responsibilities": 4
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [
+                    "Có khả năng trực quan hóa dữ liệu, phân tích chỉ số kinh doanh và truyền đạt kết quả.",
+                    "Có ít nhất 1 năm kinh nghiệm phân tích dữ liệu.",
+                    "Ưu tiên biết thống kê ứng dụng hoặc phân tích nhóm khách hàng."
+                ],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 7,
+                "job_position_id": 110,
+                "position": "Chuyên viên phân tích dữ liệu",
+                "job_specialization_id": 109,
+                "specialization": "Data Analyst",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 36,
+                "job_version_id": 7,
+                "skill_id": 114,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:11.384214Z",
+                "updated_at": "2026-12-05T07:06:11.384214Z"
+            },
+            {
+                "id": 35,
+                "job_version_id": 7,
+                "skill_id": 118,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:11.382876Z",
+                "updated_at": "2026-12-05T07:06:11.382876Z"
+            },
+            {
+                "id": 34,
+                "job_version_id": 7,
+                "skill_id": 119,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:11.381363Z",
+                "updated_at": "2026-12-05T07:06:11.381363Z"
+            },
+            {
+                "id": 33,
+                "job_version_id": 7,
+                "skill_id": 143,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:11.379641Z",
+                "updated_at": "2026-12-05T07:06:11.379641Z"
+            }
+        ]
+    },
+    "JOB08": {
+        "job_id": 8,
+        "version_id": 8,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "evidence": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "skill_id": 182,
+                    "name": "Apache Spark"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "evidence": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "evidence": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "skill_id": 118,
+                    "name": "Python"
+                },
+                {
+                    "text": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "evidence": "Sử dụng Python, SQL, Apache Spark và Docker.",
+                    "skill_id": 114,
+                    "name": "SQL"
+                },
+                {
+                    "text": "Ưu tiên biết Apache Airflow.",
+                    "evidence": "Ưu tiên biết Apache Airflow.",
+                    "skill_id": 183,
+                    "name": "Apache Airflow",
+                    "source": "catalog_evidence"
+                }
+            ],
+            "professional_roles": [],
+            "experience_requirements": [],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Xây dựng pipeline ETL",
+                    "evidence": "Xây dựng pipeline ETL xử lý dữ liệu từ nhiều nguồn."
+                },
+                {
+                    "text": "Thiết kế luồng nạp dữ liệu vào kho dữ liệu",
+                    "evidence": "Thiết kế luồng nạp dữ liệu vào kho dữ liệu"
+                },
+                {
+                    "text": "Đóng gói tác vụ",
+                    "evidence": "Đóng gói tác vụ"
+                }
+            ],
+            "other_requirements": [
+                {
+                    "text": "Apache Airflow",
+                    "evidence": "Ưu tiên biết Apache Airflow"
+                }
+            ],
+            "preferred_skills": [],
+            "rejected_claim_count": 13,
+            "rejected_claim_counts": {
+                "required_skills": 7,
+                "professional_roles": 1,
+                "experience_requirements": 1,
+                "responsibilities": 4
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [
+                    183
+                ],
+                "unmapped_claims": [
+                    "Hiểu mô hình dữ liệu, ETL, phân vùng dữ liệu và vận hành pipeline."
+                ],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 8,
+                "job_position_id": 109,
+                "position": "Kỹ sư dữ liệu",
+                "job_specialization_id": 110,
+                "specialization": "Data Engineer",
+                "job_level_id": 6,
+                "level": "Middle",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 38,
+                "job_version_id": 8,
+                "skill_id": 105,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:20.662667Z",
+                "updated_at": "2026-12-05T07:06:20.662667Z"
+            },
+            {
+                "id": 40,
+                "job_version_id": 8,
+                "skill_id": 114,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:20.666256Z",
+                "updated_at": "2026-12-05T07:06:20.666256Z"
+            },
+            {
+                "id": 39,
+                "job_version_id": 8,
+                "skill_id": 118,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:20.664225Z",
+                "updated_at": "2026-12-05T07:06:20.664225Z"
+            },
+            {
+                "id": 37,
+                "job_version_id": 8,
+                "skill_id": 182,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:20.661256Z",
+                "updated_at": "2026-12-05T07:06:20.661256Z"
+            },
+            {
+                "id": 41,
+                "job_version_id": 8,
+                "skill_id": 183,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:20.667940Z",
+                "updated_at": "2026-12-05T07:06:20.667940Z"
+            }
+        ]
+    },
+    "JOB09": {
+        "job_id": 9,
+        "version_id": 9,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng SQL, Postman và Git.",
+                    "evidence": "Sử dụng SQL, Postman và Git.",
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "text": "Sử dụng SQL, Postman và Git.",
+                    "evidence": "Sử dụng SQL, Postman và Git.",
+                    "skill_id": 115,
+                    "name": "Postman"
+                },
+                {
+                    "text": "Sử dụng SQL, Postman và Git.",
+                    "evidence": "Sử dụng SQL, Postman và Git.",
+                    "skill_id": 114,
+                    "name": "SQL"
+                },
+                {
+                    "text": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.",
+                    "evidence": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.",
+                    "skill_id": 122,
+                    "name": "Selenium",
+                    "source": "catalog_evidence"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Kỹ sư kiểm thử phần mềm",
+                    "evidence": "Kỹ sư kiểm thử phần mềm"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm",
+                    "evidence": "Có ít nhất 1 năm kinh nghiệm kiểm thử phần mềm."
+                }
+            ],
+            "education_certifications": [
+                {
+                    "text": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium.",
+                    "evidence": "Ưu tiên có chứng chỉ ISTQB Foundation hoặc kinh nghiệm Selenium."
+                }
+            ],
+            "responsibilities": [
+                {
+                    "text": "Phân tích yêu cầu",
+                    "evidence": "Phân tích yêu cầu, xây dựng test case cho ứng dụng web và API."
+                },
+                {
+                    "text": "Thực hiện kiểm thử chức năng",
+                    "evidence": "Thực hiện kiểm thử chức năng, hồi quy và kiểm tra dữ liệu."
+                },
+                {
+                    "text": "Ghi nhận lỗi có bước tái hiện",
+                    "evidence": "Ghi nhận lỗi có bước tái hiện"
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 11,
+            "rejected_claim_counts": {
+                "required_skills": 5,
+                "responsibilities": 4,
+                "other_requirements": 2
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [
+                    122
+                ],
+                "unmapped_claims": [
+                    "Hiểu vòng đời lỗi, thiết kế test case và kiểm thử API."
+                ],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 9,
+                "job_position_id": 107,
+                "position": "Kỹ sư kiểm thử phần mềm",
+                "job_specialization_id": 105,
+                "specialization": "Manual Tester",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 42,
+                "job_version_id": 9,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:30.945904Z",
+                "updated_at": "2026-12-05T07:06:30.945904Z"
+            },
+            {
+                "id": 44,
+                "job_version_id": 9,
+                "skill_id": 114,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:30.949271Z",
+                "updated_at": "2026-12-05T07:06:30.949271Z"
+            },
+            {
+                "id": 43,
+                "job_version_id": 9,
+                "skill_id": 115,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:30.947694Z",
+                "updated_at": "2026-12-05T07:06:30.947694Z"
+            },
+            {
+                "id": 45,
+                "job_version_id": 9,
+                "skill_id": 122,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:30.950839Z",
+                "updated_at": "2026-12-05T07:06:30.950839Z"
+            }
+        ]
+    },
+    "JOB10": {
+        "job_id": 10,
+        "version_id": 10,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "text": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "text": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "skill_id": 110,
+                    "name": "Kubernetes"
+                },
+                {
+                    "text": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git.",
+                    "skill_id": 109,
+                    "name": "Linux"
+                },
+                {
+                    "text": "Ưu tiên biết Jenkins hoặc Prometheus.",
+                    "evidence": "Ưu tiên biết Jenkins hoặc Prometheus.",
+                    "skill_id": 144,
+                    "name": "Jenkins"
+                },
+                {
+                    "text": "Ưu tiên biết Jenkins hoặc Prometheus.",
+                    "evidence": "Ưu tiên biết Jenkins hoặc Prometheus.",
+                    "skill_id": 176,
+                    "name": "Prometheus"
+                }
+            ],
+            "professional_roles": [],
+            "experience_requirements": [
+                {
+                    "text": "2 năm kinh nghiệm",
+                    "evidence": "Có ít nhất 2 năm kinh nghiệm DevOps hoặc vận hành hệ thống."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Xây dựng và vận hành CI\/CD cho ứng dụng web",
+                    "evidence": "Xây dựng và vận hành CI\/CD cho ứng dụng web."
+                },
+                {
+                    "text": "Quản lý môi trường Linux",
+                    "evidence": "Quản lý môi trường Linux, đóng gói dịch vụ, triển khai lên Kubernetes và giám sát hệ thống."
+                },
+                {
+                    "text": "Xử lý sự cố",
+                    "evidence": "Xử lý sự cố, quản lý cấu hình và cải thiện quy trình phát hành."
+                }
+            ],
+            "other_requirements": [
+                {
+                    "text": "Linux",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git."
+                },
+                {
+                    "text": "Docker",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git."
+                },
+                {
+                    "text": "Kubernetes",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git."
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Sử dụng Linux, Docker, Kubernetes và Git."
+                }
+            ],
+            "preferred_skills": [],
+            "rejected_claim_count": 11,
+            "rejected_claim_counts": {
+                "required_skills": 6,
+                "professional_roles": 1,
+                "responsibilities": 4
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 10,
+                "job_position_id": 108,
+                "position": "Kỹ sư DevOps",
+                "job_specialization_id": 112,
+                "specialization": "DevOps Engineer",
+                "job_level_id": 6,
+                "level": "Middle",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 47,
+                "job_version_id": 10,
+                "skill_id": 2,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:41.850527Z",
+                "updated_at": "2026-12-05T07:06:41.850527Z"
+            },
+            {
+                "id": 46,
+                "job_version_id": 10,
+                "skill_id": 105,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:41.848691Z",
+                "updated_at": "2026-12-05T07:06:41.848691Z"
+            },
+            {
+                "id": 49,
+                "job_version_id": 10,
+                "skill_id": 109,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:41.853382Z",
+                "updated_at": "2026-12-05T07:06:41.853382Z"
+            },
+            {
+                "id": 48,
+                "job_version_id": 10,
+                "skill_id": 110,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:41.851971Z",
+                "updated_at": "2026-12-05T07:06:41.851971Z"
+            },
+            {
+                "id": 50,
+                "job_version_id": 10,
+                "skill_id": 144,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:41.854661Z",
+                "updated_at": "2026-12-05T07:06:41.854661Z"
+            },
+            {
+                "id": 51,
+                "job_version_id": 10,
+                "skill_id": 176,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:41.856120Z",
+                "updated_at": "2026-12-05T07:06:41.856120Z"
+            }
+        ]
+    },
+    "JOB11": {
+        "job_id": 11,
+        "version_id": 11,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [],
+            "professional_roles": [
+                {
+                    "text": "Chuyên viên phân tích nghiệp vụ",
+                    "evidence": "Chuyên viên phân tích nghiệp vụ"
+                },
+                {
+                    "text": "Business Analyst",
+                    "evidence": "Business Analyst"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi",
+                    "evidence": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi"
+                }
+            ],
+            "education_certifications": [
+                {
+                    "text": "Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan",
+                    "evidence": "Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan"
+                }
+            ],
+            "responsibilities": [
+                {
+                    "text": "Tiếp nhận nhu cầu nghiệp vụ",
+                    "evidence": "Tiếp nhận nhu cầu nghiệp vụ"
+                }
+            ],
+            "other_requirements": [
+                {
+                    "text": "Không yêu cầu kỹ năng công nghệ cụ thể",
+                    "evidence": "Không yêu cầu kỹ năng công nghệ cụ thể"
+                }
+            ],
+            "preferred_skills": [],
+            "rejected_claim_count": 2,
+            "rejected_claim_counts": {
+                "responsibilities": 2
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "none",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": "no_required_skills",
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 11,
+                "job_position_id": 117,
+                "position": "Chuyên viên phân tích nghiệp vụ",
+                "job_specialization_id": 118,
+                "specialization": "Business Analyst",
+                "job_level_id": 2,
+                "level": "Fresher",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": []
+    },
+    "JOB12": {
+        "job_id": 12,
+        "version_id": 12,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [
+                {
+                    "text": "Có kinh nghiệm ReactJS và JavaScript (JS).",
+                    "evidence": "Có kinh nghiệm ReactJS và JavaScript (JS).",
+                    "skill_id": 106,
+                    "name": "React"
+                },
+                {
+                    "text": "Có kinh nghiệm ReactJS và JavaScript (JS).",
+                    "evidence": "Có kinh nghiệm ReactJS và JavaScript (JS).",
+                    "skill_id": 123,
+                    "name": "JavaScript"
+                },
+                {
+                    "text": "Biết TypeScript là một lợi thế.",
+                    "evidence": "Biết TypeScript là một lợi thế.",
+                    "skill_id": 107,
+                    "name": "TypeScript"
+                },
+                {
+                    "text": "Sử dụng GitHub để phối hợp nhóm.",
+                    "evidence": "Sử dụng GitHub để phối hợp nhóm.",
+                    "skill_id": 3,
+                    "name": "GitHub"
+                }
+            ],
+            "professional_roles": [],
+            "experience_requirements": [
+                {
+                    "text": "Biết TypeScript là một lợi thế",
+                    "evidence": "Biết TypeScript là một lợi thế."
+                }
+            ],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Xây dựng giao diện web",
+                    "evidence": "Xây dựng giao diện web, cải thiện trải nghiệm người dùng và phối hợp với nhóm phát triển."
+                }
+            ],
+            "other_requirements": [
+                {
+                    "text": "PHP",
+                    "evidence": "Mô tả nhiệm vụ có nhắc PHP nhưng không yêu cầu ứng viên biết PHP."
+                }
+            ],
+            "preferred_skills": [],
+            "rejected_claim_count": 4,
+            "rejected_claim_counts": {
+                "professional_roles": 1,
+                "experience_requirements": 1,
+                "responsibilities": 2
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "required",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 12,
+                "job_position_id": 100,
+                "position": "Lập trình viên Frontend",
+                "job_specialization_id": 100,
+                "specialization": "Frontend Developer",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": [
+            {
+                "id": 55,
+                "job_version_id": 12,
+                "skill_id": 3,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:56.309678Z",
+                "updated_at": "2026-12-05T07:06:56.309678Z"
+            },
+            {
+                "id": 52,
+                "job_version_id": 12,
+                "skill_id": 106,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:56.304606Z",
+                "updated_at": "2026-12-05T07:06:56.304606Z"
+            },
+            {
+                "id": 54,
+                "job_version_id": 12,
+                "skill_id": 107,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:56.308163Z",
+                "updated_at": "2026-12-05T07:06:56.308163Z"
+            },
+            {
+                "id": 53,
+                "job_version_id": 12,
+                "skill_id": 123,
+                "is_required": true,
+                "created_at": "2026-12-05T07:06:56.306642Z",
+                "updated_at": "2026-12-05T07:06:56.306642Z"
+            }
+        ]
+    },
+    "JOB13": {
+        "job_id": 13,
+        "version_id": 13,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [],
+            "professional_roles": [
+                {
+                    "text": "Lập trình viên Backend",
+                    "evidence": "Lập trình viên Backend"
+                }
+            ],
+            "experience_requirements": [],
+            "education_certifications": [],
+            "responsibilities": [
+                {
+                    "text": "Phát triển và bảo trì chức năng nghiệp vụ",
+                    "evidence": "Phát triển và bảo trì chức năng nghiệp vụ, phối hợp kiểm thử và xử lý lỗi ứng dụng."
+                }
+            ],
+            "other_requirements": [],
+            "preferred_skills": [],
+            "rejected_claim_count": 5,
+            "rejected_claim_counts": {
+                "required_skills": 2,
+                "experience_requirements": 1,
+                "responsibilities": 1,
+                "other_requirements": 1
+            },
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "insufficient",
+                "resolver_version": "requirements-2.4",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [
+                    "Bắt buộc có kinh nghiệm sử dụng UnknownToolXYZ."
+                ],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 13,
+                "job_position_id": 101,
+                "position": "Lập trình viên Backend",
+                "job_specialization_id": 2,
+                "specialization": "Backend Developer",
+                "job_level_id": 3,
+                "level": "Junior",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": []
+    }
+}

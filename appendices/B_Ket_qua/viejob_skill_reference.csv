@@ -1,0 +1,26 @@
+﻿sample,reference_named_technologies,predicted_named_technologies,TP,FP,FN,FP_items,FN_items
+CV01,"git, laravel, mysql, php, rest api","git, laravel, mysql, php",4,0,1,,rest api
+CV02,"git, laravel, mongodb, php, rest api","git, laravel, mongodb, php, rest api",5,0,0,,
+CV03,"docker, git, laravel, mysql, php, redis","docker, git, laravel, mysql, php, redis",6,0,0,,
+CV04,"css, git, html, javascript, react, rest api, typescript","css, git, html, javascript, react, typescript",6,0,1,,rest api
+CV05,"css, git, html, javascript, laravel, mysql, php, react, rest api","css, git, html, javascript, laravel, mysql, php, react",8,0,1,,rest api
+CV06,"android, dart, firebase, flutter, git, ios, rest api","android, dart, firebase, flutter, git, ios, rest api",7,0,0,,
+CV07,"c#, git, unity","c#, git, unity",3,0,0,,
+CV08,"excel, power bi, python, sql","excel, power bi, python, sql",4,0,0,,
+CV09,"apache spark, docker, python, sql","apache spark, docker, python, sql",4,0,0,,
+CV10,"git, postman, rest api, selenium, sql","git, postman, selenium, sql",4,0,1,,rest api
+CV11,"docker, git, jenkins, kubernetes, linux, prometheus","docker, git, jenkins, kubernetes, linux, prometheus",6,0,0,,
+CV12,"css, git, html, javascript","css, git, html, javascript",4,0,0,,
+JOB01,"docker, git, laravel, mysql, php, redis","docker, git, laravel, mysql, php, redis",6,0,0,,
+JOB02,"docker, git, laravel, mysql, php, redis","docker, git, laravel, mysql, php, redis",6,0,0,,
+JOB03,"css, html, javascript, react, typescript","css, html, javascript, react, typescript",5,0,0,,
+JOB04,"docker, git, laravel, mysql, php, react, typescript","docker, git, laravel, mysql, php, react, typescript",7,0,0,,
+JOB05,"dart, firebase, flutter, git, rest api","dart, firebase, flutter, git, rest api",5,0,0,,
+JOB06,"c#, git, unity","c#, git, unity",3,0,0,,
+JOB07,"excel, power bi, python, sql","excel, power bi, python, sql",4,0,0,,
+JOB08,"apache airflow, apache spark, docker, python, sql","apache airflow, apache spark, docker, python, sql",5,0,0,,
+JOB09,"git, postman, selenium, sql","git, postman, selenium, sql",4,0,0,,
+JOB10,"docker, git, jenkins, kubernetes, linux, prometheus","docker, git, jenkins, kubernetes, linux, prometheus",6,0,0,,
+JOB11,,,0,0,0,,
+JOB12,"github, javascript, react, typescript","github, javascript, react, typescript",4,0,0,,
+JOB13,unknowntoolxyz,,0,0,1,,unknowntoolxyz

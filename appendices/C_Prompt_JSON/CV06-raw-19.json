@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:07:58.7941193Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"Dart\", \"evidence\": \"Dart\"}, {\"text\": \"Flutter\", \"evidence\": \"Flutter\"}, {\"text\": \"Git\", \"evidence\": \"Git\"}, {\"text\": \"Firebase\", \"evidence\": \"Firebase\"}, {\"text\": \"REST API\", \"evidence\": \"REST API\"}, {\"text\": \"Android\", \"evidence\": \"Android\"}, {\"text\": \"iOS\", \"evidence\": \"iOS\"}, {\"text\": \"testing\", \"evidence\": \"kiểm thử chức năng\"}, {\"text\": \"local storage\", \"evidence\": \"lưu dữ liệu cục bộ\"}, {\"text\": \"notifications\", \"evidence\": \"xử lý thông báo\"}, {\"text\": \"project\", \"evidence\": \"DỰ ÁN\"}], \"professional_roles\": [{\"text\": \"Mobile Developer\", \"evidence\": \"Mobile Developer\"}, {\"text\": \"Android Developer\", \"evidence\": \"Android\"}, {\"text\": \"iOS Developer\", \"evidence\": \"iOS\"}, {\"text\": \"Frontend Developer\", \"evidence\": \"Flutter\"}], \"work_experience\": [{\"text\": \"Mobile Developer\", \"evidence\": \"Mobile Developer\"}, {\"text\": \"Android Developer\", \"evidence\": \"Android\"}, {\"text\": \"iOS Developer\", \"evidence\": \"iOS\"}, {\"text\": \"Frontend Developer\", \"evidence\": \"Flutter\"}], \"education\": [{\"text\": \"Cử nhân Công nghệ thông tin\", \"evidence\": \"Cử nhân Công nghệ thông tin, 2019-2023\"}], \"certifications\": [{\"text\": \"CV giả lập\", \"evidence\": \"CV giả lập\"}], \"projects\": [{\"text\": \"Ứng dụng đặt lịch\", \"evidence\": \"DỰ ÁN\"}, {\"text\": \"thiết kế màn hình chọn giờ\", \"evidence\": \"thiết kế màn hình chọn giờ\"}, {\"text\": \"xác nhận lịch\", \"evidence\": \"xác nhận lịch\"}, {\"text\": \"nhắc lịch hẹn\", \"evidence\": \"nhắc lịch hẹn\"}], \"professional_summary\": [{\"text\": \"Mobile Developer\", \"evidence\": \"Có 2 năm kinh nghiệm phát triển ứng dụng di động cho Android và iOS\"}, {\"text\": \"Dart, Flutter, Git, Firebase\", \"evidence\": \"KỸ NĂNG CHUYÊN MÔN\"}, {\"text\": \"REST API, local storage, notifications\", \"evidence\": \"Tích hợp REST API, quản lý trạng thái widget, lưu dữ liệu cục bộ và xử lý thông báo Firebase\"}, {\"text\": \"Android, iOS\", \"evidence\": \"Sử dung Git và kiểm thử chức năng trên thiết bị Android và iOS\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10003613600,
+    "load_duration": 4304583800,
+    "prompt_eval_count": 448,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 224149000,
+    "eval_count": 583,
+    "eval_duration": 5462461000
+}
