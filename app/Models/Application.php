@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 
 class Application extends Model
 {
@@ -57,11 +58,18 @@ class Application extends Model
             'resume_snapshot_size' => 'integer',
             'job_version_id' => 'integer',
             'status' => ApplicationStatus::class,
+            'ai_screening_enrolled' => 'boolean',
             'applied_at' => 'datetime',
             'withdrawn_at' => 'datetime',
+            'recruiter_archived_at' => 'datetime',
             'created_at' => 'datetime',
             'updated_at' => 'datetime',
         ];
+    }
+
+    public function isInProgress(): bool
+    {
+        return in_array($this->status, [ApplicationStatus::Applied, ApplicationStatus::Reviewing, ApplicationStatus::Interview], true);
     }
 
     public function uniqueIds(): array
@@ -72,6 +80,11 @@ class Application extends Model
     public function candidate(): BelongsTo
     {
         return $this->belongsTo(User::class, 'candidate_id');
+    }
+
+    public function conversation(): HasOne
+    {
+        return $this->hasOne(Conversation::class);
     }
 
     public function job(): BelongsTo

@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Figma",
+            "evidence": "Thiết kế giao diện ứng dụng bằng Figma."
+        }
+    ],
+    "preferred_skills": [
+        {
+            "text": "Bàn giao hệ thống giao diện cho nhóm phát triển",
+            "evidence": "Bàn giao hệ thống giao diện cho nhóm phát triển."
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "UI Designer",
+            "evidence": "UI Designer Yêu cầu: Figma, UI Design."
+        }
+    ],
+    "experience_requirements": [
+        {
+            "text": "1–3 năm kinh nghiệm",
+            "evidence": "Yêu cầu 1–3 năm kinh nghiệm."
+        }
+    ],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học."
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Thiết kế giao diện ứng dụng bằng Figma",
+            "evidence": "Thiết kế giao diện ứng dụng bằng Figma."
+        },
+        {
+            "text": "Bàn giao hệ thống giao diện cho nhóm phát triển",
+            "evidence": "Bàn giao hệ thống giao diện cho nhóm phát triển."
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 1,
+    "structured_requirements": {
+        "position": "UI Designer",
+        "specialization": "UI Designer",
+        "level": "Junior"
+    }
+}

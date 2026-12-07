@@ -33,7 +33,7 @@ class CandidateApplicationService
     {
         $path = 'application-snapshots/'.$actor->id.'/'.Str::uuid().'.pdf';
         try {
-            $application = DB::transaction(function () use ($actor, $jobId, $data, $path) {
+            [$application, $evaluate] = DB::transaction(function () use ($actor, $jobId, $data, $path) {
                 $initial = Job::with('company')->findOrFail($jobId);
                 // Match moderation lock order: users sorted, company, job, version, CV.
                 $users = User::whereIn('id', [$actor->id, $initial->company->recruiter_id])->orderBy('id')->lockForUpdate()->get()->keyBy('id');
@@ -74,16 +74,32 @@ class CandidateApplicationService
                     'resume_snapshot_path' => $path, 'resume_snapshot_hash' => $revision->file_hash,
                     'resume_snapshot_filename' => $revision->original_filename, 'resume_snapshot_size' => $revision->file_size,
                     'cover_letter' => $data['letter'] ?? null, 'status' => 'applied', 'applied_at' => now(),
-                ])->save();
+                ]);
+                // Recruiter đã được khóa cùng Candidate, nên dấu thuộc diện sàng lọc phản ánh lúc nộp.
+                if ($company->recruiter->ai_evaluation_enabled && $company->recruiter->ai_screening_enabled) {
+                    $application->ai_screening_enrolled = true;
+                }
+                $application->save();
                 $this->recordEvent($candidate, $application, null);
 
-                return $application;
+                return [$application, $company->recruiter->ai_evaluation_enabled];
             });
         } catch (Throwable $exception) {
             Storage::disk('local')->delete($path);
             throw $exception;
         }
         $this->sendMailAfterCommit($application);
+        if ($evaluate) {
+            DB::afterCommit(function () use ($application) {
+                try {
+                    $recruiter = $application->job->company->recruiter;
+                    app(AIApplicationEvaluationService::class)->request($recruiter, $application->public_id, automatic: true);
+                } catch (Throwable) {
+                    // Đơn và snapshot đã lưu thành công. Lỗi AI chỉ ảnh hưởng việc đánh giá.
+                    Log::warning('Automatic application evaluation unavailable.', ['application_id' => $application->id]);
+                }
+            });
+        }
 
         return $application;
     }

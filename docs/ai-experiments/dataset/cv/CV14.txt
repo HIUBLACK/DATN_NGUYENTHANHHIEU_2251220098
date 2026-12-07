@@ -1,0 +1,4 @@
+Flutter Developer
+No professional experience; student project.
+Skills: Flutter, Dart, Firebase, Git.
+Built cross-platform delivery tracking screens. Tested offline synchronization.

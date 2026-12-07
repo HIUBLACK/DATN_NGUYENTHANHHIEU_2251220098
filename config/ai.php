@@ -1,6 +1,13 @@
 <?php
 
 return [
+    'ocr' => [
+        'enabled' => env('AI_CV_OCR_ENABLED', true),
+        'pdfinfo' => env('AI_CV_PDFINFO'),
+        'pdftoppm' => env('AI_CV_PDFTOPPM'),
+        'tesseract' => env('AI_CV_TESSERACT'),
+        'tessdata' => env('AI_CV_TESSDATA'),
+    ],
     'recommendation' => [
         'max_jobs' => 20,
         'page_size' => 10,
@@ -10,7 +17,7 @@ return [
         'enabled' => env('AI_EMBEDDING_ENABLED', true),
         'model' => 'embeddinggemma:300m',
         // Chuẩn hóa thứ tự kỹ năng cho cả Recommendation và Evaluation; cache cũ tự hết hạn.
-        'preprocessing_version' => 'career-2',
+        'preprocessing_version' => 'career-4',
         'max_characters' => 6000,
         'chunk_characters' => 1000,
         'timeout' => 90,
@@ -19,7 +26,8 @@ return [
     ],
     // Công thức đã chốt; thay trọng số cần phê duyệt và phiên bản công thức mới.
     'matching' => [
-        'formula_version' => 'v1',
+        'formula_version' => 'v2-required',
+        'job_skill_policy' => 'requirements-2.4',
         'semantic_weight' => 0.6,
         'skill_weight' => 0.4,
     ],

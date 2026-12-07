@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:07:44.3086711Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"PHP\", \"evidence\": \"PHP\"}, {\"text\": \"Laravel\", \"evidence\": \"Laravel\"}, {\"text\": \"React\", \"evidence\": \"React\"}, {\"text\": \"MySQL\", \"evidence\": \"MySQL\"}, {\"text\": \"Git\", \"evidence\": \"Git\"}, {\"text\": \"HTML\", \"evidence\": \"HTML\"}, {\"text\": \"CSS\", \"evidence\": \"CSS\"}, {\"text\": \"JavaScript\", \"evidence\": \"JavaScript\"}], \"professional_roles\": [{\"text\": \"Fullstack Developer\", \"evidence\": \"Fullstack Developer\"}, {\"text\": \"System Administrator\", \"evidence\": \"System Administrator\"}], \"work_experience\": [{\"text\": \"REST API development using PHP and Laravel\", \"evidence\": \"Xây dựng REST API bằng PHP và Laravel\"}, {\"text\": \"React component development using JavaScript, HTML and CSS\", \"evidence\": \"Phát triển React components bằng JavaScript, HTML và CSS\"}, {\"text\": \"Integration testing and error handling\", \"evidence\": \"Kiểm thử tích hợp, xử lý lỗi giao diện và máy chủ\"}, {\"text\": \"Version control and deployment\", \"evidence\": \"Quản lý Git và triển khai tính năng\"}], \"education\": [{\"text\": \"Cử nhân Kỹ thuật phần mềm\", \"evidence\": \"Cử nhân Kỹ thuật phần mềm, 2018–2022\"}], \"certifications\": [], \"projects\": [{\"text\": \"Inventory management system\", \"evidence\": \"Hệ thống quản lý kho: xây dựng chức năng nhập xuất hàng, cảnh báo tồn kho, báo cáo và giao diện quản trị\"}, {\"text\": \"API development\", \"evidence\": \"Xây dựng REST API bằng PHP và Laravel\"}], \"professional_summary\": [{\"text\": \"Fullstack Developer\", \"evidence\": \"Fullstack Developer\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6480852300,
+    "load_duration": 2281658300,
+    "prompt_eval_count": 485,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 217823000,
+    "eval_count": 413,
+    "eval_duration": 3967162000
+}

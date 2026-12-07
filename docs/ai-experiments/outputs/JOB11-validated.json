@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Manual QA",
+            "evidence": "Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman."
+        },
+        {
+            "text": "Testing",
+            "evidence": "Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman."
+        },
+        {
+            "text": "Jira",
+            "evidence": "Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman."
+        },
+        {
+            "text": "Postman",
+            "evidence": "Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman."
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [],
+    "experience_requirements": [],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học."
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Kiểm thử chức năng ứng dụng bán hàng",
+            "evidence": "Kiểm thử chức năng ứng dụng bán hàng."
+        },
+        {
+            "text": "Quản lý lỗi và kiểm tra API bằng Postman",
+            "evidence": "Quản lý lỗi và kiểm tra API bằng Postman."
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 4,
+    "structured_requirements": {
+        "position": "Manual QA",
+        "specialization": "Manual QA",
+        "level": "Junior"
+    }
+}

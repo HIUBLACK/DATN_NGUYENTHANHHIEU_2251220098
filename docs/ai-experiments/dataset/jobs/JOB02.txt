@@ -1,0 +1,4 @@
+Backend Java
+Required skills: Java, Spring Boot, PostgreSQL, Git.
+Build banking payment APIs. Reconcile transactions and maintain integration tests.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.

@@ -13,6 +13,7 @@ use App\Models\Resume;
 use App\Models\User;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use RuntimeException;
 use Throwable;
@@ -40,16 +41,46 @@ class AIRecommendationService
     public function page(User $actor, array $filters = [], bool $retry = false): array
     {
         $context = $this->context($actor);
+        $run = $context['state'] === 'ready' ? $this->ensureRun($actor, $context, $retry) : null;
+
+        return $this->pageData($context, $run, $filters);
+    }
+
+    /** Đọc đúng lượt đang hiển thị. Digest lấy từ bản ghi, không truy vấn Ollama. */
+    public function statusPage(User $actor, ?int $runId, array $filters): array
+    {
+        $query = RecommendationRun::where('candidate_id', $actor->id);
+        $run = $runId ? $query->findOrFail($runId) : $query->latest('id')->first();
+        $digest = '';
+        if ($run && preg_match('/@([a-f0-9]{64})\//', $run->model_version, $matches)) {
+            $digest = $matches[1];
+        }
+        $context = $this->context($actor, $digest);
+        if ($context['state'] === 'ready' && (! $run || $run->request_key !== $context['key']
+            || $run->model_version !== $context['model'] || $run->stale_at)) {
+            $context['state'] = $runId ? 'stale' : 'ready_to_request';
+            $run = null;
+        } elseif ($runId && $context['state'] !== 'ready' && $context['state'] !== 'unavailable') {
+            $context['state'] = 'stale';
+            $run = null;
+        }
+
+        return $this->pageData($context, $run, $filters, true);
+    }
+
+    private function pageData(array $context, ?RecommendationRun $run, array $filters, bool $polling = false): array
+    {
         $data = [
             'recommendationState' => $context['state'],
-            'recommendationMessage' => self::MESSAGES[$context['state']] ?? '',
+            'recommendationMessage' => self::MESSAGES[$context['state']]
+                ?? 'CV đã sẵn sàng. Bấm Kiểm tra lại đề xuất để bắt đầu.',
             'recommendationResume' => $context['resume']?->display_name ?? null,
             'recommendations' => collect(),
+            'recommendationRunId' => $run?->id,
         ];
-        if ($context['state'] !== 'ready') {
+        if ($context['state'] !== 'ready' || ! $run) {
             return $data;
         }
-        $run = $this->ensureRun($actor, $context, $retry);
         $data['recommendationState'] = $run->status->value;
         if ($run->stale_at) {
             $data['recommendationState'] = 'stale';
@@ -65,7 +96,7 @@ class AIRecommendationService
             ->whereIn('job_id', $publicIds)
             ->whereHas('job', fn ($query) => $query->whereColumn('jobs.published_version_id', 'recommendation_items.job_version_id'))
             ->orderByDesc('score')->orderBy('job_id')
-            ->paginate(max(1, min(20, (int) config('ai.recommendation.page_size'))))->withQueryString()
+            ->paginate(max(1, min(20, (int) config('ai.recommendation.page_size'))))
             ->through(fn ($item) => [
                 'job' => $this->publicJobs->card($item->job), 'score' => $item->score,
                 'semantic_score' => $item->semantic_score, 'skill_score' => $item->skill_score,
@@ -73,11 +104,18 @@ class AIRecommendationService
                 'missing' => array_column($item->missing_skills, 'name'), 'explanation' => $item->explanation,
             ]);
 
+        if ($polling) {
+            $data['recommendations']->withPath(route('candidate.recommendations'))
+                ->appends(array_filter($filters, fn ($value) => $value !== null));
+        } else {
+            $data['recommendations']->withQueryString();
+        }
+
         return $data;
     }
 
     /** Context gồm pool tin và danh mục: tin mới, phân tích lại, đổi CV hoặc model đều tạo khóa mới. */
-    private function context(User $actor): array
+    private function context(User $actor, ?string $storedDigest = null): array
     {
         $user = User::find($actor->id);
         if (! $user || $user->role !== UserRole::Candidate || $user->status !== UserStatus::Active) {
@@ -98,7 +136,7 @@ class AIRecommendationService
             if (! config('ai.embedding.enabled')) {
                 throw new RuntimeException('embedding_disabled');
             }
-            $digest = $this->semantic->modelDigest();
+            $digest = $storedDigest ?? $this->semantic->modelDigest();
         } catch (Throwable) {
             $context['state'] = 'unavailable';
 
@@ -118,7 +156,7 @@ class AIRecommendationService
         ];
         $context['key'] = hash('sha256', json_encode([
             $user->id, $resume->id, $resume->updated_at, $revision->getAttributes(), $revision->skills()->orderBy('skill_id')->get()->toArray(),
-            $generation, $pool, config('job-catalog'), config('ai.matching'), config('ai.embedding'),
+            $generation, $pool, config('job-catalog'), config('job-skill-aliases'), config('ai.matching'), config('ai.embedding'),
             config('ai.recommendation.max_jobs'), $digest,
         ], JSON_THROW_ON_ERROR));
         $context['state'] = 'ready';
@@ -155,7 +193,7 @@ class AIRecommendationService
             $run->forceFill([
                 'status' => 'pending', 'processing_token' => (string) Str::uuid(), 'attempt_count' => 0,
                 'started_at' => null, 'completed_at' => null, 'stale_at' => null, 'error_code' => null,
-                'error_message' => null, 'lease_expires_at' => null, 'next_retry_at' => null,
+                'lease_expires_at' => null, 'next_retry_at' => null,
             ])->save();
             AIRecommendJobsJob::dispatch($run->id, $run->processing_token, $context['targets'], 0)->afterCommit();
 
@@ -198,7 +236,7 @@ class AIRecommendationService
             }
             $result = isset($targets[$index]) ? $this->matching->forCandidate($actor, $targets[$index][0]) : null;
             if ($result && $result['status'] === 'insufficient_data'
-                && array_diff($result['missing_data'], ['completed_job_analysis', 'embedding_input_missing']) !== []) {
+                && array_diff($result['missing_data'], ['completed_job_analysis', 'embedding_input_missing', 'job_required_skills_unverified']) !== []) {
                 $this->failRun($id, $token, 'matching_data_missing');
 
                 return 'failed';
@@ -215,7 +253,13 @@ class AIRecommendationService
                 throw new RuntimeException($result['error_code'] ?? 'embedding_unavailable');
             }
             if ($result && $result['status'] === 'completed') {
-                foreach (['score', 'semantic_score', 'skill_score'] as $field) {
+                $semanticOnly = ($result['formula_version'] ?? null) === 'v2-semantic-only';
+                if ($semanticOnly && ($result['skill_score'] !== null || $result['matched_skills']
+                    || $result['missing_skills'] || $result['score'] !== round($result['semantic_score'], 2))) {
+                    throw new RuntimeException('invalid_matching_score');
+                }
+                $fields = $semanticOnly ? ['score', 'semantic_score'] : ['score', 'semantic_score', 'skill_score'];
+                foreach ($fields as $field) {
                     if (! is_numeric($result[$field]) || ! is_finite((float) $result[$field])
                         || $result[$field] < 0 || $result[$field] > 100) {
                         throw new RuntimeException('invalid_matching_score');
@@ -251,7 +295,7 @@ class AIRecommendationService
                 'embedding_model_changed', 'embedding_disabled', 'invalid_matching_score'];
             $code = in_array($exception->getMessage(), $allowed, true)
                 ? $exception->getMessage() : 'matching_unavailable';
-            \Illuminate\Support\Facades\Log::warning('Recommendation processing failed.', [
+            Log::warning('Recommendation processing failed.', [
                 'run_id' => $id, 'job_version_id' => $targets[$index][1] ?? null,
                 'error_code' => $code, 'exception_class' => get_class($exception),
             ]);

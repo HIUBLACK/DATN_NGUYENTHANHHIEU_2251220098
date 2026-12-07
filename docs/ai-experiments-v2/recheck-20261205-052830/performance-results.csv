@@ -1,0 +1,10 @@
+sample,stage,seconds,status,error
+JOB07,create_submit,0.0908741,returned,
+JOB07,approve,0.0508371,returned,
+JOB07,queue_drain,15.538318,returned,
+JOB09,create_submit,0.0388252,returned,
+JOB09,approve,0.0372153,returned,
+JOB09,queue_drain,11.190411,returned,
+JOB11,create_submit,0.0342681,returned,
+JOB11,approve,0.0343171,returned,
+JOB11,queue_drain,6.0410864,returned,

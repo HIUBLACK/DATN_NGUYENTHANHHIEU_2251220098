@@ -8,6 +8,7 @@ use App\Enums\UserRole;
 use App\Enums\UserStatus;
 use App\Models\Application;
 use App\Models\User;
+use App\Support\RecoveryWindow;
 use Illuminate\Auth\Access\Response;
 
 class ApplicationPolicy
@@ -42,13 +43,29 @@ class ApplicationPolicy
     public function withdraw(User $user, Application $application): bool
     {
         return $user->status === UserStatus::Active && $this->candidateOwns($user, $application)
-            && $this->isInProgress($application);
+            && $application->isInProgress();
     }
 
     public function changeStatus(User $user, Application $application): bool
     {
         return $user->status === UserStatus::Active && $this->recruiterOwns($user, $application)
-            && $this->isInProgress($application);
+            && $application->isInProgress();
+    }
+
+    public function manageArchive(User $user, Application $application): bool
+    {
+        return $this->viewNotes($user, $application)
+            && in_array($application->status, [
+                ApplicationStatus::Hired,
+                ApplicationStatus::Rejected,
+                ApplicationStatus::Withdrawn,
+            ], true);
+    }
+
+    public function restoreArchive(User $user, Application $application): bool
+    {
+        return RecoveryWindow::contains($application->recruiter_archived_at)
+            && $this->manageArchive($user, $application);
     }
 
     private function candidateOwns(User $user, Application $application): bool
@@ -63,8 +80,4 @@ class ApplicationPolicy
             && $application->job->company->status === CompanyStatus::Active;
     }
 
-    private function isInProgress(Application $application): bool
-    {
-        return in_array($application->status, [ApplicationStatus::Applied, ApplicationStatus::Reviewing, ApplicationStatus::Interview], true);
-    }
 }

@@ -26,7 +26,10 @@
         @endif
     </div>
     <div class="card p-4 mt-4">
-        @if ($version->review_status->value === 'pending')
+        @if ($version->job->deleted_at)
+            <p>Tin đã bị nhà tuyển dụng xóa.</p>
+        @endif
+        @if (! $version->job->deleted_at && $version->review_status->value === 'pending')
             <p>Duyệt sẽ thay bản công khai bằng phiên bản này. Từ chối giữ nguyên bản công khai cũ. Tin tạm dừng/đã đóng không tự mở lại.</p>
             <form method="post" action="{{ route('admin.moderation.decide', [$version->id, 'approve']) }}" class="mb-4">
                 @csrf

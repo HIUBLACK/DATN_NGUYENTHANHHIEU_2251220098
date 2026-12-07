@@ -1,4 +1,9 @@
 <article class="search-job-card">
+    <a
+        href="{{ route(($job['real'] ?? false) ? 'jobs.show' : 'jobs.demo', $job['id']) }}"
+        class="search-job-card-link"
+        aria-label="Xem chi tiết {{ $job['title'] }}"
+    ></a>
     <div class="search-job-card-top">
         @if ($job['real'] ?? false)
             @if ($job['logo_url'])
@@ -14,6 +19,9 @@
                 <a href="{{ route(($job['real'] ?? false) ? 'jobs.show' : 'jobs.demo', $job['id']) }}">{{ $job['title'] }}</a>
             </h3>
             <p>{{ $job['company'] }}</p>
+        </div>
+        <div class="search-job-card-save">
+            @include('Candidate.save-job-button')
         </div>
     </div>
     <p class="search-job-salary">
@@ -36,9 +44,11 @@
             <span class="icon-calendar mr-1" aria-hidden="true"></span>
             Hạn: {{ $job['deadline']->format('d/m/Y') }}
         </span>
-    </div>
-    <div class="search-job-actions">
-        <a href="{{ route(($job['real'] ?? false) ? 'jobs.show' : 'jobs.demo', $job['id']) }}" class="btn btn-outline-primary btn-sm">Xem chi tiết</a>
-        @include('Candidate.save-job-button')
+        @if (! empty($job['published_at']))
+            <span>
+                <span class="icon-clock-o mr-1" aria-hidden="true"></span>
+                Đăng {{ \App\Support\DisplayDate::format($job['published_at'], 'd/m/Y H:i') }}
+            </span>
+        @endif
     </div>
 </article>

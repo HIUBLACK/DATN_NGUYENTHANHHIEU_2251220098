@@ -29,7 +29,6 @@ class RecommendationRun extends Model
     protected $guarded = ['*'];
 
     protected $hidden = [
-        'error_message',
         'processing_token',
     ];
 

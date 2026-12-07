@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T04:47:39.6672266Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"Python\", \"evidence\": \"Python\"}, {\"text\": \"SQL\", \"evidence\": \"SQL\"}, {\"text\": \"Apache Spark\", \"evidence\": \"Apache Spark\"}, {\"text\": \"Docker\", \"evidence\": \"Docker\"}, {\"text\": \"ETL\", \"evidence\": \"ETL\"}, {\"text\": \"data pipeline\", \"evidence\": \"data pipeline\"}, {\"text\": \"batch processing\", \"evidence\": \"batch processing\"}, {\"text\": \"data quality\", \"evidence\": \"data quality\"}, {\"text\": \"data integrity\", \"evidence\": \"data integrity\"}, {\"text\": \"data validation\", \"evidence\": \"data validation\"}, {\"text\": \"data monitoring\", \"evidence\": \"data monitoring\"}, {\"text\": \"data storage\", \"evidence\": \"data storage\"}], \"professional_roles\": [{\"text\": \"Data Engineer\", \"evidence\": \"Data Engineer\"}, {\"text\": \"Pipeline Engineer\", \"evidence\": \"Pipeline Engineer\"}, {\"text\": \"Data Pipeline Architect\", \"evidence\": \"Data Pipeline Architect\"}, {\"text\": \"Data Quality Analyst\", \"evidence\": \"Data Quality Analyst\"}], \"work_experience\": [{\"text\": \"Data Engineer\", \"evidence\": \"Data Engineer\"}, {\"text\": \"Pipeline Engineer\", \"evidence\": \"Pipeline Engineer\"}, {\"text\": \"Data Pipeline Architect\", \"evidence\": \"Data Pipeline Architect\"}, {\"text\": \"Data Quality Analyst\", \"evidence\": \"Data Quality Analyst\"}], \"education\": [{\"text\": \"Cử nhân Khoa học máy tính\", \"evidence\": \"Cử nhân Khoa học máy tính\"}, {\"text\": \"2018–2022\", \"evidence\": \"2018–2022\"}], \"certifications\": [], \"projects\": [{\"text\": \"Pipeline giao dịch\", \"evidence\": \"Pipeline giao dịch\"}, {\"text\": \"Data pipeline\", \"evidence\": \"Data pipeline\"}, {\"text\": \"Data quality\", \"evidence\": \"Data quality\"}, {\"text\": \"Data integrity\", \"evidence\": \"Data integrity\"}, {\"text\": \"Data validation\", \"evidence\": \"Data validation\"}, {\"text\": \"Data monitoring\", \"evidence\": \"Data monitoring\"}, {\"text\": \"Data storage\", \"evidence\": \"Data storage\"}], \"professional_summary\": [{\"text\": \"Data Engineer\", \"evidence\": \"Data Engineer\"}, {\"text\": \"Pipeline Engineer\", \"evidence\": \"Pipeline Engineer\"}, {\"text\": \"Data Pipeline Architect\", \"evidence\": \"Data Pipeline Architect\"}, {\"text\": \"Data Quality Analyst\", \"evidence\": \"Data Quality Analyst\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7991349600,
+    "load_duration": 2389503600,
+    "prompt_eval_count": 484,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 326272000,
+    "eval_count": 567,
+    "eval_duration": 5263518000
+}

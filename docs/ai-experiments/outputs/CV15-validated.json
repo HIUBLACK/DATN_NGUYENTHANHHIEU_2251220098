@@ -1,0 +1,57 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Unity",
+            "evidence": "Unity"
+        },
+        {
+            "text": "C#",
+            "evidence": "C#"
+        },
+        {
+            "text": "Firebase",
+            "evidence": "Firebase"
+        },
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Unity Game Developer",
+            "evidence": "Unity Game Developer"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Phát triển điều khiển nhân vật và hệ thống nhiệm vụ",
+            "evidence": "Phát triển điều khiển nhân vật và hệ thống nhiệm vụ"
+        },
+        {
+            "text": "Tối ưu tốc độ khung hình",
+            "evidence": "Tối ưu tốc độ khung hình"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Phát triển điều khiển nhân vật và hệ thống nhiệm vụ",
+            "evidence": "Phát triển điều khiển nhân vật và hệ thống nhiệm vụ"
+        },
+        {
+            "text": "Tối ưu tốc độ khung hình",
+            "evidence": "Tối ưu tốc độ khung hình"
+        }
+    ],
+    "professional_summary": [
+        {
+            "text": "Unity Game Developer",
+            "evidence": "Unity Game Developer"
+        }
+    ],
+    "rejected_claim_count": 0
+}

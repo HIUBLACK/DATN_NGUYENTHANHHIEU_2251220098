@@ -1,0 +1,10 @@
+{
+    "pairs_recorded": 156,
+    "completed": 120,
+    "unscored": 36,
+    "semantic_only": 12,
+    "integration_checks_pass": 53,
+    "integration_checks_fail": 2,
+    "ground_truth": "unreviewed",
+    "official_quality_metrics": null
+}

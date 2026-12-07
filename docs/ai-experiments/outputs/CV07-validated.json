@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Python",
+            "evidence": "Kỹ năng: Python"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Machine Learning Engineer",
+            "evidence": "Machine Learning Engineer"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Huan luyện mô hình phát hiện lỗi sản phẩm",
+            "evidence": "Huan luyện mô hình phát hiện lỗi sản phẩm"
+        },
+        {
+            "text": "Đánh giá sai số trên tập kiểm thử",
+            "evidence": "Đánh giá sai số trên tập kiểm thử"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Đánh giá sai số trên tập kiểm thử",
+            "evidence": "Đánh giá sai số trên tập kiểm thử"
+        }
+    ],
+    "professional_summary": [],
+    "rejected_claim_count": 4
+}

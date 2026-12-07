@@ -1,0 +1,43 @@
+Tiêu đề: Data Analyst
+
+Vị trí đề xuất: Data Analyst
+
+Cấp bậc: Junior
+
+Kinh nghiệm: 1–2 năm
+
+Mức lương tham khảo: 13–21 triệu
+
+Mô tả công việc: Phân tích dữ liệu bán hàng và hành vi khách hàng. Xây dựng báo cáo doanh thu, theo dõi KPI, phân tích xu hướng và trình bày đề xuất cải thiện hoạt động kinh doanh. Làm sạch dữ liệu và kiểm tra chất lượng số liệu.
+
+Yêu cầu ứng viên: Có ít nhất 1 năm kinh nghiệm phân tích dữ liệu. Sử dụng Python, SQL, Excel và Power BI. Có khả năng trực quan hóa dữ liệu, phân tích chỉ số kinh doanh và truyền đạt kết quả. Ưu tiên biết thống kê ứng dụng hoặc phân tích nhóm khách hàng.
+
+Quyền lợi: Làm việc toàn thời gian tại Đà Nẵng. Tham gia đào tạo nội bộ, được cấp thiết bị làm việc và hưởng chế độ nghỉ phép, bảo hiểm theo quy định.
+
+Mã kiểm thử: JOB07
+
+Số lượng: 1
+
+Hình thức làm việc: Tại văn phòng (Onsite)
+
+Địa điểm: Đà Nẵng (chọn phường hợp lệ trên form)
+
+Hạn nộp: Chọn cùng một ngày trong tương lai, ví dụ 31/01/2027 nếu còn hợp lệ.
+
+Chuyên môn đề xuất: Data Analysis
+
+Lĩnh vực đề xuất: Phần mềm / Công nghệ thông tin (chọn mục phù hợp trong danh mục)
+
+Loại việc làm: Toàn thời gian
+
+Lương tối thiểu VND/tháng: 13000000
+
+Lương tối đa VND/tháng: 21000000
+
+Kinh nghiệm tối thiểu (năm): 1
+
+Kinh nghiệm tối đa (năm): 2
+
+Tên kỹ năng cần đối chiếu (không nhập form): Python, SQL, Excel, Power BI; Kiểm tra thống kê trong danh mục
+
+Ghi chú kiểm thử: Chỉ lấy tên/alias trong mục yêu cầu; cả kỹ năng ghi là ưu tiên có thể được tính. Danh sách gợi ý chưa xác nhận với JobCatalog.

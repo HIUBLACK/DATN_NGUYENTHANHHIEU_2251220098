@@ -9,6 +9,9 @@
                 · {{ $job->company->recruiter->name }} · {{ $job->company->recruiter->email }}
             </p>
             <p>Tin #{{ $job->id }} · Tạo: {{ App\Support\DisplayDate::format($job->created_at) }} · Cập nhật: {{ App\Support\DisplayDate::format($job->updated_at) }}</p>
+            @if ($job->deleted_at)
+                <p>Nhà tuyển dụng đã xóa tin lúc {{ App\Support\DisplayDate::format($job->deleted_at) }}.</p>
+            @endif
             <div class="admin-actions mb-3">
                 <span>Hoạt động: <span class="badge-table pending">{{ App\Support\JobInput::STATUSES[$job->status->value] }}</span></span>
                 @if ($selected)
@@ -22,7 +25,7 @@
             <p class="small text-muted-green">Mở chặn giữ nguyên bản đã duyệt. Nếu trước là đang mở nhưng hết hạn hoặc không đủ điều kiện công khai, tin chuyển về tạm dừng. Tin đã đóng không tự mở lại.</p>
             <div class="admin-actions">
                 @include('Admin.ad_pages.jobs.actions')
-                @if ($selected?->review_status->value === 'pending')
+                @if (! $job->deleted_at && $selected?->review_status->value === 'pending')
                     <a class="btn btn-outline-dark btn-sm" href="{{ route('admin.moderation.show', $selected->id) }}">
                         <i class="bi bi-check2-circle" aria-hidden="true"></i> Xem & duyệt phiên bản
                     </a>

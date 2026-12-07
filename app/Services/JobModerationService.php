@@ -35,7 +35,7 @@ class JobModerationService
             if ($job->company_id !== $company->id || $company->recruiter_id !== $reference->job->company->recruiter_id) {
                 throw ValidationException::withMessages(['moderation' => 'Chủ sở hữu đã thay đổi. Hãy tải lại trang.']);
             }
-            if ($version->review_status !== JobReviewStatus::Pending
+            if ($job->deleted_at || $version->review_status !== JobReviewStatus::Pending
                 || $version->getRawOriginal('updated_at') !== $data['updated_at']
                 || $job->getRawOriginal('updated_at') !== $data['job_updated_at']) {
                 throw ValidationException::withMessages(['moderation' => 'Tin đã thay đổi hoặc đã được xử lý. Hãy tải lại trang.']);

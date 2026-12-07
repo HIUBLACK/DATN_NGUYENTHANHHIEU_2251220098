@@ -76,3 +76,9 @@ Kết quả: **32/32 test đạt, 368 assertions**, gồm năm test AI Job và r
 - Văn bản dài bị giới hạn; kỹ năng có cấu trúc đầy đủ vẫn nằm trong structured_requirements.
 - Chưa backfill tin đã duyệt trước khi triển khai; cần chỉ định version bằng Service nếu muốn phân tích các tin đó.
 - Trên Windows không PCNTL, timeout HTTP vẫn có hiệu lực nhưng worker timeout không bảo đảm cưỡng chế dừng mọi xử lý. Giữ một worker, không chạy model khác đồng thời.
+
+## Cập nhật chất lượng AI ngày 04/12/2026
+
+Prompt/schema/validator dùng giới hạn theo nhóm; CV và Job đều chặn đầu ra bị cắt. Embedding career-4 bổ sung summary CV, kinh nghiệm và danh mục nghề nghiệp Job, giữ công thức 60/40. Không thay database hoặc tự chạy lại dữ liệu thật.
+
+Xem [báo cáo nâng cấp chất lượng trích xuất và embedding](backend-ai-extraction-quality-implementation.md) để biết thay đổi, tương thích dữ liệu cũ, kết quả đối chứng thực tế và giới hạn. Quy tắc mới trong báo cáo này thay thế mô tả giới hạn 3 mục/career-2 ở phần triển khai trước.

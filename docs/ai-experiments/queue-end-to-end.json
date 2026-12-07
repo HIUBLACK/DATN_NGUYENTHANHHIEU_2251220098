@@ -1,0 +1,117 @@
+{
+    "sample": "CV01_vs_20_jobs",
+    "samples": 1,
+    "database": "viejob_models_test_6dfbfe00612c",
+    "worker": "Artisan queue:work ai in-process, real database queue",
+    "worker_exit_code": 0,
+    "queue_dispatch_seconds": 0.09137,
+    "end_to_end_seconds": 10.7989927,
+    "worker_seconds": 10.7076227,
+    "status": "completed",
+    "items": 20,
+    "remaining_queue_jobs": 0,
+    "events": [
+        {
+            "queue_job_id": 1,
+            "started_after_seconds": 0.221658,
+            "processing_seconds": 4.603866
+        },
+        {
+            "queue_job_id": 2,
+            "started_after_seconds": 4.8332538,
+            "processing_seconds": 0.2436856
+        },
+        {
+            "queue_job_id": 3,
+            "started_after_seconds": 5.0829285,
+            "processing_seconds": 0.2639844
+        },
+        {
+            "queue_job_id": 4,
+            "started_after_seconds": 5.3524182,
+            "processing_seconds": 0.2726283
+        },
+        {
+            "queue_job_id": 5,
+            "started_after_seconds": 5.6328251,
+            "processing_seconds": 0.2844202
+        },
+        {
+            "queue_job_id": 6,
+            "started_after_seconds": 5.9245282,
+            "processing_seconds": 0.2851025
+        },
+        {
+            "queue_job_id": 7,
+            "started_after_seconds": 6.2174127,
+            "processing_seconds": 0.2573324
+        },
+        {
+            "queue_job_id": 8,
+            "started_after_seconds": 6.4811568,
+            "processing_seconds": 0.2622788
+        },
+        {
+            "queue_job_id": 9,
+            "started_after_seconds": 6.7492944,
+            "processing_seconds": 0.2506102
+        },
+        {
+            "queue_job_id": 10,
+            "started_after_seconds": 7.0056297,
+            "processing_seconds": 0.219776
+        },
+        {
+            "queue_job_id": 11,
+            "started_after_seconds": 7.230908,
+            "processing_seconds": 0.2156916
+        },
+        {
+            "queue_job_id": 12,
+            "started_after_seconds": 7.4527903,
+            "processing_seconds": 0.2268697
+        },
+        {
+            "queue_job_id": 13,
+            "started_after_seconds": 7.6854256,
+            "processing_seconds": 0.2362142
+        },
+        {
+            "queue_job_id": 14,
+            "started_after_seconds": 7.9275428,
+            "processing_seconds": 0.2753715
+        },
+        {
+            "queue_job_id": 15,
+            "started_after_seconds": 8.2086312,
+            "processing_seconds": 0.2738065
+        },
+        {
+            "queue_job_id": 16,
+            "started_after_seconds": 8.488386,
+            "processing_seconds": 0.2521056
+        },
+        {
+            "queue_job_id": 17,
+            "started_after_seconds": 8.7463273,
+            "processing_seconds": 0.2198448
+        },
+        {
+            "queue_job_id": 18,
+            "started_after_seconds": 8.9714756,
+            "processing_seconds": 0.2616258
+        },
+        {
+            "queue_job_id": 19,
+            "started_after_seconds": 9.2385609,
+            "processing_seconds": 0.2555937
+        },
+        {
+            "queue_job_id": 20,
+            "started_after_seconds": 9.4997466,
+            "processing_seconds": 0.269563
+        }
+    ],
+    "screening": false,
+    "note": "No queue backlog; one trial, not a P95 benchmark. Qwen extraction excluded; reused frozen outputs."
+}

@@ -1,0 +1,4 @@
+Manual QA
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Manual Testing, Testing, Jira, Postman.
+Viết kịch bản kiểm thử quy trình thanh toán. Báo cáo và xác nhận lỗi phần mềm.

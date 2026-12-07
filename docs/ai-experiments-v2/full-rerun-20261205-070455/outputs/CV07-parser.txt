@@ -1,0 +1,19 @@
+Hoang Quoc Huy
+Unity Game Developer
+cv07@example.com  |  Da Nang, Viet Nam
+PROFESSIONAL SUMMARY
+Game developer with two years of experience implementing gameplay mechanics in 2D and 3D
+games.
+TECHNICAL SKILLS
+C#, Unity, Git
+WORK EXPERIENCE
+Jan 2024 – Dec 2025 | Sample Studio G | Game Developer
+Implemented character controllers, collision detection and gameplay mechanics using C# and
+Unity.
+Worked with object-oriented programming, game physics, animation and scene management.
+Optimized game assets, fixed gameplay bugs and used Git for collaboration.
+PROJECTS
+2D platformer: designed movement, collision, enemy behavior and level transitions.
+EDUCATION
+Bachelor of Computer Science, 2019–2023
+Synthetic CV — testing only	CV07

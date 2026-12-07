@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Linux",
+            "evidence": "Linux Administrator"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Linux Administrator",
+            "evidence": "Linux Administrator"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Cấu hình máy chủ",
+            "evidence": "Cấu hình máy chủ và sao lưu dữ liệu"
+        },
+        {
+            "text": "Phân tích nhật ký để xử lý sự có",
+            "evidence": "Phân tích nhật ký để xử lý sự có"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Cấu hình máy chủ và sao lưu dữ liệu",
+            "evidence": "Cấu hình máy chủ và sao lưu dữ liệu"
+        },
+        {
+            "text": "Phân tích nhật ký để xử lý sự có",
+            "evidence": "Phân tích nhật ký để xử lý sự có"
+        }
+    ],
+    "professional_summary": [
+        {
+            "text": "Linux Administrator",
+            "evidence": "Linux Administrator"
+        }
+    ],
+    "rejected_claim_count": 4
+}

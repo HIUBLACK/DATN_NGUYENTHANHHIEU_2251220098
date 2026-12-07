@@ -1,0 +1,18 @@
+Trần Gia Bảo
+Junior Backend Developer
+cv02@example.com  |  Đà Nẵng, Việt Nam
+TÓM TẮT CHUYÊN MÔN
+Có 2 năm kinh nghiệm xây dựng dịch vụ web và xử lý nghiệp vụ đặt lịch; chưa có kinh nghiệm làm
+việc với hệ quản trị cơ sở dữ liệu quan hệ.
+KỸ NĂNG CHUYÊN MÔN
+PHP, Laravel, Git
+KINH NGHIỆM LÀM VIỆC
+01/2024 – 12/2025 | Công ty Mẫu B | Backend Developer
+Phát triển RESTful API bằng PHP và Laravel; kiểm tra dữ liệu biểu mẫu và quyền truy cập.
+Sử dụng MongoDB lưu thông tin lịch hẹn; triển khai các chức năng tìm kiếm và cập nhật trạng thái.
+Quản lý mã nguồn bằng Git và phối hợp với nhóm giao diện.
+DỰ ÁN
+Ứng dụng đặt lịch: xây dựng API tạo, hủy và xác nhận lịch hẹn.
+HỌC VẤN
+Cử nhân Kỹ thuật phần mềm, 2019–2023
+CV giả lập — chỉ phục vụ kiểm thử	CV02

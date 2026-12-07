@@ -7,8 +7,8 @@ use App\Jobs\AIAnalyzeResumeJob;
 use App\Models\Resume;
 use App\Models\ResumeRevision;
 use App\Models\ResumeSkill;
-use App\Support\JobCatalog;
 use App\Models\User;
+use App\Support\JobCatalog;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
@@ -23,7 +23,7 @@ use Throwable;
 
 class AIResumeAnalysisService
 {
-    public function __construct(private AIOllamaService $ollama) {}
+    public function __construct(private AIOllamaService $ollama, private AICvOcrService $ocr) {}
 
     /**
      * Đưa revision vào queue sau commit, dùng token mới cho mỗi lượt phân tích.
@@ -113,12 +113,13 @@ class AIResumeAnalysisService
         $stage = 'pdf';
         try {
             $disk = Storage::disk('local');
-            $text = $this->extractPdfText($revision);
+            [$text, $usedOcr] = $this->readPrivatePdf($revision->file_path, $revision->file_hash);
             $stage = 'ollama';
             $result = $this->ollama->analyze($text);
             $stage = 'storage';
             // Trong lúc chờ Ollama, Candidate có thể thay hoặc xóa CV nên phải kiểm tra lại.
-            $saved = $this->locked($id, function ($resume, $current) use ($token, $result, $textPath, $text, $disk) {
+            $parserVersion = mb_substr(($usedOcr ? 'ocr-v1/' : '').'ollama/'.config('ai.model').'/schema-1/coverage-1', 0, 100);
+            $saved = $this->locked($id, function ($resume, $current) use ($token, $result, $textPath, $text, $disk, $parserVersion) {
                 if (! $this->eligible($resume, $current, $token) || $current->parsing_status !== ResumeParsingStatus::Processing) {
                     return false;
                 }
@@ -130,7 +131,7 @@ class AIResumeAnalysisService
                     'parsing_status' => 'completed',
                     'parsed_at' => now(),
                     'extracted_text_path' => $textPath,
-                    'parser_version' => mb_substr('ollama/'.config('ai.model').'/schema-1', 0, 100),
+                    'parser_version' => $parserVersion,
                     'error_code' => null,
                     'error_message' => null,
                     'lease_expires_at' => null,
@@ -138,7 +139,7 @@ class AIResumeAnalysisService
                 ])->save();
                 // Chỉ liên kết kỹ năng có trong danh mục; không tự tạo kỹ năng từ câu trả lời AI.
                 $current->skills()->delete();
-                foreach (JobCatalog::skillsInVerifiedClaims($result['technical_skills']) as $skill) {
+                foreach (JobCatalog::skillsInVerifiedClaims($result['technical_skills'], true) as $skill) {
                     $item = new ResumeSkill;
                     $item->forceFill([
                         'resume_id' => $resume->id,
@@ -169,11 +170,12 @@ class AIResumeAnalysisService
                     $terminal = in_array($code, [
                         'no_extractable_text', 'invalid_private_pdf', 'pdf_hash_mismatch',
                         'pdf_parse_failed', 'invalid_local_endpoint',
-                    ], true) || $current->attempt_count >= 3;
+                    ], true) || isset(AICvOcrService::ERROR_MESSAGES[$code]) || $current->attempt_count >= 3;
                     $current->forceFill([
                         'parsing_status' => $terminal ? 'failed' : 'pending',
                         'error_code' => $code,
-                        'error_message' => 'Không phân tích được CV. Hãy kiểm tra PDF hoặc thử lại sau.',
+                        'error_message' => AICvOcrService::ERROR_MESSAGES[$code]
+                            ?? 'Không phân tích được CV. Hãy kiểm tra PDF hoặc thử lại sau.',
                         'lease_expires_at' => null,
                         'next_retry_at' => $terminal ? null : now()->addSeconds($current->attempt_count === 1 ? 30 : 90),
                     ])->save();
@@ -197,9 +199,10 @@ class AIResumeAnalysisService
         $allowed = [
             'no_extractable_text', 'invalid_private_pdf', 'pdf_hash_mismatch',
             'invalid_local_endpoint', 'invalid_ai_output', 'unsupported_ai_claim',
-            'ollama_response_failed', 'private_text_write_failed',
+            'ollama_response_failed', 'ollama_output_truncated', 'private_text_write_failed',
         ];
-        if (in_array($exception->getMessage(), $allowed, true)) {
+        if (in_array($exception->getMessage(), $allowed, true)
+            || ($stage === 'pdf' && isset(AICvOcrService::ERROR_MESSAGES[$exception->getMessage()]))) {
             return $exception->getMessage();
         }
         if ($exception instanceof ConnectionException) {
@@ -216,16 +219,8 @@ class AIResumeAnalysisService
         };
     }
 
-    /**
-     * Đọc đúng PDF riêng tư theo hash, chỉ lấy văn bản trong giới hạn; không OCR.
-     */
-    private function extractPdfText(ResumeRevision $revision): string
-    {
-        return $this->extractPrivatePdf($revision->file_path, $revision->file_hash);
-    }
-
-    /** Đọc snapshot hoặc revision đã được Service kiểm tra quyền; chỉ đường dẫn private đúng namespace. */
-    public function extractPrivatePdf(string $path, string $hash): string
+    /** Đọc đúng bytes của revision hoặc snapshot private đã được kiểm tra quyền. */
+    public function verifiedPrivatePdf(string $path, string $hash): string
     {
         $disk = Storage::disk('local');
         if (! preg_match('#^(resumes|application-snapshots)/[0-9]+/[a-f0-9-]+\.pdf$#i', $path)
@@ -234,27 +229,72 @@ class AIResumeAnalysisService
         }
         // Kiểm tra hash để bảo đảm đang phân tích đúng PDF của revision đã lưu.
         $pdf = $disk->get($path);
-        if (! hash_equals($hash, hash('sha256', $pdf))) {
+        if (! is_string($pdf) || strlen($pdf) > 5242880 || ! hash_equals($hash, hash('sha256', $pdf))) {
             throw new RuntimeException('pdf_hash_mismatch');
         }
+
+        return $pdf;
+    }
+
+    public function extractPrivatePdf(string $path, string $hash): string
+    {
+        return $this->readPrivatePdf($path, $hash)[0];
+    }
+
+    /** Parser lấy chữ theo thứ tự trang. OCR thay thế phần thiếu chữ của từng trang. */
+    private function readPrivatePdf(string $path, string $hash): array
+    {
+        $pdf = $this->verifiedPrivatePdf($path, $hash);
         $config = new Config;
         $config->setRetainImageContent(false);
         $config->setDecodeMemoryLimit(16 * 1024 * 1024);
         $config->setMaxNestingDepth(100);
         $document = (new Parser([], $config))->parseContent($pdf);
-        $text = '';
-        foreach ($document->getPages() as $page) {
-            $text .= ' '.$page->getText();
-            if (mb_strlen($text) >= 16000) {
+        $pages = array_values($document->getPages());
+        $texts = [];
+        $ocrPages = [];
+        $availableLength = 0;
+        $limit = max(1000, min(16000, config('ai.max_characters')));
+        foreach ($pages as $index => $page) {
+            $number = $index + 1;
+            $pageText = $this->ollama->normalize($page->getText());
+            $hasText = $this->usablePageText($pageText);
+            $texts[$number] = mb_substr($pageText, 0, $limit);
+            if (config('ai.ocr.enabled') && ! $hasText) {
+                $ocrPages[] = $number;
+            } else {
+                $availableLength += mb_strlen($texts[$number]) + 1;
+            }
+            if ($availableLength >= $limit) {
                 break;
             }
         }
-        $text = mb_substr($this->ollama->normalize($text), 0, max(1000, min(16000, config('ai.max_characters'))));
+        $usedOcr = false;
+        if ($ocrPages) {
+            foreach ($this->ocr->readPages($pdf, $ocrPages, count($pages)) as $number => $pageText) {
+                $pageText = $this->ollama->normalize($pageText);
+                if ($this->usablePageText($pageText)) {
+                    // Không ghép chữ parser và chữ OCR trên cùng trang, tránh trùng tiêu đề.
+                    $texts[$number] = mb_substr($pageText, 0, $limit);
+                    $usedOcr = true;
+                }
+            }
+        }
+        $text = mb_substr(implode(' ', array_filter($texts)), 0, $limit);
+        if ($ocrPages && ! $usedOcr && ! $this->usablePageText($text)) {
+            throw new RuntimeException('ocr_no_text');
+        }
         if (mb_strlen($text) < 20) {
             throw new RuntimeException('no_extractable_text');
         }
 
-        return $text;
+        return [$text, $usedOcr];
+    }
+
+    /** Ngưỡng chữ để tránh coi số trang, nhãn ngắn hoặc ký tự rác là lớp văn bản đủ dùng. */
+    private function usablePageText(string $text): bool
+    {
+        return mb_strlen($text) >= 20 && preg_match_all('/\p{L}/u', $text) >= 12;
     }
 
     /**

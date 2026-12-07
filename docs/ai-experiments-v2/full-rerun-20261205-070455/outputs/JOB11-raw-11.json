@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:06:48.6778972Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [], \"professional_roles\": [{\"text\": \"Chuyên viên phân tích nghiệp vụ\", \"evidence\": \"Chuyên viên phân tích nghiệp vụ\"}, {\"text\": \"Business Analyst\", \"evidence\": \"Business Analyst\"}], \"experience_requirements\": [{\"text\": \"Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan\", \"evidence\": \"Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan\"}, {\"text\": \"Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi\", \"evidence\": \"Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi\"}], \"education_certifications\": [], \"responsibilities\": [{\"text\": \"Tiếp nhận nhu cầu nghiệp vụ\", \"evidence\": \"Tiếp nhận nhu cầu nghiệp vụ\"}, {\"text\": \"Tổng hợp vấn đề\", \"evidence\": \"Tổng hợp vấn đề\"}, {\"text\": \"Trao đổi với các bộ phận và theo dõi tiến độ xử lý\", \"evidence\": \"Trao đổi với các bộ phận và theo dõi tiến độ xử lý\"}], \"other_requirements\": [{\"text\": \"Không yêu cầu kỹ năng công nghệ cụ thể\", \"evidence\": \"Không yêu cầu kỹ năng công nghệ cụ thể\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5671194800,
+    "load_duration": 2896581600,
+    "prompt_eval_count": 633,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 243171000,
+    "eval_count": 272,
+    "eval_duration": 2522733000
+}

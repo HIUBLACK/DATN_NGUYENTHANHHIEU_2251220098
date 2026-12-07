@@ -34,7 +34,7 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
         parent::setUp();
         $this->owner = auth()->user();
         $this->companyFixture($this->owner->id);
-        $this->input = $this->completeInput();
+        $this->input = array_replace($this->completeInput(), ['requirements' => 'Required PHP']);
         Http::preventStrayRequests();
         Queue::fake();
         config(['ai.base_url' => 'http://127.0.0.1:11434']);
@@ -44,14 +44,17 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
     {
         $job = app(RecruiterJobService::class)->create($this->owner, $this->input);
 
-        return $this->publishFixture($job);
+        $version = $this->publishFixture($job);
+        $this->legacySkillsFixture($version);
+
+        return $version;
     }
 
     private function response(JobVersion $version): array
     {
         $result = array_fill_keys(array_keys(AIOllamaService::JOB_SECTIONS), []);
         $name = $version->skills->firstOrFail()->name;
-        $result['preferred_skills'] = [['text' => $name, 'evidence' => $name]];
+        $result['required_skills'] = [['text' => $name, 'evidence' => 'Required '.$name]];
 
         return ['done' => true, 'message' => ['content' => json_encode($result)]];
     }
@@ -94,7 +97,7 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
         DB::table('jobs')->where('id', $job->id)->delete();
     }
 
-    public function test_result_preserves_structured_skills_and_business_timestamp(): void
+    public function test_result_syncs_verified_skills_and_preserves_business_timestamp(): void
     {
         $version = $this->version();
         $before = $version->getRawOriginal('updated_at');
@@ -238,7 +241,8 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
         $stored = $version->fresh();
         $this->assertSame('completed', $stored->ai_analysis_status);
         $this->assertSame('structured_only_no_supplement', $stored->ai_analysis_result['extraction_outcome']);
-        $this->assertNotEmpty($stored->ai_analysis_result['structured_requirements']['skills']);
+        $this->assertSame('none', $stored->ai_analysis_result['skill_resolution']['state']);
+        $this->assertSame(0, $stored->skillRequirements()->count());
         Http::assertNothingSent();
     }
 
@@ -258,7 +262,7 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
         }
     }
 
-    public function test_truncated_json_is_classified_and_cv_schema_is_unchanged(): void
+    public function test_truncated_json_is_classified_with_current_section_limits(): void
     {
         Http::fake(['*' => Http::response([
             'done' => true, 'done_reason' => 'length', 'message' => ['content' => '{'],
@@ -269,7 +273,7 @@ class AIJobAnalysisTest extends AuthenticatedDemoTestCase
         } catch (RuntimeException $exception) {
             $this->assertSame('ollama_output_truncated', $exception->getMessage());
         }
-        Http::assertSent(fn ($request) => $request['format']['properties']['required_skills']['maxItems'] === 3);
+        Http::assertSent(fn ($request) => $request['format']['properties']['required_skills']['maxItems'] === 12);
     }
 
     public function test_queue_outcomes_distinguish_busy_stale_and_terminal(): void

@@ -2,17 +2,16 @@
 
 namespace App\Services;
 
-use App\Support\JobCatalog;
-
 use App\Enums\JobReviewStatus;
 use App\Enums\JobStatus;
 use App\Models\ActivityLog;
 use App\Models\Company;
 use App\Models\Job;
 use App\Models\JobVersion;
-use App\Models\JobVersionSkill;
 use App\Models\User;
+use App\Support\JobCatalog;
 use App\Support\JobInput;
+use App\Support\VietnamAddress;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Validator;
@@ -27,17 +26,12 @@ class RecruiterJobService
                 [, $record] = $this->lockJob($actor, $jobId, 'update');
                 $original = $this->editableVersion($record, $data);
                 $saved = $this->formData($original);
-                $fields = array_merge(array_diff(JobInput::FIELDS, ['position']), ['job_position_id', 'industry_id', 'job_specialization_id', 'job_level_id', 'skills']);
+                $fields = array_merge(array_diff(JobInput::FIELDS, ['position']), ['job_position_id', 'industry_id', 'job_specialization_id', 'job_level_id']);
                 $changed = false;
                 foreach ($fields as $field) {
                     $old = $saved[$field] ?? null;
                     $new = $data[$field] ?? null;
-                    if ($field === 'skills') {
-                        $old = array_map('intval', $old ?? []);
-                        $new = array_map('intval', $new ?? []);
-                        sort($old);
-                        sort($new);
-                    } elseif (in_array($field, ['salary_min', 'salary_max'], true) && $old !== null && $new !== null) {
+                    if (in_array($field, ['salary_min', 'salary_max'], true) && $old !== null && $new !== null) {
                         $old = bcadd((string) $old, '0', 2);
                         $new = bcadd((string) $new, '0', 2);
                     } else {
@@ -49,7 +43,7 @@ class RecruiterJobService
                         break;
                     }
                 }
-                if (! $changed) {
+                if (! $changed && $original->review_status !== JobReviewStatus::Cancelled) {
                     throw ValidationException::withMessages(['job' => 'Bạn chưa thay đổi nội dung tin tuyển dụng.']);
                 }
             }
@@ -66,21 +60,21 @@ class RecruiterJobService
 
     public function reviewBaseline(Job $job): array
     {
-        $version = $job->publishedVersion ?? $this->latest($job);
+        $latest = $this->latest($job);
+        $version = $job->publishedVersion ?? $latest;
         $data = $this->formData($version);
         $labels = [
-            'ward_code' => \App\Support\VietnamAddress::ward($version->ward_code)['name'] ?? null,
+            'ward_code' => VietnamAddress::ward($version->ward_code)['name'] ?? null,
             'job_position_id' => $version->position,
             'industry_id' => $version->industry?->name,
             'job_specialization_id' => $version->specialization?->name,
             'job_level_id' => $version->level?->name,
-            'skills' => $version->skills->pluck('name')->all(),
         ];
 
         return [
             'label' => ($job->published_version_id ? 'Bản công khai' : 'Bản đã lưu').' V'.$version->version_number,
             'values' => $data,
-            'savedValues' => $this->formData($this->latest($job)),
+            'savedValues' => $latest->review_status === JobReviewStatus::Cancelled ? null : $this->formData($latest),
             'labels' => $labels,
         ];
     }
@@ -118,7 +112,7 @@ class RecruiterJobService
             [$user, $job] = $this->lockJob($actor, $id, 'update');
             $version = $this->editableVersion($job, $data);
             if ($version->review_status !== JobReviewStatus::Draft) {
-                // Approved/rejected là lịch sử bất biến; POST/PUT mới tạo bản sao để chỉnh sửa.
+                // Bản đã xử lý hoặc đã hủy là lịch sử; chỉnh sửa tạo bản nháp từ bản sao.
                 // Bản mới không được kế thừa kết quả/token AI của nội dung phiên bản cũ.
                 $copy = $version->replicate([
                     'pending_slot', 'submitted_at', 'reviewed_at',
@@ -158,6 +152,9 @@ class RecruiterJobService
     {
         DB::transaction(function () use ($actor, $id, $action) {
             [$user, $job] = $this->lockJob($actor, $id, 'operate');
+            if ($job->hasExpired()) {
+                throw ValidationException::withMessages(['job' => 'Tin tuyển dụng đã hết hạn, chỉ có thể xem chi tiết.']);
+            }
             $target = match ($action) {
                 'pause' => JobStatus::Paused,
                 'reopen' => JobStatus::Open,
@@ -185,6 +182,59 @@ class RecruiterJobService
         });
     }
 
+    /** Khóa tin trước phiên bản để xếp thứ tự với ứng tuyển, kiểm duyệt và AI. */
+    public function delete(User $actor, int $id, string $expectedUpdatedAt): void
+    {
+        DB::transaction(function () use ($actor, $id, $expectedUpdatedAt) {
+            [$user, $job] = $this->lockJob($actor, $id, 'delete');
+            if ($job->deleted_at !== null) {
+                return;
+            }
+            $this->ensureCurrentJob($job, $expectedUpdatedAt);
+            $pending = $job->versions()->where('review_status', JobReviewStatus::Pending)
+                ->lockForUpdate()->first();
+            if ($pending) {
+                $pending->review_status = JobReviewStatus::Cancelled;
+                $pending->save();
+            }
+
+            $job->deleted_at = now('UTC');
+            $job->save();
+            app(AIJobAnalysisService::class)->cancelForDeletedJob($job);
+            $this->log($user, $job, $job->status, 'job.delete', [
+                'deleted_at' => $job->getRawOriginal('deleted_at'),
+                'cancelled_version_id' => $pending?->id,
+            ], ['deleted_at' => null]);
+        }, 3);
+    }
+
+    /** Khôi phục dữ liệu quản lý. Tin chỉ công khai sau thao tác mở hoặc duyệt riêng. */
+    public function restore(User $actor, int $id, string $expectedUpdatedAt): void
+    {
+        DB::transaction(function () use ($actor, $id, $expectedUpdatedAt) {
+            [$user, $job] = $this->lockJob($actor, $id, 'restore');
+            $this->ensureCurrentJob($job, $expectedUpdatedAt);
+            $published = $job->publishedVersionQuery()->lockForUpdate()->first();
+            $oldStatus = $job->status;
+            $deletedAt = $job->getRawOriginal('deleted_at');
+            $job->deleted_at = null;
+            $job->status = $published?->review_status === JobReviewStatus::Approved
+                ? JobStatus::Paused : JobStatus::Draft;
+            $job->save();
+            $this->log($user, $job, $oldStatus, 'job.restore', ['deleted_at' => null], ['deleted_at' => $deletedAt]);
+            if ($published?->ai_error_code === 'job_deleted') {
+                app(AIJobAnalysisService::class)->afterApproval($published->id);
+            }
+        }, 3);
+    }
+
+    private function ensureCurrentJob(Job $job, string $expectedUpdatedAt): void
+    {
+        if ($job->getRawOriginal('updated_at') !== $expectedUpdatedAt) {
+            throw ValidationException::withMessages(['job' => 'Tin đã thay đổi. Vui lòng tải lại trang trước khi thao tác.']);
+        }
+    }
+
     public function formData(JobVersion $version): array
     {
         $data = $version->only(JobInput::FIELDS);
@@ -194,7 +244,6 @@ class RecruiterJobService
         $data['job_level_id'] = $version->job_level_id;
         $data['job_specialization_id'] = $version->job_specialization_id;
         $data['job_category_id'] = $version->specialization?->job_category_id;
-        $data['skills'] = $version->skills->pluck('id')->all();
         $data['version_id'] = $version->id;
         $data['updated_at'] = $version->getRawOriginal('updated_at');
 
@@ -221,7 +270,7 @@ class RecruiterJobService
     public function catalogOptions(): array
     {
         $options = [];
-        foreach (['positions', 'industries', 'levels', 'categories', 'specializations', 'skills'] as $group) {
+        foreach (['positions', 'industries', 'levels', 'categories', 'specializations'] as $group) {
             $options[$group] = JobCatalog::all($group);
         }
 
@@ -268,15 +317,8 @@ class RecruiterJobService
         }
         $version->updated_at = now();
         $version->save();
-        $skillIds = array_map('intval', $data['skills'] ?? []);
-        $version->skillRequirements()->whereNotIn('skill_id', $skillIds)->delete();
-        foreach ($skillIds as $skillId) {
-            $pivot = $version->skillRequirements()->where('skill_id', $skillId)->first() ?? new JobVersionSkill;
-            $pivot->job_version_id = $version->id;
-            $pivot->skill_id = $skillId;
-            $pivot->is_required = true;
-            $pivot->save();
-        }
+        // Kỹ năng do AI xác định sau kiểm duyệt; không nhận pivot từ request.
+        $version->skillRequirements()->delete();
     }
 
     private function validateCatalogs(array $data): void
@@ -292,22 +334,18 @@ class RecruiterJobService
                 throw ValidationException::withMessages([$field => 'Lựa chọn không hợp lệ. Vui lòng chọn lại.']);
             }
         }
-        foreach ($data['skills'] ?? [] as $id) {
-            if (! JobCatalog::find('skills', $id)) {
-                throw ValidationException::withMessages(['skills' => 'Kỹ năng không hợp lệ.']);
-            }
-        }
+
     }
 
-    private function log(User $actor, Job $job, ?JobStatus $old, string $action): void
+    private function log(User $actor, Job $job, ?JobStatus $old, string $action, array $new = [], array $previous = []): void
     {
         $log = new ActivityLog;
         $log->actor_id = $actor->id;
         $log->subject_type = 'job';
         $log->subject_id = $job->id;
         $log->action = $action;
-        $log->old_values = $old ? ['status' => $old->value, 'status_before_block' => null] : null;
-        $log->new_values = ['status' => $job->status->value, 'status_before_block' => null];
+        $log->old_values = $old ? ['status' => $old->value, 'status_before_block' => null] + $previous : null;
+        $log->new_values = ['status' => $job->status->value, 'status_before_block' => null] + $new;
         $log->save();
     }
 }

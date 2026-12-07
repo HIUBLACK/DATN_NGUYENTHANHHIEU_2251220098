@@ -1,0 +1,44 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "technical_skills": [
+            {
+                "text": "SQL",
+                "evidence": "SQL"
+            },
+            {
+                "text": "Python",
+                "evidence": "Python"
+            },
+            {
+                "text": "Excel",
+                "evidence": "Excel"
+            }
+        ],
+        "professional_roles": [
+            {
+                "text": "Technical writer",
+                "evidence": "Technical writer"
+            }
+        ],
+        "work_experience": [
+            {
+                "text": "Wrote an introductory glossary containing the terms customer segmentation, retention, revenue forecasting, dashboard and predictive modeling",
+                "evidence": "Wrote an introductory glossary containing the terms customer segmentation, retention, revenue forecasting, dashboard and predictive modeling"
+            }
+        ],
+        "education": [],
+        "certifications": [],
+        "projects": [],
+        "professional_summary": [
+            {
+                "text": "Technical writer",
+                "evidence": "Technical writer"
+            }
+        ],
+        "rejected_claim_count": 1
+    },
+    "seconds": 5.1245845
+}

@@ -1,0 +1,56 @@
+sample,check,type,status,details
+JOB01,create_submit,integration,PASS,RecruiterJobService
+JOB01,job_analysis,integration,PASS,completed
+JOB02,create_submit,integration,PASS,RecruiterJobService
+JOB02,job_analysis,integration,PASS,completed
+JOB03,create_submit,integration,PASS,RecruiterJobService
+JOB03,job_analysis,integration,PASS,completed
+JOB04,create_submit,integration,PASS,RecruiterJobService
+JOB04,job_analysis,integration,PASS,completed
+JOB05,create_submit,integration,PASS,RecruiterJobService
+JOB05,job_analysis,integration,PASS,completed
+JOB06,create_submit,integration,PASS,RecruiterJobService
+JOB06,job_analysis,integration,PASS,completed
+JOB07,create_submit,integration,PASS,RecruiterJobService
+JOB07,job_analysis,integration,FAIL,unsupported_ai_claim
+JOB08,create_submit,integration,PASS,RecruiterJobService
+JOB08,job_analysis,integration,PASS,completed
+JOB09,create_submit,integration,PASS,RecruiterJobService
+JOB09,job_analysis,integration,FAIL,unsupported_ai_claim
+JOB10,create_submit,integration,PASS,RecruiterJobService
+JOB10,job_analysis,integration,PASS,completed
+JOB11,create_submit,integration,PASS,RecruiterJobService
+JOB11,job_analysis,integration,PASS,completed
+JOB12,create_submit,integration,PASS,RecruiterJobService
+JOB12,job_analysis,integration,PASS,completed
+JOB13,create_submit,integration,PASS,RecruiterJobService
+JOB13,job_analysis,integration,PASS,completed
+CV01,cv_analysis,integration,PASS,completed
+CV02,cv_analysis,integration,PASS,completed
+CV03,cv_analysis,integration,PASS,completed
+CV04,cv_analysis,integration,PASS,completed
+CV05,cv_analysis,integration,PASS,completed
+CV06,cv_analysis,integration,PASS,completed
+CV07,cv_analysis,integration,PASS,completed
+CV08,cv_analysis,integration,PASS,completed
+CV09,cv_analysis,integration,PASS,completed
+CV10,cv_analysis,integration,PASS,completed
+CV11,cv_analysis,integration,PASS,completed
+CV12,cv_analysis,integration,PASS,completed
+CV01,recommendation,integration,PASS,"no run"
+CV01,snapshot,integration,PASS,"SHA-256 snapshot equals submitted revision"
+CV02,recommendation,integration,PASS,"no run"
+CV03,recommendation,integration,PASS,"no run"
+CV04,recommendation,integration,PASS,"no run"
+CV05,recommendation,integration,PASS,"no run"
+CV06,recommendation,integration,PASS,"no run"
+CV06,snapshot,integration,PASS,"SHA-256 snapshot equals submitted revision"
+CV07,recommendation,integration,PASS,"no run"
+CV08,recommendation,integration,PASS,"no run"
+CV09,recommendation,integration,PASS,"no run"
+CV10,recommendation,integration,PASS,"no run"
+CV10,snapshot,integration,PASS,"SHA-256 snapshot equals submitted revision"
+CV11,recommendation,integration,PASS,"no run"
+CV11,snapshot,integration,PASS,"SHA-256 snapshot equals submitted revision"
+CV12,recommendation,integration,PASS,"no run"
+CV12,pair_count,integration,PASS,"156 / 156"

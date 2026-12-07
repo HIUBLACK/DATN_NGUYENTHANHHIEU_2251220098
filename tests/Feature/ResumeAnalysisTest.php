@@ -6,6 +6,7 @@ use App\Enums\ResumeParsingStatus;
 use App\Enums\UserRole;
 use App\Jobs\AIAnalyzeResumeJob;
 use App\Models\ResumeRevision;
+use App\Services\AICvOcrService;
 use App\Services\AIOllamaService;
 use App\Services\AIResumeAnalysisService;
 use App\Services\CandidateResumeService;
@@ -23,6 +24,37 @@ class ResumeAnalysisTest extends AuthenticatedDemoTestCase
     use PdfFixtures;
 
     private const TEXT = 'Backend Developer with PHP and Laravel experience.';
+
+    public function test_cv_status_reads_only_current_revision_for_owner(): void
+    {
+        Queue::fake();
+        Http::fake();
+        $this->mock(AICvOcrService::class)->shouldNotReceive('readPages');
+        $revision = $this->revision();
+        $resume = $revision->resume;
+        $key = 'fragments.cv-'.$resume->public_id.'-1';
+        $url = route('candidate.cv-ai-status');
+        $this->getJson($url)->assertOk()->assertJsonPath($key, fn ($html) => str_contains($html, 'data-ai-state="pending"'));
+        $revision->forceFill(['parsing_status' => 'processing'])->save();
+        $this->getJson($url)->assertJsonPath($key, fn ($html) => str_contains($html, 'data-ai-state="processing"'));
+        $revision->forceFill([
+            'parsing_status' => 'completed', 'parsed_at' => now(), 'parser_version' => 'fixture',
+            'extracted_text_path' => 'fixture.txt', 'analysis_result' => ['technical_skills' => [['text' => 'PHP']]],
+        ])->save();
+        $this->getJson($url)->assertJsonPath($key, fn ($html) => str_contains(strip_tags($html), 'PHP')
+            && str_contains($html, 'data-ai-state="completed"'));
+        app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf(self::TEXT), $resume->public_id);
+        $this->getJson($url)->assertJsonMissingPath($key);
+        $resume->refresh()->currentRevision()->firstOrFail()
+            ->forceFill(['parsing_status' => 'failed', 'error_code' => 'ocr_timeout'])->save();
+        $this->getJson($url)->assertJsonPath('fragments.cv-'.$resume->public_id.'-2',
+            fn ($html) => str_contains($html, 'data-ai-state="failed"') && str_contains($html, 'OCR vượt thời gian'));
+        $this->flushSession();
+        $this->loginDemoUser(UserRole::Candidate);
+        $this->getJson($url)->assertExactJson(['fragments' => []]);
+        Http::assertNothingSent();
+        Queue::assertNothingPushed();
+    }
 
     protected function setUp(): void
     {
@@ -52,6 +84,7 @@ class ResumeAnalysisTest extends AuthenticatedDemoTestCase
 
     public function test_valid_result_is_saved_once_with_existing_catalog_skills(): void
     {
+        $this->mock(AICvOcrService::class)->shouldNotReceive('readPages');
         $revision = $this->revision();
         Http::fake(['127.0.0.1:11434/*' => Http::response($this->response())]);
         $this->process($revision);
@@ -70,11 +103,14 @@ class ResumeAnalysisTest extends AuthenticatedDemoTestCase
 
     public function test_replaced_or_deleted_cv_does_not_receive_stale_result(): void
     {
+        config(['ai.ocr.enabled' => true]);
         foreach (['replace', 'delete'] as $action) {
-            $revision = $this->revision();
+            $resume = app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf([null]));
+            $revision = $resume->currentRevision()->firstOrFail();
             Http::swap(new Factory);
             Http::preventStrayRequests();
-            Http::fake(function () use ($revision, $action) {
+            Http::fake(['*' => Http::response($this->response())]);
+            $this->mock(AICvOcrService::class)->shouldReceive('readPages')->once()->andReturnUsing(function () use ($revision, $action) {
                 $resume = $revision->resume;
                 if ($action === 'replace') {
                     app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf(self::TEXT), $resume->public_id);
@@ -82,11 +118,91 @@ class ResumeAnalysisTest extends AuthenticatedDemoTestCase
                     $resume->delete();
                 }
 
-                return Http::response($this->response());
+                return [1 => self::TEXT];
             });
             $this->process($revision);
             $this->assertNull($revision->refresh()->analysis_result);
             $this->assertSame(0, $revision->skills()->count());
+        }
+    }
+
+    public function test_scan_and_mixed_pdf_reach_ai_in_page_order(): void
+    {
+        config(['ai.ocr.enabled' => true]);
+        $ocr = $this->mock(AICvOcrService::class)->makePartial()->shouldAllowMockingProtectedMethods();
+        $this->configureMockExecutables();
+        $ocr->shouldReceive('run')->andReturnUsing(function ($args) {
+            if (in_array('--list-langs', $args, true)) {
+                return "eng\nvie\n";
+            }
+            if (in_array('-box', $args, true)) {
+                $count = (int) $args[4];
+                if ($count === 1) {
+                    return "Pages: 1\nCropBox: 0.00 0.00 200.00 200.00";
+                }
+                return "Pages: $count\n".implode("\n", array_map(
+                    fn ($number) => "Page $number CropBox: 0.00 0.00 200.00 200.00", range(1, $count)
+                ));
+            }
+            if (in_array('-png', $args, true)) {
+                file_put_contents(end($args).'.png', base64_decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jG9sAAAAASUVORK5CYII='));
+                return '';
+            }
+            $this->assertContains('vie+eng', $args);
+            return 'Kỹ năng. '.self::TEXT;
+        });
+        Http::fake(['*' => Http::response($this->response())]);
+        foreach ([[null], ['First page professional experience', null, 'Final page professional projects']] as $pages) {
+            $resume = app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf($pages));
+            $revision = $resume->currentRevision()->firstOrFail();
+            $this->process($revision);
+            $revision->refresh();
+            $this->assertSame(ResumeParsingStatus::Completed, $revision->parsing_status);
+            $this->assertStringStartsWith('ocr-v1/', $revision->parser_version);
+            $expected = count($pages) === 1
+                ? 'Kỹ năng. '.self::TEXT
+                : 'First page professional experience Kỹ năng. '.self::TEXT.' Final page professional projects';
+            $this->assertSame($expected, Storage::disk('local')->get($revision->extracted_text_path));
+            Http::assertSent(fn ($request) => $request['messages'][1]['content'] === $expected);
+        }
+        $this->assertSame([], Storage::disk('local')->directories('resume-ocr'));
+    }
+
+    public function test_ocr_limits_and_timeout_stop_without_leaking_temporary_files(): void
+    {
+        config(['ai.ocr.enabled' => true, 'ai.ocr.pdfinfo' => null]);
+        $service = app(AICvOcrService::class);
+        foreach ([
+            ['ocr_page_limit', range(1, 11), 11],
+            ['ocr_tools_missing', [1], 1],
+        ] as [$code, $pages, $count]) {
+            try {
+                $service->readPages('%PDF fixture', $pages, $count);
+                $this->fail('Expected OCR to stop.');
+            } catch (RuntimeException $error) {
+                $this->assertSame($code, $error->getMessage());
+            }
+        }
+        $this->configureMockExecutables();
+        $ocr = $this->mock(AICvOcrService::class)->makePartial()->shouldAllowMockingProtectedMethods();
+        $ocr->shouldReceive('run')->once()->andReturn("eng\nvie\n");
+        $ocr->shouldReceive('run')->once()->andThrow(new RuntimeException('ocr_timeout'));
+        $resume = app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf([null]));
+        $revision = $resume->currentRevision()->firstOrFail();
+        $this->process($revision);
+        $this->process($revision);
+        $revision->refresh();
+        $this->assertSame('ocr_timeout', $revision->error_code);
+        $this->assertSame(ResumeParsingStatus::Failed, $revision->parsing_status);
+        $this->assertSame(1, $revision->attempt_count);
+        $this->assertSame([], Storage::disk('local')->directories('resume-ocr'));
+        Http::assertNothingSent();
+    }
+
+    private function configureMockExecutables(): void
+    {
+        foreach (['pdfinfo', 'pdftoppm', 'tesseract'] as $name) {
+            config(['ai.ocr.'.$name => PHP_BINARY]);
         }
     }
 
@@ -196,6 +312,7 @@ class ResumeAnalysisTest extends AuthenticatedDemoTestCase
 
     public function test_unreadable_pdf_fails_queue_without_calling_ollama(): void
     {
+        config(['ai.ocr.enabled' => false]);
         $resume = app(CandidateResumeService::class)->upload(auth()->user(), $this->pdf('CV'));
         $revision = $resume->currentRevision()->firstOrFail();
         $job = (new AIAnalyzeResumeJob($revision->id, $revision->processing_token))->withFakeQueueInteractions();

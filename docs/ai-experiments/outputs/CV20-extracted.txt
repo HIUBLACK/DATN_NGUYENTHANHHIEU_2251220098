@@ -1,0 +1,1 @@
+Database Administrator Two years of professional experience. Skills: MySQL, PostgreSQL, SQL, Linux. Maintained database backups and replication. Diagnosed slow queries and recovery failures.

@@ -1,12 +1,9 @@
 @extends('Candidate.master')
 
 @section('content')
-    <section class="site-section">
+    <section class="site-section candidate-messaging-section" aria-label="Hộp thư ứng viên">
         <div class="container">
-            @include('Candidate.empty-state', [
-                'emptyTitle' => 'Chưa có tin nhắn',
-                'emptyDescription' => 'Kênh nhắn tin chưa được kết nối trong giai đoạn giao diện này.',
-            ])
+            @include('shared.messaging-inbox', ['routePrefix' => 'candidate.messages'])
         </div>
     </section>
 @endsection

@@ -1,0 +1,38 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Vue.js",
+            "evidence": "Vue.js"
+        },
+        {
+            "text": "JavaScript",
+            "evidence": "JavaScript"
+        },
+        {
+            "text": "CSS",
+            "evidence": "CSS"
+        },
+        {
+            "text": "HTML",
+            "evidence": "HTML"
+        }
+    ],
+    "professional_roles": [],
+    "work_experience": [
+        {
+            "text": "Built inventory screens and reusable interface components",
+            "evidence": "Built inventory screens and reusable interface components"
+        },
+        {
+            "text": "Improved keyboard navigation",
+            "evidence": "Improved keyboard navigation"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [],
+    "rejected_claim_count": 5
+}

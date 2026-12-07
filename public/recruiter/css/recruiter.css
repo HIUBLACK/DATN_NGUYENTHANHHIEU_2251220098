@@ -50,6 +50,56 @@
     white-space: normal;
 }
 
+.job-row-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+}
+
+.job-row-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    min-height: 2.375rem;
+    border-radius: 0.625rem;
+}
+
+.job-row-actions .job-row-view {
+    padding-inline: 0.75rem;
+    background-color: var(--bs-primary-bg-subtle);
+    color: var(--bs-primary-text-emphasis);
+    font-weight: 600;
+}
+
+.job-row-actions .job-row-view:hover {
+    background-color: var(--bs-primary);
+    color: #fff;
+}
+
+.job-row-actions .job-row-tool {
+    min-width: 2.375rem;
+    padding: 0.375rem;
+    border-color: var(--bs-border-color);
+    color: var(--bs-body-color);
+}
+
+.job-row-actions .job-row-tool:hover,
+.job-row-actions .job-row-tool.show {
+    background-color: var(--bs-tertiary-bg);
+    border-color: var(--bs-secondary-color);
+}
+
+.job-row-menu {
+    min-width: 10rem;
+    border-radius: 0.625rem;
+    box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.12);
+}
+
+.job-row-menu .dropdown-item {
+    padding-block: 0.5rem;
+}
+
 .recruiter-content-text {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
@@ -126,6 +176,10 @@
 .recruiter-page-number[aria-current="page"] {
     color: var(--brand-forest-dark);
     background: var(--brand-lime);
+}
+
+.page-header .page-title {
+    font-size: 1.25rem;
 }
 
 @media (max-width: 575.98px) {
@@ -347,5 +401,75 @@
 }
 #ai-evaluation {
     scroll-margin-top: 110px;
+}
+
+.ai-evaluation-metric,
+.ai-evaluation-skill-group {
+    height: 100%;
+    padding: 1rem;
+    border: 1px solid var(--ai-panel-border);
+    border-radius: 0.875rem;
+    background: var(--ai-panel-background);
+}
+
+.ai-evaluation-metric-fit {
+    --ai-panel-border: #b9d9fb;
+    --ai-panel-background: #edf6ff;
+    --ai-accent: #0069d1;
+}
+
+.ai-evaluation-metric-semantic {
+    --ai-panel-border: #ddd2fb;
+    --ai-panel-background: #f6f2ff;
+    --ai-accent: #7250b5;
+}
+
+.ai-evaluation-metric-skills,
+.ai-evaluation-skill-group-matched {
+    --ai-panel-border: #c4e6d7;
+    --ai-panel-background: #f0faf5;
+    --ai-accent: #147a58;
+    --ai-chip-background: #d8f1e5;
+}
+
+.ai-evaluation-skill-group-missing {
+    --ai-panel-border: #eedbb9;
+    --ai-panel-background: #fff9ee;
+    --ai-accent: #83521b;
+    --ai-chip-background: #faeacb;
+}
+
+.ai-evaluation-metric h3 i,
+.ai-evaluation-skill-group h3 i {
+    color: var(--ai-accent);
+}
+
+.ai-evaluation-score {
+    color: var(--ai-accent);
+    font-size: 1.65rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.progress.ai-evaluation-progress {
+    height: 0.6rem;
+    border-radius: 1rem;
+    background-color: var(--ai-panel-border);
+}
+
+.ai-evaluation-progress .progress-bar {
+    border-radius: inherit;
+    background-color: var(--ai-accent);
+}
+
+.ai-evaluation-skill {
+    max-width: 100%;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    background: var(--ai-chip-background);
+    color: var(--ai-accent);
+    font-size: 0.875rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
 }
 

@@ -1,0 +1,27 @@
+[
+    {
+        "id": 3,
+        "application_id": 3,
+        "job_id": 10,
+        "job_version_id": 10,
+        "resume_snapshot_hash": "5d9e5a6c328ebeae4c853934e7c32e13dffb324c5d73b53aff9d5515ed7a5da1",
+        "model_version": "application-v1:9228cdfefd566d02e7bac0f0b51b5ed64aff2417e941edff8076ed6b881cb775",
+        "formula_version": "v2-required",
+        "score": "38.42",
+        "semantic_score": "52.92",
+        "skill_score": "16.67",
+        "matched_skills": "[{\"skill_id\":2,\"name\":\"Git\"}]",
+        "missing_skills": "[{\"skill_id\":105,\"name\":\"Docker\"},{\"skill_id\":109,\"name\":\"Linux\"},{\"skill_id\":110,\"name\":\"Kubernetes\"},{\"skill_id\":144,\"name\":\"Jenkins\"},{\"skill_id\":176,\"name\":\"Prometheus\"}]",
+        "explanation": "Tìm thấy 1\/6 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.\nCV snapshot revision 1; JobVersion 10; embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+        "evaluation_status": "completed",
+        "evaluated_at": "2026-12-05 04:49:21.000000",
+        "error_code": null,
+        "error_message": null,
+        "attempt_count": 1,
+        "started_at": "2026-12-05 04:49:18.828087",
+        "lease_expires_at": null,
+        "next_retry_at": null,
+        "created_at": "2026-12-05 04:49:18.808901",
+        "updated_at": "2026-12-05 04:49:21.053632"
+    }
+]

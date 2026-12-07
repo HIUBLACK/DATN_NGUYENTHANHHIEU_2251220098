@@ -1,0 +1,4 @@
+DevOps Engineer
+Có 2 năm kinh nghiệm chuyên môn.
+Kỹ năng: Docker, Kubernetes, Linux, CI/CD.
+Triển khai ứng dụng bằng container. Theo dõi sự cố và tự động hóa phát hành.

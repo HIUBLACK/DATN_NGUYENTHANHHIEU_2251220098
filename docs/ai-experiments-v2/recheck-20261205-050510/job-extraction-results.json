@@ -1,0 +1,132 @@
+{
+    "JOB07": {
+        "job_id": 1,
+        "version_id": 1,
+        "status": "failed",
+        "error": "unsupported_ai_claim",
+        "attempts": 3,
+        "analysis": null,
+        "pivot": []
+    },
+    "JOB09": {
+        "job_id": 2,
+        "version_id": 2,
+        "status": "failed",
+        "error": "unsupported_ai_claim",
+        "attempts": 3,
+        "analysis": null,
+        "pivot": []
+    },
+    "JOB11": {
+        "job_id": 3,
+        "version_id": 3,
+        "status": "completed",
+        "error": null,
+        "attempts": 1,
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "required_skills": [],
+            "professional_roles": [
+                {
+                    "text": "Chuyên viên phân tích nghiệp vụ",
+                    "evidence": "Chuyên viên phân tích nghiệp vụ"
+                },
+                {
+                    "text": "IT Business Support — kiểm thử không yêu cầu kỹ năng",
+                    "evidence": "IT Business Support — kiểm thử không yêu cầu kỹ năng"
+                }
+            ],
+            "experience_requirements": [
+                {
+                    "text": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi",
+                    "evidence": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi."
+                },
+                {
+                    "text": "Không yêu cầu kỹ năng công nghệ cụ thể",
+                    "evidence": "Không yêu cầu kỹ năng công nghệ cụ thể."
+                },
+                {
+                    "text": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý",
+                    "evidence": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý."
+                }
+            ],
+            "education_certifications": [
+                {
+                    "text": "Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan",
+                    "evidence": "Tốt nghiệp ngành Công nghệ thông tin hoặc ngành liên quan."
+                },
+                {
+                    "text": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi",
+                    "evidence": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi."
+                },
+                {
+                    "text": "Không yêu cầu kỹ năng công nghệ cụ thể",
+                    "evidence": "Không yêu cầu kỹ năng công nghệ cụ thể."
+                },
+                {
+                    "text": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý",
+                    "evidence": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý."
+                }
+            ],
+            "responsibilities": [
+                {
+                    "text": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi",
+                    "evidence": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi."
+                },
+                {
+                    "text": "Không yêu cầu kỹ năng công nghệ cụ thể",
+                    "evidence": "Không yêu cầu kỹ năng công nghệ cụ thể."
+                },
+                {
+                    "text": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý",
+                    "evidence": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý."
+                }
+            ],
+            "other_requirements": [
+                {
+                    "text": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi",
+                    "evidence": "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi."
+                },
+                {
+                    "text": "Không yêu cầu kỹ năng công nghệ cụ thể",
+                    "evidence": "Không yêu cầu kỹ năng công nghệ cụ thể."
+                },
+                {
+                    "text": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý",
+                    "evidence": "Tiếp nhận nhu cầu nghiệp vụ, tổng hợp vấn đề, trao đổi với các bộ phận và theo dõi tiến độ xử lý."
+                }
+            ],
+            "preferred_skills": [],
+            "rejected_claim_count": 0,
+            "rejected_claim_counts": [],
+            "extraction_outcome": "verified_claims",
+            "skill_resolution": {
+                "version": "requirements-2",
+                "state": "insufficient",
+                "resolver_version": "requirements-2.3",
+                "semantic_only_reason": null,
+                "supplemented_skill_ids": [],
+                "unmapped_claims": [
+                    "Có khả năng phân tích vấn đề nghiệp vụ, giao tiếp và học hỏi.",
+                    "Không yêu cầu kỹ năng công nghệ cụ thể."
+                ],
+                "omitted_skill_ids": []
+            },
+            "structured_requirements": {
+                "job_version_id": 3,
+                "job_position_id": 117,
+                "position": "Chuyên viên phân tích nghiệp vụ",
+                "job_specialization_id": 118,
+                "specialization": "Business Analyst",
+                "job_level_id": 2,
+                "level": "Fresher",
+                "province_code": "48",
+                "location": "01 Đường thực nghiệm",
+                "work_mode": "onsite",
+                "employment_type": "full_time"
+            }
+        },
+        "pivot": []
+    }
+}

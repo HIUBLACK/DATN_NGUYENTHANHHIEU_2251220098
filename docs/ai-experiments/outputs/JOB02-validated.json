@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Java",
+            "evidence": "Backend Java Required skills: Java"
+        },
+        {
+            "text": "Spring Boot",
+            "evidence": "Backend Java Required skills: Java, Spring Boot"
+        },
+        {
+            "text": "PostgreSQL",
+            "evidence": "Backend Java Required skills: Java, Spring Boot, PostgreSQL"
+        },
+        {
+            "text": "Git",
+            "evidence": "Backend Java Required skills: Java, Spring Boot, PostgreSQL, Git"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [],
+    "experience_requirements": [
+        {
+            "text": "1–3 years of experience",
+            "evidence": "Require 1–3 years of experience"
+        }
+    ],
+    "education_certifications": [],
+    "responsibilities": [
+        {
+            "text": "Build banking payment APIs",
+            "evidence": "Build banking payment APIs"
+        },
+        {
+            "text": "Reconcile transactions",
+            "evidence": "Reconcile transactions and maintain integration tests"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 2,
+    "structured_requirements": {
+        "position": "Backend Java",
+        "specialization": "Backend Java",
+        "level": "Junior"
+    }
+}

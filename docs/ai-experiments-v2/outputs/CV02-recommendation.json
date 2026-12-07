@@ -1,0 +1,365 @@
+{
+    "id": 2,
+    "candidate_id": 1,
+    "resume_id": 2,
+    "resume_revision": 1,
+    "recommendation_generation": 0,
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "formula_version": "v2-required",
+    "request_key": "bf6c244c10092040c607acc4da1bdd87b88f2d0680b596d3cf03814771c84196",
+    "status": "completed",
+    "started_at": "2026-12-05T04:48:26.065608Z",
+    "completed_at": "2026-12-05T04:48:28.798585Z",
+    "stale_at": null,
+    "error_code": null,
+    "attempt_count": 0,
+    "lease_expires_at": null,
+    "next_retry_at": null,
+    "created_at": "2026-12-05T04:48:26.049841Z",
+    "updated_at": "2026-12-05T04:48:28.798768Z",
+    "items": [
+        {
+            "id": 20,
+            "recommendation_run_id": 2,
+            "job_id": 1,
+            "job_version_id": 1,
+            "score": "62.77",
+            "semantic_score": "71.29",
+            "skill_score": "50.00",
+            "matched_skills": [
+                {
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "skill_id": 100,
+                    "name": "PHP"
+                },
+                {
+                    "skill_id": 101,
+                    "name": "Laravel"
+                }
+            ],
+            "missing_skills": [
+                {
+                    "skill_id": 102,
+                    "name": "MySQL"
+                },
+                {
+                    "skill_id": 104,
+                    "name": "Redis"
+                },
+                {
+                    "skill_id": 105,
+                    "name": "Docker"
+                }
+            ],
+            "explanation": "Tìm thấy 3\/6 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:28.796809Z",
+            "updated_at": "2026-12-05T04:48:28.796809Z"
+        },
+        {
+            "id": 19,
+            "recommendation_run_id": 2,
+            "job_id": 2,
+            "job_version_id": 2,
+            "score": "61.54",
+            "semantic_score": "69.24",
+            "skill_score": "50.00",
+            "matched_skills": [
+                {
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "skill_id": 100,
+                    "name": "PHP"
+                },
+                {
+                    "skill_id": 101,
+                    "name": "Laravel"
+                }
+            ],
+            "missing_skills": [
+                {
+                    "skill_id": 102,
+                    "name": "MySQL"
+                },
+                {
+                    "skill_id": 104,
+                    "name": "Redis"
+                },
+                {
+                    "skill_id": 105,
+                    "name": "Docker"
+                }
+            ],
+            "explanation": "Tìm thấy 3\/6 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:28.578287Z",
+            "updated_at": "2026-12-05T04:48:28.578287Z"
+        },
+        {
+            "id": 18,
+            "recommendation_run_id": 2,
+            "job_id": 3,
+            "job_version_id": 3,
+            "score": "33.06",
+            "semantic_score": "55.10",
+            "skill_score": "0.00",
+            "matched_skills": [],
+            "missing_skills": [
+                {
+                    "skill_id": 5,
+                    "name": "HTML"
+                },
+                {
+                    "skill_id": 106,
+                    "name": "React"
+                },
+                {
+                    "skill_id": 107,
+                    "name": "TypeScript"
+                },
+                {
+                    "skill_id": 108,
+                    "name": "CSS"
+                },
+                {
+                    "skill_id": 123,
+                    "name": "JavaScript"
+                }
+            ],
+            "explanation": "Tìm thấy 0\/5 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:28.377358Z",
+            "updated_at": "2026-12-05T04:48:28.377358Z"
+        },
+        {
+            "id": 17,
+            "recommendation_run_id": 2,
+            "job_id": 4,
+            "job_version_id": 4,
+            "score": "58.24",
+            "semantic_score": "68.49",
+            "skill_score": "42.86",
+            "matched_skills": [
+                {
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "skill_id": 100,
+                    "name": "PHP"
+                },
+                {
+                    "skill_id": 101,
+                    "name": "Laravel"
+                }
+            ],
+            "missing_skills": [
+                {
+                    "skill_id": 102,
+                    "name": "MySQL"
+                },
+                {
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "skill_id": 106,
+                    "name": "React"
+                },
+                {
+                    "skill_id": 107,
+                    "name": "TypeScript"
+                }
+            ],
+            "explanation": "Tìm thấy 3\/7 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:28.148663Z",
+            "updated_at": "2026-12-05T04:48:28.148663Z"
+        },
+        {
+            "id": 16,
+            "recommendation_run_id": 2,
+            "job_id": 5,
+            "job_version_id": 5,
+            "score": "53.52",
+            "semantic_score": "62.53",
+            "skill_score": "40.00",
+            "matched_skills": [
+                {
+                    "skill_id": 2,
+                    "name": "Git"
+                },
+                {
+                    "skill_id": 103,
+                    "name": "REST API"
+                }
+            ],
+            "missing_skills": [
+                {
+                    "skill_id": 116,
+                    "name": "Flutter"
+                },
+                {
+                    "skill_id": 117,
+                    "name": "Dart"
+                },
+                {
+                    "skill_id": 166,
+                    "name": "Firebase"
+                }
+            ],
+            "explanation": "Tìm thấy 2\/5 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:27.939223Z",
+            "updated_at": "2026-12-05T04:48:27.939223Z"
+        },
+        {
+            "id": 15,
+            "recommendation_run_id": 2,
+            "job_id": 6,
+            "job_version_id": 6,
+            "score": "46.80",
+            "semantic_score": "55.78",
+            "skill_score": "33.33",
+            "matched_skills": [
+                {
+                    "skill_id": 2,
+                    "name": "Git"
+                }
+            ],
+            "missing_skills": [
+                {
+                    "skill_id": 124,
+                    "name": "C#"
+                },
+                {
+                    "skill_id": 149,
+                    "name": "Unity"
+                }
+            ],
+            "explanation": "Tìm thấy 1\/3 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:27.719406Z",
+            "updated_at": "2026-12-05T04:48:27.719406Z"
+        },
+        {
+            "id": 14,
+            "recommendation_run_id": 2,
+            "job_id": 8,
+            "job_version_id": 8,
+            "score": "31.01",
+            "semantic_score": "51.68",
+            "skill_score": "0.00",
+            "matched_skills": [],
+            "missing_skills": [
+                {
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "skill_id": 114,
+                    "name": "SQL"
+                },
+                {
+                    "skill_id": 118,
+                    "name": "Python"
+                },
+                {
+                    "skill_id": 182,
+                    "name": "Apache Spark"
+                },
+                {
+                    "skill_id": 183,
+                    "name": "Apache Airflow"
+                }
+            ],
+            "explanation": "Tìm thấy 0\/5 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:27.280530Z",
+            "updated_at": "2026-12-05T04:48:27.280530Z"
+        },
+        {
+            "id": 13,
+            "recommendation_run_id": 2,
+            "job_id": 10,
+            "job_version_id": 10,
+            "score": "38.74",
+            "semantic_score": "53.45",
+            "skill_score": "16.67",
+            "matched_skills": [
+                {
+                    "skill_id": 2,
+                    "name": "Git"
+                }
+            ],
+            "missing_skills": [
+                {
+                    "skill_id": 105,
+                    "name": "Docker"
+                },
+                {
+                    "skill_id": 109,
+                    "name": "Linux"
+                },
+                {
+                    "skill_id": 110,
+                    "name": "Kubernetes"
+                },
+                {
+                    "skill_id": 144,
+                    "name": "Jenkins"
+                },
+                {
+                    "skill_id": 176,
+                    "name": "Prometheus"
+                }
+            ],
+            "explanation": "Tìm thấy 1\/6 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:26.936440Z",
+            "updated_at": "2026-12-05T04:48:26.936440Z"
+        },
+        {
+            "id": 12,
+            "recommendation_run_id": 2,
+            "job_id": 12,
+            "job_version_id": 12,
+            "score": "32.73",
+            "semantic_score": "54.55",
+            "skill_score": "0.00",
+            "matched_skills": [],
+            "missing_skills": [
+                {
+                    "skill_id": 3,
+                    "name": "GitHub"
+                },
+                {
+                    "skill_id": 106,
+                    "name": "React"
+                },
+                {
+                    "skill_id": 107,
+                    "name": "TypeScript"
+                },
+                {
+                    "skill_id": 123,
+                    "name": "JavaScript"
+                }
+            ],
+            "explanation": "Tìm thấy 0\/4 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.",
+            "created_at": "2026-12-05T04:48:26.489137Z",
+            "updated_at": "2026-12-05T04:48:26.489137Z"
+        },
+        {
+            "id": 11,
+            "recommendation_run_id": 2,
+            "job_id": 13,
+            "job_version_id": 13,
+            "score": "60.26",
+            "semantic_score": "60.26",
+            "skill_score": null,
+            "matched_skills": [],
+            "missing_skills": [],
+            "explanation": "Điểm kỹ năng không áp dụng khi phiên bản tin đủ điều kiện tính ngữ nghĩa thuần.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\nTính theo độ phù hợp ngữ nghĩa vì kỹ năng được nhận diện chưa có trong danh mục.\nĐiểm phù hợp không phải xác suất trúng tuyển.\n100% điểm ngữ nghĩa; điểm kỹ năng không áp dụng.",
+            "created_at": "2026-12-05T04:48:26.266999Z",
+            "updated_at": "2026-12-05T04:48:26.266999Z"
+        }
+    ]
+}

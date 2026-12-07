@@ -1,0 +1,1270 @@
+﻿[
+    {
+        "path":  "app\\Console\\Commands\\CreateAdmin.php",
+        "sha256":  "19F1841F03CF86DA80E2300FDD20E73AF7DDF201CE1824631B00873470DDA1A2"
+    },
+    {
+        "path":  "app\\Console\\Commands\\CreateDemoJobs.php",
+        "sha256":  "E8817DDB89997C618E805520A8DFFCF7D24D10DF9D3B1C90E33BE559844EAFC0"
+    },
+    {
+        "path":  "app\\Enums\\AiEvaluationStatus.php",
+        "sha256":  "CB5E5D9993B5DAFB6730231F1C3C29061A34048A0D802000CA1A61C95CEB8296"
+    },
+    {
+        "path":  "app\\Enums\\ApplicationStatus.php",
+        "sha256":  "34FE04AAE9A6139FE931F9B52B42054878816B9A077FD005A21BC6D819900250"
+    },
+    {
+        "path":  "app\\Enums\\CompanyStatus.php",
+        "sha256":  "C82CE6A11D5B5F0F0130837DA4A04AE251E2DA44AA6CEEAC40B74819F5DB88B2"
+    },
+    {
+        "path":  "app\\Enums\\JobReviewStatus.php",
+        "sha256":  "2EFAB6CBFDDD444A59CDA4803B60638A54BA048076BF535E2BDCB4401671F7CA"
+    },
+    {
+        "path":  "app\\Enums\\JobStatus.php",
+        "sha256":  "8543917E4AEC0A206B0F6EE7908AD2FD470C0CE5D8658544A90B8682682A85DE"
+    },
+    {
+        "path":  "app\\Enums\\RecommendationStatus.php",
+        "sha256":  "62D7AC7354940F631A049923664E62AD73E986E713047BA889EFAF884EAD4ADF"
+    },
+    {
+        "path":  "app\\Enums\\ResumeParsingStatus.php",
+        "sha256":  "A641DEE0B1393BEEBE72AAFADEF2EEE0B9BED85A339F63F468A8F42775BB84FF"
+    },
+    {
+        "path":  "app\\Enums\\UserRole.php",
+        "sha256":  "1EB2B1965217B68BE6377A6B4B487D36ABDA4952EEDD76F7FC45E5C2D20412BB"
+    },
+    {
+        "path":  "app\\Enums\\UserStatus.php",
+        "sha256":  "3A5B9761C79209FBC18AD02B9242F76D90B86940D3CFD8D2263DEC314F019150"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\AdminJobController.php",
+        "sha256":  "56A1A72FBEED94BB210AB756E95B36E765B982FB472151542BCBB19BA1C0702D"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\AdminJobModerationController.php",
+        "sha256":  "238538C226D6A35F3D6BAC41893C847CA41A4CAC11D74010746061C750093FF7"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\AdminManagementController.php",
+        "sha256":  "0C99DF150C185190C9F8EF182A9C336AE66F67544367DF9C39FAE543C867E4D2"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\AdminPageController.php",
+        "sha256":  "41B6A154759A6466AD1C2F2C59012B38D5D275C787C5D0A338AAD9E6E61188E5"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\AIResumeController.php",
+        "sha256":  "D7389946EEC4C32032304A1EEECF7272C7513DA353621FE70BA2496EA5FB84CA"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\AuthController.php",
+        "sha256":  "84B586482DADCC5BA6D7D44E227552C2564733DE8FD3017631B0D47FE59936DD"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\CandidateDemoController.php",
+        "sha256":  "823E1FE89A9DB027401CDFA2BA55C644697564A64B3862AF4C670A36A9661F08"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\CandidateDocumentController.php",
+        "sha256":  "CB301CA0D6170D17CE6F20DE320A0BEF72FBA48BA810FB894D0A4474DE98D37B"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\CandidatePageController.php",
+        "sha256":  "4B0C3BFDFF2EA98804D206D76E3D88455AF187E5B5CBCB4CFD85BF65DDDF65D8"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\CandidateProfileController.php",
+        "sha256":  "B34FF9CDFE3A37465FAF2A35F8C32F74F2AA212473C5A174C42B1FBCFCDD19EA"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\CompanyProfileController.php",
+        "sha256":  "6ED36A64D1FBB2006400B5A69B097B9DF0F40B0E9E45FD27DD63A9B161AFBE14"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\Controller.php",
+        "sha256":  "25D1C1EF8E6CC8A376553FAACFBA2B07D9DFAEE9BDBB84F14F77517580E9DEB1"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\GoogleAuthController.php",
+        "sha256":  "3B935234428B7A9BF238904CAEE79BEEE7CBF61E391AACE5713C00878250B79F"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\GooglePasswordSetupController.php",
+        "sha256":  "7DCED89E7B1D9D9FCC579EA2A57452A77823351429039C959F41CA5ED7174CF1"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\MessageController.php",
+        "sha256":  "7BD976F3AB7E0696DA601076BE86F8768A9F32FF4715FC5B7D4AC4C9D2DC73FF"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\PasswordRecoveryController.php",
+        "sha256":  "920476E848F1F14F3C16861BD4A45AD7815ED6C256BC1BAEBFB7871757D54CFE"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\RecruiterApplicationController.php",
+        "sha256":  "7E0677CE10B8DE5498FEAD57DC1C13728A3E55CAEAA60785E3EFFD041F917392"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\RecruiterJobController.php",
+        "sha256":  "3D5D201FE8C1811086802AFC54DDE38F06801809B8A19B3484F72C74F760D29E"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\RecruiterPageController.php",
+        "sha256":  "557E9616A5DF71E3FFC9158A67F2472C329625E4876A8146506096FD9B432D60"
+    },
+    {
+        "path":  "app\\Http\\Controllers\\SavedJobController.php",
+        "sha256":  "197C609AA0B397FAE7ED638BA462B3183CAD204DE734F7A122A6DCF39C403B29"
+    },
+    {
+        "path":  "app\\Http\\Middleware\\EnsureActiveAccount.php",
+        "sha256":  "E75B448F16F356C62494AFDA5EB66BB6EDE42A6A3D8D23E12A3263A440DA2288"
+    },
+    {
+        "path":  "app\\Http\\Middleware\\RequireRole.php",
+        "sha256":  "680393656FBE14AD8F4D155DD0609E4C66DB9C6E25AABA3C39EC76BB8E50DC01"
+    },
+    {
+        "path":  "app\\Http\\Requests\\AdminJobStatusRequest.php",
+        "sha256":  "5C222532F722A95EBD95AA8AD8D71B56BDF2D8A9B987236BBE9EB67EC793A22F"
+    },
+    {
+        "path":  "app\\Http\\Requests\\AdminStatusRequest.php",
+        "sha256":  "3A73A00EABDC5A0B88B03D6C094672B87B208CAAB6EBD4CD0B34FEA437FD55E1"
+    },
+    {
+        "path":  "app\\Http\\Requests\\CandidateApplyRequest.php",
+        "sha256":  "319CAD94A44A0240CA94BD429BEC545285A5F124DB30BF4A8F8D09F59159BC4A"
+    },
+    {
+        "path":  "app\\Http\\Requests\\CandidateProfileRequest.php",
+        "sha256":  "D7D2B2BD8E39EA9FB6E57CF3517E67B3685DDFEC750AE66DCE1D8A85C3198D05"
+    },
+    {
+        "path":  "app\\Http\\Requests\\CandidateResumeActionRequest.php",
+        "sha256":  "B0FDD7C47B6272772696598BDFB620031F075649F1332669732E6045D3410F19"
+    },
+    {
+        "path":  "app\\Http\\Requests\\ModerateJobRequest.php",
+        "sha256":  "F7DBFE077BB920909709C89BCDEA53519EDEA09CFB0E727348A6FF32C7F01328"
+    },
+    {
+        "path":  "app\\Http\\Requests\\RecruiterApplicationRequest.php",
+        "sha256":  "54903853AC545457AB95138788FC8EDA99CF1D7AFE37F6D691F8D4540396597E"
+    },
+    {
+        "path":  "app\\Http\\Requests\\ResumeUploadRequest.php",
+        "sha256":  "7FA5488546AB0B3D1F890DFD001A3FD7CEEBF544E995BC86D4449B5D9D134AE5"
+    },
+    {
+        "path":  "app\\Http\\Requests\\SaveCompanyRequest.php",
+        "sha256":  "8C0176AE1EDC53573A79453DBB66025E12806F511C168E39C6C3F8CE66B941B2"
+    },
+    {
+        "path":  "app\\Http\\Requests\\SavedJobRequest.php",
+        "sha256":  "7235C496932B5F556659248EC2227334BA8DBA41CD9E4EA6B2AE57ABB6CDD6DB"
+    },
+    {
+        "path":  "app\\Http\\Requests\\SendMessageRequest.php",
+        "sha256":  "4A5FCA8C25D95B08F9FD27DBDEBBF31B16E4A522F8A7372BCD1D1E809D96643F"
+    },
+    {
+        "path":  "app\\Http\\Requests\\StoreCompanyRequest.php",
+        "sha256":  "1F043EDAB0E3E517EBD516158C4FC6E0EA0025ADB057A850E971BC7D35D63F01"
+    },
+    {
+        "path":  "app\\Http\\Requests\\StoreJobRequest.php",
+        "sha256":  "E919AE96E55A3A2284BF214DB312565BA5291C388030C57F15A9C36B0D9659EB"
+    },
+    {
+        "path":  "app\\Http\\Requests\\SubmitJobRequest.php",
+        "sha256":  "BE3B770C5E4984F909928AC522927E86BBF8447A58055A8C270140BB6CC2C494"
+    },
+    {
+        "path":  "app\\Http\\Requests\\UpdateCompanyRequest.php",
+        "sha256":  "2C3B6A60877AF4D55CD3E462B3BB8934B462AFB77F41BDD28B93B94E2F2EC211"
+    },
+    {
+        "path":  "app\\Http\\Requests\\UpdateJobRequest.php",
+        "sha256":  "E51560DBE416BC23E583C6715AFC6343FD1A08E990966202E6CA13662F482BBE"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\ChangePasswordRequest.php",
+        "sha256":  "0509FB81FFB0BB0E3C99F9C3ABF6C8164DB55BA1DA018A0FE95AE593840C13A6"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\CompleteGoogleRegistrationRequest.php",
+        "sha256":  "4D5BAF4ECF2C96D8CB8F2185CD74325A0A76B231FF17C803EC72132FCF3F747C"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\ForgotPasswordRequest.php",
+        "sha256":  "8C25922E4FDA96C5CE2E9B9DBB9066A9F8AE6C796B694FABDDA9F65AE8F3F4F9"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\GooglePasswordSetupRequest.php",
+        "sha256":  "45125F289FEC5C7F2EF62EF889DEAA5491C2AF7CFEAB4C957F5864D83E1B04A1"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\LinkGoogleRequest.php",
+        "sha256":  "9430A400D3B94D3001072E255337080D396C8006D8079C56FF880D2C5D72EA43"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\LoginRequest.php",
+        "sha256":  "F23C8CDCEE14E6850048A6963A9675AA7325A7CB26320C809B14ADECBABC2BE7"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\RegisterRequest.php",
+        "sha256":  "BD34D9E1DDDBCE0155542891802300E6BFA05378475B9A6C081C915965610036"
+    },
+    {
+        "path":  "app\\Http\\Requests\\Auth\\ResetPasswordRequest.php",
+        "sha256":  "16EEA6EC1537DCFF600EC42B36A44A2763DE7A39EFC304DB85BE8E86B4D831C9"
+    },
+    {
+        "path":  "app\\Jobs\\AIAnalyzeJobJob.php",
+        "sha256":  "C8BA389D88F6C581D39EC4305188FD62D2D7E7319E0A5CBFDE038F0412628270"
+    },
+    {
+        "path":  "app\\Jobs\\AIAnalyzeResumeJob.php",
+        "sha256":  "B8DB9D8C72A40537A2EFA1D954B8D605CA2F300FAC0DB577A174EDA39B401172"
+    },
+    {
+        "path":  "app\\Jobs\\AIEvaluateApplicationJob.php",
+        "sha256":  "AEE19EE577DAA50437A0B12870524A53924007A1232FCE0D4C02A9C81108A487"
+    },
+    {
+        "path":  "app\\Jobs\\AIRecommendJobsJob.php",
+        "sha256":  "018A6729B9892C44670DFDEEA955C4A807243BB7CBA87AE1AE0933BBD975D2EF"
+    },
+    {
+        "path":  "app\\Jobs\\SendApplicationReceipt.php",
+        "sha256":  "1F11F4702C390F939744B4F75D3151A7F7250FF8CE23EBE94581F810E8B84BB7"
+    },
+    {
+        "path":  "app\\Models\\ActivityLog.php",
+        "sha256":  "A924059C7D8002B0AEA22FBBEAD07C7218A7CD1F46322669B05BC8D28B425F59"
+    },
+    {
+        "path":  "app\\Models\\Application.php",
+        "sha256":  "E398CB976158F8F23604EC8CD0A75AE7532C2BC72EF5549940BC6A53E9B47D54"
+    },
+    {
+        "path":  "app\\Models\\ApplicationAiEvaluation.php",
+        "sha256":  "6E774744F5EA2A1AB21B4D257EC018AB6B70703D2F0A910E8A424D0D10E0D557"
+    },
+    {
+        "path":  "app\\Models\\ApplicationNote.php",
+        "sha256":  "A2F1CB7FC649FC0F90EC2E8CD9F5E5420E3BFCFE9BF435B16FB0644F835F59B2"
+    },
+    {
+        "path":  "app\\Models\\ApplicationStatusHistory.php",
+        "sha256":  "C8A658D44A43C8A933FBB1E738DD064130A1A41DB5DC9466C5F6AE330859AD29"
+    },
+    {
+        "path":  "app\\Models\\CandidateProfile.php",
+        "sha256":  "28362399F634FCF6EA219C41F6D74E8040ED5AE000D294536F3900CC3923A105"
+    },
+    {
+        "path":  "app\\Models\\Company.php",
+        "sha256":  "AF951A1F853D654408385B4CC42D6A6BA3C1C1FA7B510E94D31AEAC5F763DA33"
+    },
+    {
+        "path":  "app\\Models\\Conversation.php",
+        "sha256":  "A59286A4FA78ACD9606D9A502DB4E6C3915909B65BE2E94AAF3C3A14F14272BB"
+    },
+    {
+        "path":  "app\\Models\\Job.php",
+        "sha256":  "8F471F93643064B78F4E5DCC4BF802E6EBE014CA46A072E8AB4F2C92DD9564AC"
+    },
+    {
+        "path":  "app\\Models\\JobModerationLog.php",
+        "sha256":  "A7F71E68654BB9254D427D1BFA8408A7C5DD1330F3E7FA0B8D88C5CB061570E2"
+    },
+    {
+        "path":  "app\\Models\\JobVersion.php",
+        "sha256":  "550A5DC64DC5E5CB21F96D5BB701C7F7630CDAF74E86DB67F37AF55F63457968"
+    },
+    {
+        "path":  "app\\Models\\JobVersionSkill.php",
+        "sha256":  "D4F932006536FF0D5872B76D3506138F7B576D4DE8682013F7ABE9F7A56AEC7A"
+    },
+    {
+        "path":  "app\\Models\\Message.php",
+        "sha256":  "95F65159BF9665EE17EBA767A52BD5044BB60BD514F32AD57AB5ACB83111E6D8"
+    },
+    {
+        "path":  "app\\Models\\RecommendationItem.php",
+        "sha256":  "9D99ED62A28151AF9CD01DB0996D43F2FB0EB092539790BD09E18F2DC4A21FD2"
+    },
+    {
+        "path":  "app\\Models\\RecommendationRun.php",
+        "sha256":  "9065436A92E4B36DE22FBD209B6E26C52791692D6709DBA2334308BD1A69DADF"
+    },
+    {
+        "path":  "app\\Models\\Resume.php",
+        "sha256":  "91790AB7080653B4EC0461DDBCB42B59621DD7AF3232BBCA0718D576A680C745"
+    },
+    {
+        "path":  "app\\Models\\ResumeRevision.php",
+        "sha256":  "928F25FDBDFB750D15F810AC40F3AEDE210D2C1D1A16E4511CDA3052E0D04D82"
+    },
+    {
+        "path":  "app\\Models\\ResumeSkill.php",
+        "sha256":  "3E7D2E2FDB354F519989DE800E3BF65DAE278A3F1231531355BC1434DFE29F59"
+    },
+    {
+        "path":  "app\\Models\\SavedJob.php",
+        "sha256":  "DD338B8CDB7C8FA9276D0FF4A2E5CCC61292A6F39E192C0C7E21AB78E7C614EE"
+    },
+    {
+        "path":  "app\\Models\\User.php",
+        "sha256":  "868CA12D75D5A45BF90BABE983884DC354D38DC774326D3CA87FE9C1A8989975"
+    },
+    {
+        "path":  "app\\Notifications\\ApplicationReceipt.php",
+        "sha256":  "D24238F3E8CC0949F492393FA22ADFCD0720DF992650129B351AB1DAF10365FB"
+    },
+    {
+        "path":  "app\\Notifications\\PasswordRecoveryNotification.php",
+        "sha256":  "057ECBAEA58F8AE8063891AE613620EFC381245E44B115C67F83E4E1132709DF"
+    },
+    {
+        "path":  "app\\Notifications\\RecruiterApplicationNotice.php",
+        "sha256":  "38D88B1D9BA939985CEC9281F6BF99E907D70658A9CC5E4FECC447C372F3C437"
+    },
+    {
+        "path":  "app\\Policies\\ApplicationPolicy.php",
+        "sha256":  "39FDBF8A31D6900EEF9DFBBC9B728A2753C199181D9751FF2C9EB25BAFA58B56"
+    },
+    {
+        "path":  "app\\Policies\\CandidateProfilePolicy.php",
+        "sha256":  "64BAC552B41FD7282FF678C681ED798F104BD9625FCDBAE977EE5A2F8B1F1389"
+    },
+    {
+        "path":  "app\\Policies\\CompanyPolicy.php",
+        "sha256":  "AEA242C797F234A1A6C1225A36ADED6CEA44FAC64347C0B4D74891622C533F20"
+    },
+    {
+        "path":  "app\\Policies\\ConversationPolicy.php",
+        "sha256":  "D17E512716BF38FFD493C99DF193D5A4C9C83FAE5AF68071A7F55D1253E31259"
+    },
+    {
+        "path":  "app\\Policies\\JobPolicy.php",
+        "sha256":  "41D9BA741FA2453435E50036C554E1DB06EF38AF0287AF17D6AB770446224574"
+    },
+    {
+        "path":  "app\\Policies\\ResumePolicy.php",
+        "sha256":  "51C7C9C29B572FC403C1B3A7EF9972ADBE186E8810BE93D5223266C9768DED9D"
+    },
+    {
+        "path":  "app\\Policies\\SavedJobPolicy.php",
+        "sha256":  "DF91B1D0DE85CF5C33503192D2F5F2171498856CFEA4D99CD0B8F841AEA27BFF"
+    },
+    {
+        "path":  "app\\Policies\\UserPolicy.php",
+        "sha256":  "3E971D3785093084E59D1497B72D245309205D84DABF554EB9A639C48AABAB74"
+    },
+    {
+        "path":  "app\\Providers\\AppServiceProvider.php",
+        "sha256":  "3426E1F8C3CE6FC14E062C5328F9E0B6CAA24590A01CF723C3E108AD6F08E78B"
+    },
+    {
+        "path":  "app\\Services\\AdminDashboardService.php",
+        "sha256":  "60EA9003F549F4394A2F62C32F8A638CBEA45184660D2DDFEC7559C94BE00A7D"
+    },
+    {
+        "path":  "app\\Services\\AdminJobService.php",
+        "sha256":  "5CA6AA931FCEF5135E20A46931BFD6AE2F6555F7E595D1CC7A139C9CDBD09CD2"
+    },
+    {
+        "path":  "app\\Services\\AdminManagementService.php",
+        "sha256":  "D6DCFBB7D042A26F2DBA2FCB94C5573A0236CECC5D9D6ACF15D164DB5F30DAD2"
+    },
+    {
+        "path":  "app\\Services\\AdminStatusService.php",
+        "sha256":  "87B34302E4B77EFE2EED1C24AC7F83A4453AC8C43FD505A9A780A66D638590B6"
+    },
+    {
+        "path":  "app\\Services\\AIApplicationEvaluationService.php",
+        "sha256":  "EED77561A04AD3A096A00FD18C2A120181ADCB513A98B846049C8AEAB95062CC"
+    },
+    {
+        "path":  "app\\Services\\AICvOcrService.php",
+        "sha256":  "45F67DA4B78D7EEC6A2A84AB28663A86E20F6C4149BF5141EB47E48C3678EED8"
+    },
+    {
+        "path":  "app\\Services\\AIJobAnalysisService.php",
+        "sha256":  "7EFC345B13D04F535274EAE9785B67FEEB668BC71577AAF6FE75F3473BB6CD2F"
+    },
+    {
+        "path":  "app\\Services\\AIJobSkillService.php",
+        "sha256":  "1599DB9B280C9D2AD3BD80ED1184970BE34C9CD1B984CFFA958AA95D824045FC"
+    },
+    {
+        "path":  "app\\Services\\AIMatchingService.php",
+        "sha256":  "8148167F2961C69FB03376B607748011CA5761D317F4656EA0E2F769EDB14383"
+    },
+    {
+        "path":  "app\\Services\\AIOllamaService.php",
+        "sha256":  "4BB8D145DF96C9EB3C90AAE7457DB29FF2CB84AD475A1EC8B2B604201DBFC155"
+    },
+    {
+        "path":  "app\\Services\\AIRecommendationService.php",
+        "sha256":  "3C3583A6DED2523D8F9463D96C6A08591A0163A6EBC685904A1AD44F37BC44A0"
+    },
+    {
+        "path":  "app\\Services\\AIResumeAnalysisService.php",
+        "sha256":  "EAD6B57500C6D2F5B9E41DA9A79A1DABAC19ABBF5DFFA466D28B8523BDA19A6F"
+    },
+    {
+        "path":  "app\\Services\\AISemanticSimilarityService.php",
+        "sha256":  "ECDB9F403E2A442AFABB963F46934C7751D0D29A70BE6F3B3AF6AB5E2D7C00B1"
+    },
+    {
+        "path":  "app\\Services\\AuthService.php",
+        "sha256":  "EB0E9CA3C5E806771CB235F8D92BE3BC052261DEDFB70D55FA263D52746C2AD1"
+    },
+    {
+        "path":  "app\\Services\\CandidateApplicationService.php",
+        "sha256":  "7F99BB7CCD9864040734E9D862A350D811B38BA885459DBB8C3EAA1BE9B341F0"
+    },
+    {
+        "path":  "app\\Services\\CandidateDemo.php",
+        "sha256":  "243C3FB4EB1BF574BB8C141ED47D8F0AD8E75CC914F828A8953346FA35CCF3EA"
+    },
+    {
+        "path":  "app\\Services\\CandidateProfileService.php",
+        "sha256":  "7023B3B2745605E4758BAD029F908B61A42F9713233D40536AA36F94C1A3C920"
+    },
+    {
+        "path":  "app\\Services\\CandidateResumeService.php",
+        "sha256":  "379FA135516D6981633BA3F4FDA206B90DC0FCE0AFEF819DC928F2A0D6C30E7D"
+    },
+    {
+        "path":  "app\\Services\\CompanyImageStorage.php",
+        "sha256":  "CEFCE7E0AEC110E3932C76696CD156719C9C486F6469FE990722EA1027393827"
+    },
+    {
+        "path":  "app\\Services\\CompanyService.php",
+        "sha256":  "8ECC2686FA30C8E2B5C46E09D601C05DCBBF05784C58E59D15D75B1BC1A048A4"
+    },
+    {
+        "path":  "app\\Services\\GoogleAuthService.php",
+        "sha256":  "0EB9B051BAE1FA7FAE27340A4BFD12D95260F752CB5CED91973C168541C67997"
+    },
+    {
+        "path":  "app\\Services\\GooglePasswordSetupService.php",
+        "sha256":  "CB3D77E11F45739E88E928836CDF36321488824419E1FAD236203DA2A09194E7"
+    },
+    {
+        "path":  "app\\Services\\JobModerationService.php",
+        "sha256":  "D54AE7B0CE4C0687FDB088C21B21ADC3DC0E3654DAFC53378967CAE5A27BF2F8"
+    },
+    {
+        "path":  "app\\Services\\MessageService.php",
+        "sha256":  "88AB1B2A7499044E5F37AB66E40AD96CAE7BE6F9BA2AC5E406583071F944C69F"
+    },
+    {
+        "path":  "app\\Services\\PasswordRecoveryService.php",
+        "sha256":  "E05B4A44AAEE4D50A68ED9A60926F93B487384F0BA9A6CF43F4F32E5423AF85C"
+    },
+    {
+        "path":  "app\\Services\\PublicJobService.php",
+        "sha256":  "2427A0080D77DB420564C91BC259ED99199CC14FBE232A6D5AA3F9653AA6D2C9"
+    },
+    {
+        "path":  "app\\Services\\RecruiterApplicationService.php",
+        "sha256":  "707E95FD1F858871EDDDAAD8518DAF86D80F01B31598F834B44D6507DC610BD0"
+    },
+    {
+        "path":  "app\\Services\\RecruiterDashboardService.php",
+        "sha256":  "799130B666B138686012F2FF169709A99A43522482FCD768D7DEA543985E1A30"
+    },
+    {
+        "path":  "app\\Services\\RecruiterJobService.php",
+        "sha256":  "72BA2B69892E711417826DBD765DFA5B54F897FF9EAE6B6CC354FD8BB344D1C0"
+    },
+    {
+        "path":  "app\\Services\\SavedJobService.php",
+        "sha256":  "888F11CD5C8C8BD89D0C666BFC0C8C729970D7C6FB7F18CC9AA6AB7B61DBF308"
+    },
+    {
+        "path":  "app\\Support\\AdminCatalog.php",
+        "sha256":  "688E8BF673642592046547E7223B41C62E0A2FDFD607CE23C66D73670879158E"
+    },
+    {
+        "path":  "app\\Support\\CandidateCatalog.php",
+        "sha256":  "E5AFA192970A7CD137B75A024B856990B641E598E43AC7EBEB8A58E331C32DC6"
+    },
+    {
+        "path":  "app\\Support\\CompanyDemoCatalog.php",
+        "sha256":  "728F528A424A3537D2E209E5A459A77E60CF3BF1A8B4769C8D05EF9C108C6B3E"
+    },
+    {
+        "path":  "app\\Support\\CompanyOptions.php",
+        "sha256":  "4AC8FB6D2F448DF6E1453CA2257C944C08B48C924722F52E8C332D40C1E84240"
+    },
+    {
+        "path":  "app\\Support\\DisplayDate.php",
+        "sha256":  "6091C99E9E38158E192FF1246349D125EAAF20E92315DD60F269DA75507F1988"
+    },
+    {
+        "path":  "app\\Support\\JobCatalog.php",
+        "sha256":  "4A0B5F18759431545FD8A41A11C1E47E5AF63C6EAB3B89E37E7473999073D752"
+    },
+    {
+        "path":  "app\\Support\\JobInput.php",
+        "sha256":  "379479DCA663B9178D098B0418A0A8C43856710CEC93C52B21B98B9B7B3DBCFE"
+    },
+    {
+        "path":  "app\\Support\\OccupationCatalog.php",
+        "sha256":  "B9024272C54F7BDFB390DC4EA3E1B5515C914E804349565F0D10B739D057F5F4"
+    },
+    {
+        "path":  "app\\Support\\Provinces.php",
+        "sha256":  "58EABFD89802C9714D4749467DDE6D7FA4C90279510382E561985D68BF0FD0D8"
+    },
+    {
+        "path":  "app\\Support\\RecoveryWindow.php",
+        "sha256":  "D77D6C15451D9F7C811DCDE6F9115FDFC98B05AC5E2C43C14DEC69DD01D0745D"
+    },
+    {
+        "path":  "app\\Support\\RecruiterCatalog.php",
+        "sha256":  "284CBE189B2D820A058D89EA808605040CBC819BFB12CA03839776C311FF8F9A"
+    },
+    {
+        "path":  "app\\Support\\VietnamAddress.php",
+        "sha256":  "CB54D3945705CBAFC33A6C0CD008A19773905D4E98D4C75DD2DE8164BF9B5318"
+    },
+    {
+        "path":  "config\\ai.php",
+        "sha256":  "AECF1A3F5E3A25FD698E0BF523E613BF320BAF546FFAE79DA22CAF8670627515"
+    },
+    {
+        "path":  "config\\app.php",
+        "sha256":  "7505522C78BD2CE60F08BC984357BF6487F45FFF3F441127CDC2275720FC4498"
+    },
+    {
+        "path":  "config\\auth.php",
+        "sha256":  "49658D25FDC41061D614FCD87689EEE2D4A6A99E5AE7897E3961FD5363B1C71C"
+    },
+    {
+        "path":  "config\\cache.php",
+        "sha256":  "DC3A64749BC19946BA6A054BE0B67AE8C450C9401799CB176AC0A0B8D4756664"
+    },
+    {
+        "path":  "config\\database.php",
+        "sha256":  "FCC3F11D764BF4EE5228210EB5C46915C90591DCDC27D4E42C63404E7C672F24"
+    },
+    {
+        "path":  "config\\filesystems.php",
+        "sha256":  "46B977D9555ED617AA0D42055A0C76A34C9D16C63EE634FF6683BC95712C9317"
+    },
+    {
+        "path":  "config\\job-catalog.php",
+        "sha256":  "A66F11FE324F76C7E4DBDA563A418DAA416E811C9296BD57207EBB60E179B410"
+    },
+    {
+        "path":  "config\\job-skill-aliases.php",
+        "sha256":  "B87B946E6A3B638855408EBF61004C3A9BECA479839257D295B098AA155A298B"
+    },
+    {
+        "path":  "config\\logging.php",
+        "sha256":  "6E0885A09B96F9E3E9CCFAE9E536DA3C33DBD53A7710A518C05AC0F2B6808FB8"
+    },
+    {
+        "path":  "config\\mail.php",
+        "sha256":  "90218DA16921E4FF11051E280C6BBBACE077FCF01055AD2F59D9740975AB49D0"
+    },
+    {
+        "path":  "config\\queue.php",
+        "sha256":  "96ABEF95055A96F0469C719B31E9CD5CEDADC9E15FF7E7F8D69E367CB98DC570"
+    },
+    {
+        "path":  "config\\services.php",
+        "sha256":  "088596BB07CF028D1C0E1D2B3B144DF087EC88B896076B9EFCABF5813F23C1A7"
+    },
+    {
+        "path":  "config\\session.php",
+        "sha256":  "C7F637C49F3E61D5488A11653B06A6B5A8A73B335D1DADBD84666BE5EC4F6DE6"
+    },
+    {
+        "path":  "routes\\admin.php",
+        "sha256":  "A2B94BE7A6B24F6D1293EF4D4D5D0776B804DB904D034FA0CC7B08EC6D2B494E"
+    },
+    {
+        "path":  "routes\\console.php",
+        "sha256":  "9ADCCC33E7DD400683E434774077C7FDB2F299C5712CEDF16A43FDF56F2850FA"
+    },
+    {
+        "path":  "routes\\messaging.php",
+        "sha256":  "61261EDEACDAF335B59C8DA4A41545613BF3E7D70B242446C253AD6F634907A3"
+    },
+    {
+        "path":  "routes\\recruiter.php",
+        "sha256":  "037044ADD21575EE05928B85F57DF9A46D3517EC948A10210A188583527A4BC1"
+    },
+    {
+        "path":  "routes\\web.php",
+        "sha256":  "18A4B21D995A1A2FCA3E41548CAB4B8063D6B375F8E52207CA3D1FC7EF15AAEF"
+    },
+    {
+        "path":  "database\\migrations\\0001_01_01_000000_create_users_table.php",
+        "sha256":  "10D79883BC08CE46510F9AD8B1830B4D06D586DC56AE2C8BAC3B3E491F69A90F"
+    },
+    {
+        "path":  "database\\migrations\\0001_01_01_000001_create_cache_table.php",
+        "sha256":  "20F769D3C11748C1CC42C41CD3789B0B9B2CD0DB44EE22D378ADDAC3FF8AED4F"
+    },
+    {
+        "path":  "database\\migrations\\0001_01_01_000002_create_jobs_table.php",
+        "sha256":  "7C9C712ADF4091C87BF2612F4D0DCCDFA1DF4501553E4AC068B83D7BD5462FA5"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000001_rename_laravel_queue_jobs_table.php",
+        "sha256":  "E043A474F70E63DF3D306A7D6B69621ACE05D02B0E9DAD411062F5FDB067BC4E"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000002_add_business_fields_to_users_table.php",
+        "sha256":  "F9A5DF77DDB2B4386F9B809A2A555D45FD89117BACD6F6EDEF9945E855D1F214"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000003_create_industries_table.php",
+        "sha256":  "240417D3023010D35029E1C9496FCB29D7B07DA764B7ED541B2F1EA035415DBC"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000004_create_job_categories_table.php",
+        "sha256":  "8EE6379CD3F433A40A74D36369CCCDF72C534E990F98F9D9AA785BCE41D727EA"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000005_create_skills_table.php",
+        "sha256":  "07A9794EBE2839B047A6D814A635291545B8A5109CFF4627BF4EAE354E6F7417"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000006_create_job_levels_table.php",
+        "sha256":  "A0DBBE2FE1F400763F7EE6BA4797CCC69F0E0F0E7D835ABDFFA99F0E6B6CB378"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000007_create_job_specializations_table.php",
+        "sha256":  "1311914CCB514322F9B5F6B12387EB8937F5A43CAD89BDED6D3E45DD1881B6BC"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000008_create_candidate_profiles_table.php",
+        "sha256":  "B1897BD78FC7961972E065DCD4B2CC5F8DE341598179CBD6AAAB06D9CD4F0DB4"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000009_create_companies_table.php",
+        "sha256":  "2E0865FE5E331F36E201765585E145CB7D13DAE843CEBA5304F40728E7133AE2"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000010_create_jobs_table.php",
+        "sha256":  "1EC1FD79C142CB34E40169D72BA2A84B51ED05665A57293400852F3977F2476B"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000011_create_job_versions_table.php",
+        "sha256":  "8E67B4E3FCC952A5FCF91EE09ABE44AA1692778168050EC03C590D86A37649B0"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000012_create_job_version_skills_table.php",
+        "sha256":  "9C07C7620ED1DE5F2787359BF51FCD915CBF7873F1D56D26B8655CDD86ECDD37"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000013_create_job_moderation_logs_table.php",
+        "sha256":  "C4FEC3337999182AB626A24F01D941DC9C60FB2502A09A24696D2AEE5E6098F7"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000014_create_resumes_table.php",
+        "sha256":  "32A7D90EAA7EE276BA1263325A95DFC35E852ED9A90A9C46B7B09344E40FC633"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000015_create_resume_revisions_table.php",
+        "sha256":  "DEBBC68D88AB35837A219EC1FF9DF29B71B8EA5F5FE583B18DEA21A7224E84D6"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000016_create_resume_skills_table.php",
+        "sha256":  "8DF608CFD6E3F67ED5776C0581C632615C5AB74DA2642AB850DC9161D69305CE"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000017_create_applications_table.php",
+        "sha256":  "477B52098AB34E553DB5E8DC102538F554AF5DCD4E4FA702AE41E7A34F38F47C"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000018_create_application_status_histories_table.php",
+        "sha256":  "0CC38CA2D0155B1CEC8C5E4C53EB41D091A3CDFD3A8A4814D5786F0C87F19475"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000019_create_application_notes_table.php",
+        "sha256":  "5A75F32E5E57E6DB73297EDAD59CADBC9243960057A6C0DFBAABC24202E567EE"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000020_create_saved_jobs_table.php",
+        "sha256":  "587A579756F861FB6BBA503EFCA01D34B41D25F25595EF0CE42C2F19AD2FF786"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000021_create_recommendation_runs_table.php",
+        "sha256":  "52FE1F2470E17CC0DB9585E5CF5590EE74CA0C5DB667B21A5AEFDBC0FEAAF0D0"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000022_create_recommendation_items_table.php",
+        "sha256":  "19E5FADFF36672E6B910EB83F5508F5B9577A738E408619470873F516370C112"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000023_create_application_ai_evaluations_table.php",
+        "sha256":  "A1F7F7BFCECC64DF7E5548C6754BAB4DEC56A0D9D834861955498AB4BBFE43D7"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000024_create_activity_logs_table.php",
+        "sha256":  "FCE56818A3F028A6A5481338FD5A29D8E71A07248E1213D3D291DD3BA829EBC0"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000025_create_notifications_table.php",
+        "sha256":  "1D6A28948067F3DB0D867709AF7F3BC51F721C4FB45A267F34A2010AF86865C0"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_15_000026_add_published_version_and_session_foreign_keys.php",
+        "sha256":  "1C60EBFC5BA65879A44394662CEBA1546498EB01F559160E4432D6FD85378655"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_16_210000_add_google_subject_to_users_table.php",
+        "sha256":  "2C57E7C0BC011452728EA288FF12D58FACB1A55927FA812DD8F58DF18DA3C793"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_17_000000_add_has_local_password_to_users_table.php",
+        "sha256":  "3F9343404D95BABCE671A163ECEEE0638BD4060C0DE1C5B857769C542BF37046"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_17_100000_allow_incomplete_job_drafts.php",
+        "sha256":  "C07FC264BE8EF0E99DB814C7DFDB05AE879D2B9EEA41CAE15D8B85A0A451B277"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_18_120000_simplify_company_profile.php",
+        "sha256":  "54B8E783ABF44EB11128ECDA9CA410BD4671849968021914DBFC41F7898964E1"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_19_120000_add_job_positions_and_province.php",
+        "sha256":  "2DFD0D56C460B552AADC5AF154B237797D7222513389B564C8BC76FD3ED97F3A"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_24_000001_add_analysis_result_to_resume_revisions.php",
+        "sha256":  "9263D7F17A859D97D04013EC86AE913CFEB4F416ED862DC05FEDA7265E57F481"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_24_100000_add_ai_analysis_to_job_versions.php",
+        "sha256":  "E5AFF5002E16923FBCFD165A18C2814A7E45CB7CCCD890FB952D619F61498518"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_25_160000_replace_managed_catalogs_with_static_options.php",
+        "sha256":  "50C916CFBEDF358AC3AA88CF919C90C200A222A452FFD98F596E71A7F613CFCA"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_26_100000_add_administrative_address_codes.php",
+        "sha256":  "9A409CA7F44F8A79A6DF8F86FD1C87DC45FFA5F8C387044A137356E6238098D7"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_29_120000_add_ai_screening_settings.php",
+        "sha256":  "4279846FB21590619DC1B07B151CC9E2C9749F4BD8F2FD7176EF74203774F500"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_29_130000_add_ai_evaluation_enabled_to_users.php",
+        "sha256":  "F08BF819FDE3AAC92E68648BFCD78A0E09037D9C0BAF8D18B921950068858390"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_29_140000_create_messaging_tables.php",
+        "sha256":  "6B3F63EF993037AF854321F7A98D151B5CA55A99FB9C6AE253CBC009C4DD27BC"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_30_100000_remove_unused_business_columns.php",
+        "sha256":  "B27841450EF45735B765B65B851DD55E2F57912FB2AA54A71797EE3897BC5D96"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_30_110000_add_recruiter_job_soft_deletion.php",
+        "sha256":  "CDE3B9D5C2ABEB3A26D411FE6F5D1A2D9790DDEA0A51C0D05068C6017E1CB913"
+    },
+    {
+        "path":  "database\\migrations\\2026_11_30_120000_add_recruiter_archive_to_applications.php",
+        "sha256":  "7F4705A4A5CEF0CEBB879976C8CDE052911C3743E54F638BEC68C51276E85133"
+    },
+    {
+        "path":  "database\\migrations\\2026_12_05_100000_allow_semantic_only_matching.php",
+        "sha256":  "296E24449614355B0C0F8462596A81C5FDBE397089E6259D9084603D6FFB37EC"
+    },
+    {
+        "path":  "resources\\views\\welcome.blade.php",
+        "sha256":  "0D164477BF28A613B47B995657BB80BB003837E3F03DE778AE1C122A881E329A"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\account.blade.php",
+        "sha256":  "900B47946BFDF7FF4E441E9C96508B5D17F82946C522F396BDF851AB78DE4686"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\dashboard.blade.php",
+        "sha256":  "F5C82222575C0BBDB7059D0A3390AF832DB40C891B22ED95FA96B47468833851"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\applications\\index.blade.php",
+        "sha256":  "C617CF8C158C6D57FB8AA7D1532F29FBB5C03B58F8F148E262901B20426B2A22"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\applications\\show.blade.php",
+        "sha256":  "0C1D3EAC3049DE15D3B5127D6BE20FF922A3DCCDBF562D48E1E7E392CF75F82B"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\companies\\index.blade.php",
+        "sha256":  "C617CF8C158C6D57FB8AA7D1532F29FBB5C03B58F8F148E262901B20426B2A22"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\companies\\show.blade.php",
+        "sha256":  "0C1D3EAC3049DE15D3B5127D6BE20FF922A3DCCDBF562D48E1E7E392CF75F82B"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\jobs\\actions.blade.php",
+        "sha256":  "2D538C3B992F4566DC1BD846088EB45E9D130627FFEBADAB3A50F100331140D7"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\jobs\\histories.blade.php",
+        "sha256":  "15C556C7CF31989076349999A20126FBB6618EC458578244F7CC76B5AFE73B80"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\jobs\\history.blade.php",
+        "sha256":  "8FE62A57C067F877672B4627E70305A581C642DF31D8078D235F917DFC8D048B"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\jobs\\index.blade.php",
+        "sha256":  "F44BD3D9D6E5C28A0E792D58369D3E1465430757155A73279CBFC4321893A058"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\jobs\\queue.blade.php",
+        "sha256":  "B61F3DADFF5A6A26CB9A0783654F231649E949AD1E369716D933043253F854EA"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\jobs\\show.blade.php",
+        "sha256":  "91B90F4403405DEAF081443692800AB786401FF19B6846B076076B7EC736C745"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\moderation\\content.blade.php",
+        "sha256":  "B20306B0DF1BF5064E53F2F2CD3734E227437E1D4A94502C5EBF403316306B45"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\moderation\\index.blade.php",
+        "sha256":  "6056864C76D306E207EFE93FCAF683D0458A614286BD7CEADDD3A758A3CDACF8"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\moderation\\show.blade.php",
+        "sha256":  "495B6D6AF6D3086C004FE3B47717269977C37AC4F7CB1A0FA9570BF6943DAFE2"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\users\\history.blade.php",
+        "sha256":  "0C1D3EAC3049DE15D3B5127D6BE20FF922A3DCCDBF562D48E1E7E392CF75F82B"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\users\\index.blade.php",
+        "sha256":  "C617CF8C158C6D57FB8AA7D1532F29FBB5C03B58F8F148E262901B20426B2A22"
+    },
+    {
+        "path":  "resources\\views\\Admin\\ad_pages\\users\\show.blade.php",
+        "sha256":  "0C1D3EAC3049DE15D3B5127D6BE20FF922A3DCCDBF562D48E1E7E392CF75F82B"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\confirm-modal.blade.php",
+        "sha256":  "2ED367E290C5A3D8E06980CB30EAF581D6DFDF288F6FB38BB870D75766F65B6D"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\footer.blade.php",
+        "sha256":  "913829EDE73AA59D88E798A17CACAD18CBE1704ABF350F89158497772E16ECDB"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\header.blade.php",
+        "sha256":  "B301BED3E4961B49FD213AC642E480D73F6B3BFC1413D0947519D41CFC13AFB6"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\list.blade.php",
+        "sha256":  "11D35D9D5B488C8BBDB398A67E7B2D8A42E03E29B5BB4CB2B30B88CC313117C0"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\management-detail.blade.php",
+        "sha256":  "42564E235418BE3F03C9A8237498D8E08D4E4AF1892C5864784EFECCED411740"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\management-list.blade.php",
+        "sha256":  "AA5924C14F51F786AB1D247220920554DE39FA317FD05D1BACB06EECC2CB4311"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\sidebar.blade.php",
+        "sha256":  "B079D35961DE064424842A693004D9B6C37704FC3D3474337801D4E218AD13C0"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\stat-cards.blade.php",
+        "sha256":  "60EC95314DC2BC98324F3841BE34E8D3236E8E6EF28258B7B5E4A0B53D0AED09"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\status-button.blade.php",
+        "sha256":  "AE84F1D68511F61B49D6AE7FA4C44EDA14DFD252D3DAB23C94701D687DE26B42"
+    },
+    {
+        "path":  "resources\\views\\Admin\\component\\status-modal.blade.php",
+        "sha256":  "FFFBA3A794E2B3B48205C85132EA0B82B8F00EE786A3DF1E530C1E070F9EE60E"
+    },
+    {
+        "path":  "resources\\views\\Admin\\layout\\admin.blade.php",
+        "sha256":  "5926AEE8801D022914E4CCF0CF894143F0ECBA898B9BD917366FF592F141F458"
+    },
+    {
+        "path":  "resources\\views\\auth\\account-password.blade.php",
+        "sha256":  "BF5087FF608855EB7A108F04FC27B7B5BF8FD9CC8ABD51D03B82937BAD64F723"
+    },
+    {
+        "path":  "resources\\views\\auth\\google-link.blade.php",
+        "sha256":  "9E14C932B2DA2F1AFE7E820C9D8E6325617F5D4520087AC3AD0B9C70C39BE327"
+    },
+    {
+        "path":  "resources\\views\\auth\\password-errors.blade.php",
+        "sha256":  "1A405878620BA051B1F0BC37AECBF78F0FE966973EB6F7F653073169F5DEFB56"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\account-links.blade.php",
+        "sha256":  "8CD242DA3F07FD23E3A60708F52CE53B6146D9BC05AF854CA372BFA9CC4488B0"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\account-panel.blade.php",
+        "sha256":  "65E0216357372E0BEC86321B820673BFC81AA1AE91319D5C76253DB9B9860B22"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\apply-modal.blade.php",
+        "sha256":  "A7A69DC5763503E6646F4C76B32001F179350021490CA98C5BC748EC20A5E35C"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\auth-form.blade.php",
+        "sha256":  "1C3EA656BD76BAA3DC273CDF5A9D45803AFEA3CB3F07DA6608485072153229F9"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca.layout.blade.php",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\confirm-modal.blade.php",
+        "sha256":  "FD56FE254261589C8731BC710972419B0F494ABE14477E51D30CBBD56B234BAC"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\demo-notice.blade.php",
+        "sha256":  "5B9B4B31B4454AC163A34A950FB9DD9A8FBFA4383352B6F9708B01561C988AD5"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\empty-state.blade.php",
+        "sha256":  "F4186115FC9AB2039E91B264C2897B81CBBCFC6CA63A50526F959FDF14D7BE45"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\footer.blade.php",
+        "sha256":  "2FE1543B36578C02259F6DDE27C0485DA0D64F33AD6AD705FF3C6177C944600F"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\google-button.blade.php",
+        "sha256":  "68E52491A36B88ACD5FD13631A1454F5099DEEE464B9142BB7CE8128A5E1310A"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\header.blade.php",
+        "sha256":  "8ACFF95B927D780305D33EBBDE92CBBC8C9E1C74EB1CA92BF3046B67414EA15C"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\input.blade.php",
+        "sha256":  "A52E586F868F86E13595CA7F0D0277FA5A81FE78C517D879213D2A3BBBF31EC2"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\job-menu.blade.php",
+        "sha256":  "05B92B5CA6AE82DFB11B417D9D9F2DF9538B7B0F460833E210715522A8B3F6A3"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\job-row.blade.php",
+        "sha256":  "6C381AA4141A006861D9C4EB4F97E6F941AC1E7CCB0C1B02049EB77FBF52B7D0"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\jobs-discovery.blade.php",
+        "sha256":  "8375391E97E0EC51EA249BFDEF43EBFAA45E3BE10BAE4229C51FB87668E3C19F"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\master.blade.php",
+        "sha256":  "72334327E5E62EF9C83F98DA3096D72C4AB11C3F7AE1D935D2B7341E0BB6A055"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\notification-panel.blade.php",
+        "sha256":  "23A2136AC9E437CA4B1EAECB0EE12BCF9A81B52C05C6B1EB358310B22D780E55"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\page-hero.blade.php",
+        "sha256":  "FA743753D47F759D719FBE85D18032B8CCDA4C89EB9C207E5732271D2DD5CDF0"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\password.blade.php",
+        "sha256":  "52C45BCD767B368941894BD8DE40D0050FF2B4ECB9329AF071D7EF7F49A84896"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\real-apply-modal.blade.php",
+        "sha256":  "19B707699E206967BB6A050B25D5642E22A170088A1336FF54E14BB49F362A94"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\recommendation-results.blade.php",
+        "sha256":  "36C6865ADBB2008A046AE07BC38C71366CEC61EF9D628A51373DDF23C3800B59"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\resume-analysis.blade.php",
+        "sha256":  "3F4FEF0498FEFC1FBC45FCAED9C14C9A7BC0B90DB08A44A394083C2FB009C679"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\resume-card.blade.php",
+        "sha256":  "F292EFD0057A0E0073AA44D69A2CB4A06912D43A0834EEABCBB6C5B834EE0F85"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\save-job-button.blade.php",
+        "sha256":  "DD7A7A690C9F05240CBC2457532C036852AD4CAA94EF61FE86BDCEB3E8EB5C58"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\search-job-card.blade.php",
+        "sha256":  "E1622BEC43F7F9E8BDCDA6ECE675FC01DBA9492A4832A5D068E0940DA2B5AD30"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\about.blade.php",
+        "sha256":  "72EDC1FE728078E5A52F531A90FC0F0CC52FCB957D1BD7A62E82730C77E4982C"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\application-detail.blade.php",
+        "sha256":  "BABD9EDD8F7321FD4A956AB1545DB26214A8F3C1E063F0547E2E54B4DDE0916F"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\applications.blade.php",
+        "sha256":  "EEA6DEAB737273E87291713FE16D9CCDA8B946B0CE61E8D8AC6B0372516B0723"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\companies.blade.php",
+        "sha256":  "26A2FC3765ABF7C96A22A97B661648B0630F654D2120AE68A7FE3F8538756DF7"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\company.blade.php",
+        "sha256":  "986D590A2D05F68478D1AA1FECD6DD8ECD244D05230361870217D507A9943023"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\employer.blade.php",
+        "sha256":  "9F0B6F6EB11CA04B65156B42FD39B24CBB797298630E91F50FE5AF02B4AF2ACA"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\forgot.blade.php",
+        "sha256":  "A557E1BE562DF8BA0FCAEBB6554474DCFA76039826DE67BEF4EE64EC07338B47"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\google-register.blade.php",
+        "sha256":  "3F9110A8F0E1B4F2A7D9189CB76CF54A2662DD0F7FF44D38ADA579B0DBD64438"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\home.blade.php",
+        "sha256":  "011D991AE02492A8AF07C5167BBFD04DB9C9C513CB32BFE8EA9E434EA4120E8E"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\job-demo.blade.php",
+        "sha256":  "AA1A6C9A6EA6C4975E16BC787E9E3416E569F5F596010469352EFDF839FCA3B3"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\job.blade.php",
+        "sha256":  "9258A8CCA250BA71B39EAA4CA7E7150842A30D180F3A4F6A85FFF6C92A95C0DF"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\jobs.blade.php",
+        "sha256":  "1772A70EA382062284C0F3342737F06CBCC30AB6188B8DE0F2F3545EB986C2EA"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\login.blade.php",
+        "sha256":  "4F3DD54018760E7A97018CE55C08D1137BC7D0CAE9FC0A23899717D54CCF484B"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\messages.blade.php",
+        "sha256":  "E4D354EB9C17510BBB514B476915361037481DEE75FC693CE305C98D21C6DF32"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\notifications.blade.php",
+        "sha256":  "5EDF1DCA9181B2884B7F270788A7AE3126B03BE05B2D319C629375130F62D741"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\profile.blade.php",
+        "sha256":  "CD2EBC81586573AE5234800249D92FB7283CBE32667B482668B4C9E47D624FD3"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\recommendations.blade.php",
+        "sha256":  "834DE7DB6834061721AA1EC5F9DC46A521A9ED5C5E4FC0EDF6EACA4B8DFA7020"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\register.blade.php",
+        "sha256":  "CB5DBEE88F36740A95744D244161121098BEC2D1F17FD06976DE38D90926D3A3"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\reset.blade.php",
+        "sha256":  "DC986216EEC6D793FD7A63A3E06BE430C15FB7E6D70DE575ACAAC51F931F1025"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\resumes.blade.php",
+        "sha256":  "C95E86DA48EE438F5D291A7C2C82AA86899458558C9D18EB719ECA031424CD81"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\saved.blade.php",
+        "sha256":  "D3572DA078A3525E6E92C676E80568A96E3876AE1FD729B298B6C03A02AF4233"
+    },
+    {
+        "path":  "resources\\views\\Candidate\\ca_pages\\settings.blade.php",
+        "sha256":  "6534F73387D331CF78660AEAE2B30E56BC148505F4D0E4DDCAE347E325A71972"
+    },
+    {
+        "path":  "resources\\views\\emails\\application-receipt.blade.php",
+        "sha256":  "647912281AF4C2C7D5BFFDD54190FB25069CA01DD87BCD3B0B2E824F5EEAC589"
+    },
+    {
+        "path":  "resources\\views\\employer\\account.blade.php",
+        "sha256":  "43D89686D1590E627C3517F5750545294C25F297E8695D536CAFBA036FDCFC59"
+    },
+    {
+        "path":  "resources\\views\\employer\\ai-evaluation-cell.blade.php",
+        "sha256":  "87DB0A0B168ADD141671C6CF17C3F968ADA100ACD081F92831A62EB01B127EDD"
+    },
+    {
+        "path":  "resources\\views\\employer\\ai-evaluation-detail.blade.php",
+        "sha256":  "C62D4E7E2D65834365A8F3E0BBCDD44AC71B52DD2D6886A0D8A709DEF778F94F"
+    },
+    {
+        "path":  "resources\\views\\employer\\ai-screening-indicator.blade.php",
+        "sha256":  "5EFDB629CB98D7FC19A83D91522AE71D6EB28D9DD247B67257058CFFB12A30E4"
+    },
+    {
+        "path":  "resources\\views\\employer\\application-archive-filter.blade.php",
+        "sha256":  "DE2DB9F4215312746A59146DF3C23C9B79663ED1F52636982DA04685C3CD6ABA"
+    },
+    {
+        "path":  "resources\\views\\employer\\application-archive-modal.blade.php",
+        "sha256":  "D5B25FF13EE94CDE042F28A4A78B65ED5A2DDAA11D75A7D71A79AD1059A3143E"
+    },
+    {
+        "path":  "resources\\views\\employer\\application-detail.blade.php",
+        "sha256":  "1B1F0405AC99281DF5670D5C7F99D8C0D8524AE797263AA7153F2F6B05DE3196"
+    },
+    {
+        "path":  "resources\\views\\employer\\application-status-actions.blade.php",
+        "sha256":  "EBD264CD88890839FCE480C67D37F2E365BD2D1579BF0FC4AD43FF2803A7879C"
+    },
+    {
+        "path":  "resources\\views\\employer\\application-status-badge.blade.php",
+        "sha256":  "A945ACCC38B4F5B1928A26B19B271C2D3C2FA58AFE216540597802E819D515BB"
+    },
+    {
+        "path":  "resources\\views\\employer\\application-status-history.blade.php",
+        "sha256":  "2AEB938E6B4A0DBEA5A3763289E025A3F1B7CBCBBF12FB17CA71611B01FCF2D9"
+    },
+    {
+        "path":  "resources\\views\\employer\\application-table.blade.php",
+        "sha256":  "D074B6DDBC110CFE879C08DDC6A8392188C18E81FEB6380FB3CF9D94BD8EFDB1"
+    },
+    {
+        "path":  "resources\\views\\employer\\applications.blade.php",
+        "sha256":  "81652501739CB1C70D016EB4FCAE6059AA337431D74F42DFEEBA6092678AD10B"
+    },
+    {
+        "path":  "resources\\views\\employer\\company-form.blade.php",
+        "sha256":  "F598AB152B34B02ED246039FAFCDEDA5462088403CCF0C6CC02F0800CEC8791A"
+    },
+    {
+        "path":  "resources\\views\\employer\\company.blade.php",
+        "sha256":  "1D9D01D20F662FD1205F8F766EC0D6F62737AB8C305B2B3408E798B3E7488855"
+    },
+    {
+        "path":  "resources\\views\\employer\\dashboard.blade.php",
+        "sha256":  "61882AA3A91AFC1342E0976A1C780D0FE3AD57A6742DD2F163295E8CF52F6DED"
+    },
+    {
+        "path":  "resources\\views\\employer\\job-activity-badge.blade.php",
+        "sha256":  "4F5877FE0C201707DEE368293483DEABBDEEEEC1F09B4933DA2417A9D142A7D7"
+    },
+    {
+        "path":  "resources\\views\\employer\\job-ai-status.blade.php",
+        "sha256":  "E1C6AE7BBE04DF87AF7B9EE334B93F08231D416289EB9EB8A53ECA0B2BF64ADE"
+    },
+    {
+        "path":  "resources\\views\\employer\\job-detail.blade.php",
+        "sha256":  "E21260658619EEF0BD6D1D8CC5C0EC0F80D1E49BF637A62A3EA2A51A4E5FF28D"
+    },
+    {
+        "path":  "resources\\views\\employer\\job-form.blade.php",
+        "sha256":  "CE410403577BEFB96E8F1FD3C4256CA3C341BE6D95D082CF61D71922E8F3ADE3"
+    },
+    {
+        "path":  "resources\\views\\employer\\job-restore-action.blade.php",
+        "sha256":  "EC6E9F0AA8FA0F254E1174DBDDF26CF0353441E1B7E3C342F33ED0FFCDBDF834"
+    },
+    {
+        "path":  "resources\\views\\employer\\jobs.blade.php",
+        "sha256":  "01E4EDAC63CA2B51085BC5230038BB6DF9637ED9DF727328CA6FD711C8F8BE17"
+    },
+    {
+        "path":  "resources\\views\\employer\\layout.blade.php",
+        "sha256":  "1FCBB2D9474C1CDD9C7510F1693E6B0CF5466F821EC38CC6BC246EDB5DD4F2AF"
+    },
+    {
+        "path":  "resources\\views\\employer\\messages.blade.php",
+        "sha256":  "2A731B584620B3343E371CE3F59B4FB5FB2A402A2C0B5111A62B7AA95057D307"
+    },
+    {
+        "path":  "resources\\views\\employer\\notifications.blade.php",
+        "sha256":  "741B1F998F45D90276765F1402EBF190D6DE1FE78076D24C4108C70E66B2FB15"
+    },
+    {
+        "path":  "resources\\views\\employer\\recovery-days.blade.php",
+        "sha256":  "D4A39978F2896A984CFD9EE803741FA7FD97A93F02456A623631CE4430F9B847"
+    },
+    {
+        "path":  "resources\\views\\employer\\component\\confirm-modal.blade.php",
+        "sha256":  "56CAEA8530B6C1188C8022BCCEF889C0ECD2284FEEB5892435353D789C817541"
+    },
+    {
+        "path":  "resources\\views\\employer\\component\\footer.blade.php",
+        "sha256":  "AC7D607D4BDC89993B8166785276166BB64FE940BB2279359330199A7F031133"
+    },
+    {
+        "path":  "resources\\views\\employer\\component\\header.blade.php",
+        "sha256":  "D983FB3F0B3D82CEAF6B2742B133D9A591D0BDF2C825F9D50EBE6BB22A48BD00"
+    },
+    {
+        "path":  "resources\\views\\employer\\component\\job-review-modal.blade.php",
+        "sha256":  "916861E9F47A9ECE2821C867DD20ACE5387D233E4DB8052D6A03F094A47A6C36"
+    },
+    {
+        "path":  "resources\\views\\employer\\component\\sidebar.blade.php",
+        "sha256":  "66E5BE0F443C300547FED1C3B4F7E373750A0EAFB474231A53B0C1336097C4FF"
+    },
+    {
+        "path":  "resources\\views\\employer\\component\\stat-cards.blade.php",
+        "sha256":  "05BF88FE29407FBEFE841DAC8C25ACDA4ADC198BCFAF863F1EC63A13F422AA54"
+    },
+    {
+        "path":  "resources\\views\\partials\\ai-analysis-result.blade.php",
+        "sha256":  "BFE7056C87507DDB2CAA03FE3647032536B64F1B8BB417E973EED250ABDB6D48"
+    },
+    {
+        "path":  "resources\\views\\shared\\administrative-address.blade.php",
+        "sha256":  "E1AA73FB666E71DF360D8F17FB01531E50DF9CB7ACD6E45EDE5CC082212B32A1"
+    },
+    {
+        "path":  "resources\\views\\shared\\company-profile.blade.php",
+        "sha256":  "D2F157B22A1B2D6B7C1AAD1627F716C84BD6CC3DE9428DF27AD6C2916D676228"
+    },
+    {
+        "path":  "resources\\views\\shared\\form-validation.blade.php",
+        "sha256":  "15F59A1EC066FA74CBC005568604BD2A23A94B83817844C71227535CA7F6EA39"
+    },
+    {
+        "path":  "resources\\views\\shared\\messaging-inbox.blade.php",
+        "sha256":  "52DBB521084A0F7F0446CEE0DF8BD787064E6B2A0CA75531170B90EF3F606725"
+    },
+    {
+        "path":  "resources\\views\\shared\\messaging-start.blade.php",
+        "sha256":  "4D5C7CA9BB5FB444833778E8CFCF6DED09E3606E6981DB516338BBCA7FBA27A4"
+    }
+]

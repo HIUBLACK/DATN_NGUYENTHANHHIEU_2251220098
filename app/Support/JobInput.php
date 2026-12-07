@@ -11,7 +11,13 @@ class JobInput
 
     public const STATUSES = ['draft' => 'Bản nháp', 'open' => 'Đang mở', 'paused' => 'Tạm dừng', 'closed' => 'Đã đóng', 'blocked' => 'Bị khóa'];
 
-    public const REVIEWS = ['draft' => 'Chưa gửi duyệt', 'pending' => 'Chờ duyệt', 'approved' => 'Đã duyệt', 'rejected' => 'Bị từ chối'];
+    public const REVIEWS = [
+        'draft' => 'Chưa gửi duyệt',
+        'pending' => 'Chờ duyệt',
+        'approved' => 'Đã duyệt',
+        'rejected' => 'Bị từ chối',
+        'cancelled' => 'Đã hủy yêu cầu duyệt',
+    ];
 
     public const MODES = ['onsite' => 'Tại văn phòng', 'remote' => 'Từ xa', 'hybrid' => 'Kết hợp'];
 
@@ -43,11 +49,7 @@ class JobInput
         if ($submit) {
             $rules['application_deadline'][] = 'after_or_equal:'.now('Asia/Ho_Chi_Minh')->format('Y-m-d');
         }
-        $rules['skills'] = [$submit ? 'required' : 'sometimes', 'array', 'max:100'];
-        if ($submit) {
-            $rules['skills'][] = 'min:1';
-        }
-        $rules['skills.*'] = ['integer', 'min:1', 'distinct'];
+        $rules['skills'] = ['exclude'];
 
         return $rules;
     }

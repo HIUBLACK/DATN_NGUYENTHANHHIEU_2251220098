@@ -1,0 +1,43 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "required_skills": [
+            {
+                "text": "SQL",
+                "evidence": "SQL"
+            },
+            {
+                "text": "Python",
+                "evidence": "Python"
+            },
+            {
+                "text": "Excel",
+                "evidence": "Excel"
+            }
+        ],
+        "preferred_skills": [],
+        "professional_roles": [
+            {
+                "text": "Weather analyst",
+                "evidence": "Weather analyst"
+            }
+        ],
+        "experience_requirements": [],
+        "education_certifications": [],
+        "responsibilities": [
+            {
+                "text": "Analyze rainfall, air quality and temperature records",
+                "evidence": "Analyze rainfall, air quality and temperature records"
+            },
+            {
+                "text": "Produce environmental forecasts",
+                "evidence": "Produce environmental forecasts"
+            }
+        ],
+        "other_requirements": [],
+        "rejected_claim_count": 12
+    },
+    "seconds": 7.4867814
+}

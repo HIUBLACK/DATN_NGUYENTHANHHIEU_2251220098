@@ -1,0 +1,1473 @@
+{
+    "CV01": {
+        "resume_id": 1,
+        "revision_id": 1,
+        "revision": 1,
+        "hash": "d55a38a8da06c7061a9aec0f1a2289ec3626a9cd7ea97590b4c91e20293844df",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "PHP",
+                    "evidence": "PHP"
+                },
+                {
+                    "text": "Laravel",
+                    "evidence": "Laravel"
+                },
+                {
+                    "text": "MySQL",
+                    "evidence": "MySQL"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Backend Developer",
+                    "evidence": "Backend Developer"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "RESTful API",
+                    "evidence": "Phát triển RESTful API"
+                },
+                {
+                    "text": "MySQL",
+                    "evidence": "Thiết kế bảng MySQL"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Sử dụng Git"
+                }
+            ],
+            "education": [
+                {
+                    "text": "Cử nhân Công nghệ thông tin",
+                    "evidence": "Cử nhân Công nghệ thông tin, 2019–2023"
+                }
+            ],
+            "certifications": [],
+            "projects": [
+                {
+                    "text": "Hệ thống quản lý đơn hàng",
+                    "evidence": "Hệ thống quản lý đơn hàng: xây dựng API tra cứu, tạo đơn và kiểm tra trạng thái thanh toán"
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "Lập trình viên Backend có 2 năm kinh nghiệm xây dựng dịch vụ web quản lý đơn hàng và phân quyền người dùng",
+                    "evidence": "Lập trình viên Backend có 2 năm kinh nghiệm xây dựng dịch vụ web quản lý đơn hàng và phân quyền người dùng"
+                }
+            ],
+            "rejected_claim_count": 2
+        },
+        "skills": [
+            {
+                "id": 1,
+                "resume_id": 1,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:04.615527",
+                "updated_at": "2026-12-05 04:46:04.615527"
+            },
+            {
+                "id": 4,
+                "resume_id": 1,
+                "resume_revision": 1,
+                "skill_id": 100,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:04.621513",
+                "updated_at": "2026-12-05 04:46:04.621513"
+            },
+            {
+                "id": 2,
+                "resume_id": 1,
+                "resume_revision": 1,
+                "skill_id": 101,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:04.617947",
+                "updated_at": "2026-12-05 04:46:04.617947"
+            },
+            {
+                "id": 3,
+                "resume_id": 1,
+                "resume_revision": 1,
+                "skill_id": 102,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:04.619762",
+                "updated_at": "2026-12-05 04:46:04.619762"
+            }
+        ]
+    },
+    "CV02": {
+        "resume_id": 2,
+        "revision_id": 2,
+        "revision": 1,
+        "hash": "8c210bfe9e452d06f5f17347f62640ac839e4c2eddd3924476130564b56450cc",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "PHP",
+                    "evidence": "PHP"
+                },
+                {
+                    "text": "Laravel",
+                    "evidence": "Laravel"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                },
+                {
+                    "text": "MongoDB",
+                    "evidence": "MongoDB"
+                },
+                {
+                    "text": "RESTful API",
+                    "evidence": "RESTful API"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Backend Developer",
+                    "evidence": "Backend Developer"
+                }
+            ],
+            "work_experience": [],
+            "education": [
+                {
+                    "text": "Cử nhân Kỹ thuật phần mềm",
+                    "evidence": "Cử nhân Kỹ thuật phần mềm"
+                },
+                {
+                    "text": "2019–2023",
+                    "evidence": "2019–2023"
+                }
+            ],
+            "certifications": [
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                },
+                {
+                    "text": "PHP",
+                    "evidence": "PHP"
+                }
+            ],
+            "projects": [],
+            "professional_summary": [],
+            "rejected_claim_count": 12
+        },
+        "skills": [
+            {
+                "id": 5,
+                "resume_id": 2,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:12.732178",
+                "updated_at": "2026-12-05 04:46:12.732178"
+            },
+            {
+                "id": 8,
+                "resume_id": 2,
+                "resume_revision": 1,
+                "skill_id": 100,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:12.739225",
+                "updated_at": "2026-12-05 04:46:12.739225"
+            },
+            {
+                "id": 6,
+                "resume_id": 2,
+                "resume_revision": 1,
+                "skill_id": 101,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:12.734316",
+                "updated_at": "2026-12-05 04:46:12.734316"
+            },
+            {
+                "id": 9,
+                "resume_id": 2,
+                "resume_revision": 1,
+                "skill_id": 103,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:12.741730",
+                "updated_at": "2026-12-05 04:46:12.741730"
+            },
+            {
+                "id": 7,
+                "resume_id": 2,
+                "resume_revision": 1,
+                "skill_id": 132,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:12.736832",
+                "updated_at": "2026-12-05 04:46:12.736832"
+            }
+        ]
+    },
+    "CV03": {
+        "resume_id": 3,
+        "revision_id": 3,
+        "revision": 1,
+        "hash": "9a724eb7c418c36e705f2cebcbb762ed5156f8cd64e538cd8ed68b3902872bfe",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "PHP",
+                    "evidence": "PHP"
+                },
+                {
+                    "text": "Laravel",
+                    "evidence": "Laravel"
+                },
+                {
+                    "text": "MySQL",
+                    "evidence": "MySQL"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                },
+                {
+                    "text": "Docker",
+                    "evidence": "Docker"
+                },
+                {
+                    "text": "Redis",
+                    "evidence": "Redis"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Senior Backend Developer",
+                    "evidence": "Senior Backend Developer"
+                },
+                {
+                    "text": "Backend Developer",
+                    "evidence": "Backend Developer"
+                }
+            ],
+            "work_experience": [],
+            "education": [
+                {
+                    "text": "Cử nhân Công nghệ thông tin",
+                    "evidence": "Cử nhân Công nghệ thông tin, 2016–2020"
+                }
+            ],
+            "certifications": [],
+            "projects": [
+                {
+                    "text": "Nền tảng quản lý tồn kho",
+                    "evidence": "Nền tảng quản lý tồn kho: tách dịch vụ, cải thiện truy vấn và thiết kế cơ chế xử lý đơn hàng đồng thời"
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "Có 5 năm kinh nghiệm phát triển Backend, thiết kế kiến trúc dịch vụ và hướng dẫn nhóm kỹ thuật",
+                    "evidence": "Có 5 năm kinh nghiệm phát triển Backend, thiết kế kiến trúc dịch vụ và hướng dẫn nhóm kỹ thuật"
+                }
+            ],
+            "rejected_claim_count": 8
+        },
+        "skills": [
+            {
+                "id": 11,
+                "resume_id": 3,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:21.430026",
+                "updated_at": "2026-12-05 04:46:21.430026"
+            },
+            {
+                "id": 14,
+                "resume_id": 3,
+                "resume_revision": 1,
+                "skill_id": 100,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:21.435837",
+                "updated_at": "2026-12-05 04:46:21.435837"
+            },
+            {
+                "id": 12,
+                "resume_id": 3,
+                "resume_revision": 1,
+                "skill_id": 101,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:21.431721",
+                "updated_at": "2026-12-05 04:46:21.431721"
+            },
+            {
+                "id": 13,
+                "resume_id": 3,
+                "resume_revision": 1,
+                "skill_id": 102,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:21.433469",
+                "updated_at": "2026-12-05 04:46:21.433469"
+            },
+            {
+                "id": 15,
+                "resume_id": 3,
+                "resume_revision": 1,
+                "skill_id": 104,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:21.437518",
+                "updated_at": "2026-12-05 04:46:21.437518"
+            },
+            {
+                "id": 10,
+                "resume_id": 3,
+                "resume_revision": 1,
+                "skill_id": 105,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:21.427961",
+                "updated_at": "2026-12-05 04:46:21.427961"
+            }
+        ]
+    },
+    "CV04": {
+        "resume_id": 4,
+        "revision_id": 4,
+        "revision": 1,
+        "hash": "638f7295194562146d919989cac65b793386f4245808a2c1e4a66084846edc59",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "HTML",
+                    "evidence": "HTML"
+                },
+                {
+                    "text": "CSS",
+                    "evidence": "CSS"
+                },
+                {
+                    "text": "JavaScript",
+                    "evidence": "JavaScript"
+                },
+                {
+                    "text": "React",
+                    "evidence": "React"
+                },
+                {
+                    "text": "TypeScript",
+                    "evidence": "TypeScript"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Frontend Developer",
+                    "evidence": "Frontend Developer"
+                },
+                {
+                    "text": "Developer",
+                    "evidence": "Developer"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "Built responsive product dashboards using HTML, CSS, JavaScript and React.",
+                    "evidence": "Built responsive product dashboards using HTML, CSS, JavaScript and React."
+                },
+                {
+                    "text": "Integrated REST endpoints, implemented forms, validation, loading and error states.",
+                    "evidence": "Integrated REST endpoints, implemented forms, validation, loading and error states."
+                },
+                {
+                    "text": "Used TypeScript for component types and Git for branch-based collaboration.",
+                    "evidence": "Used TypeScript for component types and Git for branch-based collaboration."
+                }
+            ],
+            "education": [
+                {
+                    "text": "Bachelor of Software Engineering",
+                    "evidence": "Bachelor of Software Engineering, 2019–2023"
+                }
+            ],
+            "certifications": [],
+            "projects": [
+                {
+                    "text": "Inventory dashboard: reusable components, filters, accessible form controls and responsive layouts.",
+                    "evidence": "Inventory dashboard: reusable components, filters, accessible form controls and responsive layouts."
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "Frontend developer with two years of experience building responsive web interfaces and integrating backend services.",
+                    "evidence": "Frontend developer with two years of experience building responsive web interfaces and integrating backend services."
+                }
+            ],
+            "rejected_claim_count": 1
+        },
+        "skills": [
+            {
+                "id": 17,
+                "resume_id": 4,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:29.074545",
+                "updated_at": "2026-12-05 04:46:29.074545"
+            },
+            {
+                "id": 18,
+                "resume_id": 4,
+                "resume_revision": 1,
+                "skill_id": 5,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:29.078027",
+                "updated_at": "2026-12-05 04:46:29.078027"
+            },
+            {
+                "id": 20,
+                "resume_id": 4,
+                "resume_revision": 1,
+                "skill_id": 106,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:29.085334",
+                "updated_at": "2026-12-05 04:46:29.085334"
+            },
+            {
+                "id": 21,
+                "resume_id": 4,
+                "resume_revision": 1,
+                "skill_id": 107,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:29.090077",
+                "updated_at": "2026-12-05 04:46:29.090077"
+            },
+            {
+                "id": 16,
+                "resume_id": 4,
+                "resume_revision": 1,
+                "skill_id": 108,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:29.071069",
+                "updated_at": "2026-12-05 04:46:29.071069"
+            },
+            {
+                "id": 19,
+                "resume_id": 4,
+                "resume_revision": 1,
+                "skill_id": 123,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:29.082017",
+                "updated_at": "2026-12-05 04:46:29.082017"
+            }
+        ]
+    },
+    "CV05": {
+        "resume_id": 5,
+        "revision_id": 5,
+        "revision": 1,
+        "hash": "237a64ff741928862a57746969e08f55d61b10cfff49601063de75a419f245ca",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "PHP",
+                    "evidence": "PHP"
+                },
+                {
+                    "text": "Laravel",
+                    "evidence": "Laravel"
+                },
+                {
+                    "text": "React",
+                    "evidence": "React"
+                },
+                {
+                    "text": "MySQL",
+                    "evidence": "MySQL"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                },
+                {
+                    "text": "HTML",
+                    "evidence": "HTML"
+                },
+                {
+                    "text": "CSS",
+                    "evidence": "CSS"
+                },
+                {
+                    "text": "JavaScript",
+                    "evidence": "JavaScript"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Fullstack Developer",
+                    "evidence": "Fullstack Developer"
+                }
+            ],
+            "work_experience": [],
+            "education": [
+                {
+                    "text": "Cử nhân Kỹ thuật phần mềm",
+                    "evidence": "Cử nhân Kỹ thuật phần mềm, 2018–2022"
+                }
+            ],
+            "certifications": [],
+            "projects": [],
+            "professional_summary": [
+                {
+                    "text": "Fullstack Developer",
+                    "evidence": "Fullstack Developer"
+                }
+            ],
+            "rejected_claim_count": 7
+        },
+        "skills": [
+            {
+                "id": 23,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.964118",
+                "updated_at": "2026-12-05 04:46:37.964118"
+            },
+            {
+                "id": 24,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 5,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.965963",
+                "updated_at": "2026-12-05 04:46:37.965963"
+            },
+            {
+                "id": 28,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 100,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.973065",
+                "updated_at": "2026-12-05 04:46:37.973065"
+            },
+            {
+                "id": 26,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 101,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.969757",
+                "updated_at": "2026-12-05 04:46:37.969757"
+            },
+            {
+                "id": 27,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 102,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.971533",
+                "updated_at": "2026-12-05 04:46:37.971533"
+            },
+            {
+                "id": 29,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 106,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.975478",
+                "updated_at": "2026-12-05 04:46:37.975478"
+            },
+            {
+                "id": 22,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 108,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.962110",
+                "updated_at": "2026-12-05 04:46:37.962110"
+            },
+            {
+                "id": 25,
+                "resume_id": 5,
+                "resume_revision": 1,
+                "skill_id": 123,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:37.968025",
+                "updated_at": "2026-12-05 04:46:37.968025"
+            }
+        ]
+    },
+    "CV06": {
+        "resume_id": 6,
+        "revision_id": 6,
+        "revision": 1,
+        "hash": "9c2d12a91303e8902ecc8e2161c1d0654c13445e1ff7dc8de53ca7b89d383e8b",
+        "status": "completed",
+        "error": null,
+        "parser": "ocr-v1\/ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "Dart",
+                    "evidence": "Dart"
+                },
+                {
+                    "text": "Flutter",
+                    "evidence": "Flutter"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                },
+                {
+                    "text": "Firebase",
+                    "evidence": "Firebase"
+                },
+                {
+                    "text": "REST API",
+                    "evidence": "REST API"
+                },
+                {
+                    "text": "Android",
+                    "evidence": "Android"
+                },
+                {
+                    "text": "iOS",
+                    "evidence": "iOS"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Mobile Developer",
+                    "evidence": "Mobile Developer"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "Mobile Developer",
+                    "evidence": "Mobile Developer"
+                }
+            ],
+            "education": [
+                {
+                    "text": "Cử nhân Công nghệ thông tin",
+                    "evidence": "Cử nhân Công nghệ thông tin, 2019-2023"
+                }
+            ],
+            "certifications": [
+                {
+                    "text": "CV giả lập",
+                    "evidence": "CV giả lập"
+                }
+            ],
+            "projects": [
+                {
+                    "text": "thiết kế màn hình chọn giờ",
+                    "evidence": "thiết kế màn hình chọn giờ"
+                },
+                {
+                    "text": "xác nhận lịch",
+                    "evidence": "xác nhận lịch"
+                },
+                {
+                    "text": "nhắc lịch hẹn",
+                    "evidence": "nhắc lịch hẹn"
+                }
+            ],
+            "professional_summary": [],
+            "rejected_claim_count": 15
+        },
+        "skills": [
+            {
+                "id": 34,
+                "resume_id": 6,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:52.112594",
+                "updated_at": "2026-12-05 04:46:52.112594"
+            },
+            {
+                "id": 35,
+                "resume_id": 6,
+                "resume_revision": 1,
+                "skill_id": 103,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:52.114142",
+                "updated_at": "2026-12-05 04:46:52.114142"
+            },
+            {
+                "id": 33,
+                "resume_id": 6,
+                "resume_revision": 1,
+                "skill_id": 116,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:52.110686",
+                "updated_at": "2026-12-05 04:46:52.110686"
+            },
+            {
+                "id": 31,
+                "resume_id": 6,
+                "resume_revision": 1,
+                "skill_id": 117,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:52.107180",
+                "updated_at": "2026-12-05 04:46:52.107180"
+            },
+            {
+                "id": 32,
+                "resume_id": 6,
+                "resume_revision": 1,
+                "skill_id": 166,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:52.109072",
+                "updated_at": "2026-12-05 04:46:52.109072"
+            },
+            {
+                "id": 30,
+                "resume_id": 6,
+                "resume_revision": 1,
+                "skill_id": 167,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:52.105382",
+                "updated_at": "2026-12-05 04:46:52.105382"
+            },
+            {
+                "id": 36,
+                "resume_id": 6,
+                "resume_revision": 1,
+                "skill_id": 168,
+                "source": "model",
+                "created_at": "2026-12-05 04:46:52.116014",
+                "updated_at": "2026-12-05 04:46:52.116014"
+            }
+        ]
+    },
+    "CV07": {
+        "resume_id": 7,
+        "revision_id": 7,
+        "revision": 1,
+        "hash": "01b080a93ad947c1988d042e411cd6ef0e65085749825fb55c0123e991076d82",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "C#",
+                    "evidence": "C#"
+                },
+                {
+                    "text": "Unity",
+                    "evidence": "Unity"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Game Developer",
+                    "evidence": "Game Developer"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "Implemented character controllers, collision detection and gameplay mechanics using C# and Unity.",
+                    "evidence": "Implemented character controllers, collision detection and gameplay mechanics using C# and Unity."
+                },
+                {
+                    "text": "Worked with object-oriented programming, game physics, animation and scene management.",
+                    "evidence": "Worked with object-oriented programming, game physics, animation and scene management."
+                },
+                {
+                    "text": "Optimized game assets, fixed gameplay bugs and used Git for collaboration.",
+                    "evidence": "Optimized game assets, fixed gameplay bugs and used Git for collaboration."
+                }
+            ],
+            "education": [
+                {
+                    "text": "Bachelor of Computer Science",
+                    "evidence": "Bachelor of Computer Science"
+                }
+            ],
+            "certifications": [],
+            "projects": [
+                {
+                    "text": "2D platformer: designed movement, collision, enemy behavior and level transitions.",
+                    "evidence": "2D platformer: designed movement, collision, enemy behavior and level transitions."
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "Game developer with two years of experience implementing gameplay mechanics in 2D and 3D games.",
+                    "evidence": "Game developer with two years of experience implementing gameplay mechanics in 2D and 3D games."
+                }
+            ],
+            "rejected_claim_count": 0
+        },
+        "skills": [
+            {
+                "id": 38,
+                "resume_id": 7,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:10.424058",
+                "updated_at": "2026-12-05 04:47:10.424058"
+            },
+            {
+                "id": 37,
+                "resume_id": 7,
+                "resume_revision": 1,
+                "skill_id": 124,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:10.422095",
+                "updated_at": "2026-12-05 04:47:10.422095"
+            },
+            {
+                "id": 39,
+                "resume_id": 7,
+                "resume_revision": 1,
+                "skill_id": 149,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:10.425652",
+                "updated_at": "2026-12-05 04:47:10.425652"
+            }
+        ]
+    },
+    "CV08": {
+        "resume_id": 8,
+        "revision_id": 8,
+        "revision": 1,
+        "hash": "95ee0bb50b42790c9dd579f6c0fc25a3ac72208acfb91ae70be5df7a53339f6f",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "Python",
+                    "evidence": "Python"
+                },
+                {
+                    "text": "SQL",
+                    "evidence": "SQL"
+                },
+                {
+                    "text": "Excel",
+                    "evidence": "Excel"
+                },
+                {
+                    "text": "Power BI",
+                    "evidence": "Power BI"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Data Analyst",
+                    "evidence": "Data Analyst"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "Làm sạch dữ liệu giao dịch bằng Python và SQL",
+                    "evidence": "Làm sạch dữ liệu giao dịch bằng Python và SQL"
+                },
+                {
+                    "text": "Phân tích xu hướng mua hàng, phân nhóm khách hàng và trình bày đề xuất cho bộ phận kinh doanh",
+                    "evidence": "Phân tích xu hướng mua hàng, phân nhóm khách hàng và trình bày đề xuất cho bộ phận kinh doanh"
+                }
+            ],
+            "education": [
+                {
+                    "text": "Cử nhân Hệ thống thông tin",
+                    "evidence": "Cử nhân Hệ thống thông tin, 2019–2023"
+                }
+            ],
+            "certifications": [
+                {
+                    "text": "Microsoft Certified: Power BI Data Analyst Associate",
+                    "evidence": "Microsoft Certified: Power BI Data Analyst Associate (giả lập), 2025"
+                }
+            ],
+            "projects": [
+                {
+                    "text": "Báo cáo bán hàng",
+                    "evidence": "Báo cáo bán hàng: phân tích biến động doanh thu theo nhóm sản phẩm và thời gian"
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "Data Analyst",
+                    "evidence": "Data Analyst"
+                }
+            ],
+            "rejected_claim_count": 3
+        },
+        "skills": [
+            {
+                "id": 43,
+                "resume_id": 8,
+                "resume_revision": 1,
+                "skill_id": 114,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:19.693611",
+                "updated_at": "2026-12-05 04:47:19.693611"
+            },
+            {
+                "id": 42,
+                "resume_id": 8,
+                "resume_revision": 1,
+                "skill_id": 118,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:19.691375",
+                "updated_at": "2026-12-05 04:47:19.691375"
+            },
+            {
+                "id": 41,
+                "resume_id": 8,
+                "resume_revision": 1,
+                "skill_id": 119,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:19.689493",
+                "updated_at": "2026-12-05 04:47:19.689493"
+            },
+            {
+                "id": 40,
+                "resume_id": 8,
+                "resume_revision": 1,
+                "skill_id": 143,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:19.688021",
+                "updated_at": "2026-12-05 04:47:19.688021"
+            }
+        ]
+    },
+    "CV09": {
+        "resume_id": 9,
+        "revision_id": 9,
+        "revision": 1,
+        "hash": "8933490a8b69abc4586b463c9473998aeef1dc259a70c5e268a9cfd91149613b",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "Python",
+                    "evidence": "Python"
+                },
+                {
+                    "text": "SQL",
+                    "evidence": "SQL"
+                },
+                {
+                    "text": "Apache Spark",
+                    "evidence": "Apache Spark"
+                },
+                {
+                    "text": "Docker",
+                    "evidence": "Docker"
+                },
+                {
+                    "text": "ETL",
+                    "evidence": "ETL"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Data Engineer",
+                    "evidence": "Data Engineer"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "Data Engineer",
+                    "evidence": "Data Engineer"
+                }
+            ],
+            "education": [
+                {
+                    "text": "Cử nhân Khoa học máy tính",
+                    "evidence": "Cử nhân Khoa học máy tính"
+                },
+                {
+                    "text": "2018–2022",
+                    "evidence": "2018–2022"
+                }
+            ],
+            "certifications": [],
+            "projects": [
+                {
+                    "text": "Pipeline giao dịch",
+                    "evidence": "Pipeline giao dịch"
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "Data Engineer",
+                    "evidence": "Data Engineer"
+                }
+            ],
+            "rejected_claim_count": 22
+        },
+        "skills": [
+            {
+                "id": 45,
+                "resume_id": 9,
+                "resume_revision": 1,
+                "skill_id": 105,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:39.691094",
+                "updated_at": "2026-12-05 04:47:39.691094"
+            },
+            {
+                "id": 47,
+                "resume_id": 9,
+                "resume_revision": 1,
+                "skill_id": 114,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:39.694127",
+                "updated_at": "2026-12-05 04:47:39.694127"
+            },
+            {
+                "id": 46,
+                "resume_id": 9,
+                "resume_revision": 1,
+                "skill_id": 118,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:39.692619",
+                "updated_at": "2026-12-05 04:47:39.692619"
+            },
+            {
+                "id": 44,
+                "resume_id": 9,
+                "resume_revision": 1,
+                "skill_id": 182,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:39.689327",
+                "updated_at": "2026-12-05 04:47:39.689327"
+            }
+        ]
+    },
+    "CV10": {
+        "resume_id": 10,
+        "revision_id": 10,
+        "revision": 1,
+        "hash": "5d9e5a6c328ebeae4c853934e7c32e13dffb324c5d73b53aff9d5515ed7a5da1",
+        "status": "completed",
+        "error": null,
+        "parser": "ocr-v1\/ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "SQL",
+                    "evidence": "SQL"
+                },
+                {
+                    "text": "Postman",
+                    "evidence": "Postman"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                },
+                {
+                    "text": "Selenium",
+                    "evidence": "Selenium"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "QA Engineer",
+                    "evidence": "QA Engineer"
+                },
+                {
+                    "text": "Software Tester",
+                    "evidence": "Software Tester"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "Tested REST APIs with Postman and verified database records with SQL",
+                    "evidence": "Tested REST APIs with Postman and verified database records with SQL"
+                },
+                {
+                    "text": "Reported defects with reproducible steps, retested fixes and maintained test assets with Git",
+                    "evidence": "Reported defects with reproducible steps, retested fixes and maintained test assets with Git"
+                },
+                {
+                    "text": "Created basic browser regression checks with Selenium",
+                    "evidence": "Created basic browser regression checks with Selenium"
+                }
+            ],
+            "education": [
+                {
+                    "text": "Bachelor of Information Technology",
+                    "evidence": "Bachelor of Information Technology"
+                },
+                {
+                    "text": "2019-2023",
+                    "evidence": "2019-2023"
+                }
+            ],
+            "certifications": [
+                {
+                    "text": "ISTQB Certified Tester Foundation Level (synthetic)",
+                    "evidence": "ISTQB Certified Tester Foundation Level (synthetic)"
+                },
+                {
+                    "text": "2025 Synthetic CV — testing only",
+                    "evidence": "2025 Synthetic CV — testing only"
+                }
+            ],
+            "projects": [
+                {
+                    "text": "validated permissions, order creation, invalid inputs and status changes",
+                    "evidence": "validated permissions, order creation, invalid inputs and status changes"
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "QA engineer with two years of experience testing web applications and REST APIs",
+                    "evidence": "QA engineer with two years of experience testing web applications and REST APIs"
+                }
+            ],
+            "rejected_claim_count": 2
+        },
+        "skills": [
+            {
+                "id": 48,
+                "resume_id": 10,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:51.118477",
+                "updated_at": "2026-12-05 04:47:51.118477"
+            },
+            {
+                "id": 50,
+                "resume_id": 10,
+                "resume_revision": 1,
+                "skill_id": 114,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:51.121662",
+                "updated_at": "2026-12-05 04:47:51.121662"
+            },
+            {
+                "id": 49,
+                "resume_id": 10,
+                "resume_revision": 1,
+                "skill_id": 115,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:51.120172",
+                "updated_at": "2026-12-05 04:47:51.120172"
+            },
+            {
+                "id": 51,
+                "resume_id": 10,
+                "resume_revision": 1,
+                "skill_id": 122,
+                "source": "model",
+                "created_at": "2026-12-05 04:47:51.123140",
+                "updated_at": "2026-12-05 04:47:51.123140"
+            }
+        ]
+    },
+    "CV11": {
+        "resume_id": 11,
+        "revision_id": 11,
+        "revision": 1,
+        "hash": "0b8dc157a1761e6c5369a1fbd4e92f1e7fd69a722625dc0875e2e21ab2b2c684",
+        "status": "completed",
+        "error": null,
+        "parser": "ocr-v1\/ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "Linux",
+                    "evidence": "Linux"
+                },
+                {
+                    "text": "Docker",
+                    "evidence": "Docker"
+                },
+                {
+                    "text": "Kubernetes",
+                    "evidence": "Kubernetes"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                },
+                {
+                    "text": "Jenkins",
+                    "evidence": "Jenkins"
+                },
+                {
+                    "text": "Prometheus",
+                    "evidence": "Prometheus"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "DevOps Engineer",
+                    "evidence": "DevOps Engineer"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "DevOps Engineer",
+                    "evidence": "DevOps Engineer"
+                }
+            ],
+            "education": [
+                {
+                    "text": "Bachelor of Computer Science",
+                    "evidence": "Bachelor of Computer Science, 2018-2022"
+                }
+            ],
+            "certifications": [
+                {
+                    "text": "Certified Kubernetes Administrator",
+                    "evidence": "Certified Kubernetes Administrator (synthetic), 2025"
+                }
+            ],
+            "projects": [
+                {
+                    "text": "Delivery platform",
+                    "evidence": "Delivery platform: automated build and deployment, monitored service health and improved rollback procedures"
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "DevOps engineer with three years of experience operating containerized web services and automated delivery pipelines",
+                    "evidence": "DevOps engineer with three years of experience operating containerized web services and automated delivery pipelines"
+                }
+            ],
+            "rejected_claim_count": 11
+        },
+        "skills": [
+            {
+                "id": 53,
+                "resume_id": 11,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:02.700535",
+                "updated_at": "2026-12-05 04:48:02.700535"
+            },
+            {
+                "id": 52,
+                "resume_id": 11,
+                "resume_revision": 1,
+                "skill_id": 105,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:02.698871",
+                "updated_at": "2026-12-05 04:48:02.698871"
+            },
+            {
+                "id": 56,
+                "resume_id": 11,
+                "resume_revision": 1,
+                "skill_id": 109,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:02.705292",
+                "updated_at": "2026-12-05 04:48:02.705292"
+            },
+            {
+                "id": 55,
+                "resume_id": 11,
+                "resume_revision": 1,
+                "skill_id": 110,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:02.703423",
+                "updated_at": "2026-12-05 04:48:02.703423"
+            },
+            {
+                "id": 54,
+                "resume_id": 11,
+                "resume_revision": 1,
+                "skill_id": 144,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:02.701946",
+                "updated_at": "2026-12-05 04:48:02.701946"
+            },
+            {
+                "id": 57,
+                "resume_id": 11,
+                "resume_revision": 1,
+                "skill_id": 176,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:02.707080",
+                "updated_at": "2026-12-05 04:48:02.707080"
+            }
+        ]
+    },
+    "CV12": {
+        "resume_id": 12,
+        "revision_id": 12,
+        "revision": 1,
+        "hash": "d0a2f860a8dbfb40a75674a7cea83db1635f1a3422730fb93d4176b170bfc007",
+        "status": "completed",
+        "error": null,
+        "parser": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "analysis": {
+            "schema_version": 1,
+            "extraction_version": "coverage-1",
+            "technical_skills": [
+                {
+                    "text": "HTML",
+                    "evidence": "HTML"
+                },
+                {
+                    "text": "CSS",
+                    "evidence": "CSS"
+                },
+                {
+                    "text": "JavaScript",
+                    "evidence": "JavaScript"
+                },
+                {
+                    "text": "Git",
+                    "evidence": "Git"
+                }
+            ],
+            "professional_roles": [
+                {
+                    "text": "Sinh viên Công nghệ thông tin",
+                    "evidence": "Sinh viên Công nghệ thông tin"
+                }
+            ],
+            "work_experience": [
+                {
+                    "text": "Chưa có kinh nghiệm làm việc chính thức",
+                    "evidence": "Chưa có kinh nghiệm làm việc chính thức"
+                },
+                {
+                    "text": "Trong môn học đã đọc tài liệu về PHP, Laravel, MySQL, React, Python, SQL và Docker",
+                    "evidence": "Trong môn học đã đọc tài liệu về PHP, Laravel, MySQL, React, Python, SQL và Docker"
+                },
+                {
+                    "text": "Bài tập nhóm: trình bày khái niệm API và quy trình phát triển phần mềm",
+                    "evidence": "Bài tập nhóm: trình bày khái niệm API và quy trình phát triển phần mềm"
+                }
+            ],
+            "education": [
+                {
+                    "text": "Sinh viên Công nghệ thông tin",
+                    "evidence": "Sinh viên Công nghệ thông tin"
+                },
+                {
+                    "text": "2022–2026",
+                    "evidence": "2022–2026"
+                }
+            ],
+            "certifications": [],
+            "projects": [
+                {
+                    "text": "Website giới thiệu câu lạc bộ",
+                    "evidence": "Website giới thiệu câu lạc bộ"
+                },
+                {
+                    "text": "API và quy trình phát triển phần mềm",
+                    "evidence": "API và quy trình phát triển phần mềm"
+                }
+            ],
+            "professional_summary": [
+                {
+                    "text": "Sinh viên Công nghệ thông tin, 2022–2026",
+                    "evidence": "Sinh viên Công nghệ thông tin, 2022–2026"
+                }
+            ],
+            "rejected_claim_count": 2
+        },
+        "skills": [
+            {
+                "id": 59,
+                "resume_id": 12,
+                "resume_revision": 1,
+                "skill_id": 2,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:12.311665",
+                "updated_at": "2026-12-05 04:48:12.311665"
+            },
+            {
+                "id": 60,
+                "resume_id": 12,
+                "resume_revision": 1,
+                "skill_id": 5,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:12.313635",
+                "updated_at": "2026-12-05 04:48:12.313635"
+            },
+            {
+                "id": 58,
+                "resume_id": 12,
+                "resume_revision": 1,
+                "skill_id": 108,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:12.308993",
+                "updated_at": "2026-12-05 04:48:12.308993"
+            },
+            {
+                "id": 61,
+                "resume_id": 12,
+                "resume_revision": 1,
+                "skill_id": 123,
+                "source": "model",
+                "created_at": "2026-12-05 04:48:12.316128",
+                "updated_at": "2026-12-05 04:48:12.316128"
+            }
+        ]
+    }
+}

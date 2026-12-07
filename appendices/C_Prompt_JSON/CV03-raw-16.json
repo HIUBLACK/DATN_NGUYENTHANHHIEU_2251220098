@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:07:29.0781938Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [\n    {\"text\": \"PHP\", \"evidence\": \"PHP\"},\n    {\"text\": \"Laravel\", \"evidence\": \"Laravel\"},\n    {\"text\": \"MySQL\", \"evidence\": \"MySQL\"},\n    {\"text\": \"Git\", \"evidence\": \"Git\"},\n    {\"text\": \"Docker\", \"evidence\": \"Docker\"},\n    {\"text\": \"Redis\", \"evidence\": \"Redis\"}\n], \"professional_roles\": [\n    {\"text\": \"Senior Backend Developer\", \"evidence\": \"Senior Backend Developer\"},\n    {\"text\": \"Backend Developer\", \"evidence\": \"Backend Developer\"}\n], \"work_experience\": [\n    {\"text\": \"Designing service architecture\", \"evidence\": \"thiết kế kiến trúc dịch vụ và hướng dẫn nhóm kỹ thuật\"},\n    {\"text\": \"Optimizing MySQL queries\", \"evidence\": \"tối ưu truy vấn MySQL\"},\n    {\"text\": \"Handling concurrent transactions\", \"evidence\": \"xử lý giao dịch đồng thời\"},\n    {\"text\": \"Implementing Redis caching\", \"evidence\": \"sử dụng Redis để lưu đệm và giảm tải\"},\n    {\"text\": \"Code review and documentation\", \"evidence\": \"hướng dẫn 3 lập trình viên và đóng gói dịch vụ bằng Docker\"},\n    {\"text\": \"Troubleshooting production issues\", \"evidence\": \"theo dõi lỗi production, điều tra nguyên nhân và triển khai bản sửa\"},\n    {\"text\": \"Service decomposition\", \"evidence\": \"tách dịch vụ\"},\n    {\"text\": \"Performance optimization\", \"evidence\": \"cải thiện truy vấn\"}\n], \"education\": [\n    {\"text\": \"Cử nhân Công nghệ thông tin\", \"evidence\": \"Cử nhân Công nghệ thông tin, 2016–2020\"}\n], \"certifications\": [],\"projects\": [\n    {\"text\": \"Nền tảng quản lý tồn kho\", \"evidence\": \"Nền tảng quản lý tồn kho: tách dịch vụ, cải thiện truy vấn và thiết kế cơ chế xử lý đơn hàng đồng thời\"}\n], \"professional_summary\": [\n    {\"text\": \"Có 5 năm kinh nghiệm phát triển Backend, thiết kế kiến trúc dịch vụ và hướng dẫn nhóm kỹ thuật\", \"evidence\": \"Có 5 năm kinh nghiệm phát triển Backend, thiết kế kiến trúc dịch vụ và hướng dẫn nhóm kỹ thuật\"}\n] }"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7315762800,
+    "load_duration": 2132832700,
+    "prompt_eval_count": 505,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 207344000,
+    "eval_count": 515,
+    "eval_duration": 4964574000
+}

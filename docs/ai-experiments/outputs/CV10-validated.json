@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "AWS",
+            "evidence": "AWS"
+        },
+        {
+            "text": "Terraform",
+            "evidence": "Terraform"
+        },
+        {
+            "text": "Linux",
+            "evidence": "Linux"
+        },
+        {
+            "text": "Docker",
+            "evidence": "Docker"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Cloud Engineer",
+            "evidence": "Cloud Engineer Two years of professional experience"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Provisioned cloud networks and compute instances",
+            "evidence": "Provisioned cloud networks and compute instances"
+        },
+        {
+            "text": "Reviewed infrastructure cost and access controls",
+            "evidence": "Reviewed infrastructure cost and access controls"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [],
+    "rejected_claim_count": 0
+}

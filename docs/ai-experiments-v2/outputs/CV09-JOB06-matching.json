@@ -1,0 +1,41 @@
+{
+    "status": "completed",
+    "score": 29.17,
+    "semantic_score": 48.61106074854785,
+    "skill_score": 0,
+    "matched_skills": [],
+    "missing_skills": [
+        {
+            "skill_id": 2,
+            "name": "Git"
+        },
+        {
+            "skill_id": 124,
+            "name": "C#"
+        },
+        {
+            "skill_id": 149,
+            "name": "Unity"
+        }
+    ],
+    "reasons": [
+        "Tìm thấy 0\/3 kỹ năng yêu cầu trong kết quả CV.",
+        "Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.",
+        "Điểm phù hợp không phải xác suất trúng tuyển.",
+        "60% điểm ngữ nghĩa + 40% điểm kỹ năng."
+    ],
+    "missing_data": [],
+    "candidate_id": 1,
+    "resume_id": 9,
+    "resume_revision_id": 9,
+    "resume_revision": 1,
+    "job_id": 6,
+    "job_version_id": 6,
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "formula_version": "v2-required",
+    "analysis_versions": {
+        "resume": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": "qwen3:1.7b\/job-schema-1\/requirements-2"
+    },
+    "input_fingerprint": "afdd248af4eea4ff95c751f7787aa1e0b5d7ac2f920543a7bf49da6ff80c22a3"
+}

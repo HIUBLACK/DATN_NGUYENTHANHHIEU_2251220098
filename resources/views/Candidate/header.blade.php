@@ -13,7 +13,15 @@
     <div class="container-fluid">
         <div class="row align-items-center">
             <div class="site-logo col-6">
-                <a href="{{ route('home') }}" class="site-brand" aria-label="VIEJOB — Trang chủ">VIE<span class="site-brand-accent">JOB</span></a>
+                <a href="{{ route('home') }}" class="site-brand" aria-label="VIEJOB — Trang chủ">
+                    <img
+                        src="{{ asset('jobboard/images/viejob-logo.png') }}"
+                        alt="VIEJOB — Kỉ nguyên vươn mình"
+                        class="site-brand-logo"
+                        width="184"
+                        height="51"
+                    >
+                </a>
             </div>
 
             <nav class="mx-auto site-navigation" aria-label="Điều hướng chính">
@@ -33,7 +41,10 @@
                             <a href="{{ route('candidate.notifications') }}">Thông báo</a>
                         </li>
                         <li class="d-xl-none">
-                            <a href="{{ route('candidate.messages') }}">Tin nhắn</a>
+                            <a href="{{ route('candidate.messages') }}">
+                                Tin nhắn
+                                <span class="badge badge-primary" data-message-badge="{{ route('candidate.messages.unread') }}" hidden></span>
+                            </a>
                         </li>
                         <li class="has-children d-xl-none">
                             <a href="{{ route('candidate.profile') }}">Hồ sơ ứng viên</a>
@@ -47,10 +58,14 @@
                         </li>
                     @else
                         <li class="d-xl-none">
-                            <a href="{{ route('login') }}">Đăng nhập</a>
+                            <a href="{{ route('register') }}">
+                                <span class="icon-user-plus mr-2" aria-hidden="true"></span>Đăng ký
+                            </a>
                         </li>
                         <li class="d-xl-none">
-                            <a href="{{ route('register') }}">Đăng ký</a>
+                            <a href="{{ route('login') }}">
+                                <span class="icon-sign-in mr-2" aria-hidden="true"></span>Đăng nhập
+                            </a>
                         </li>
                     @endif
                     <li class="d-xl-none">
@@ -65,6 +80,7 @@
                         @include('Candidate.notification-panel')
                         <a class="text-white mr-3" href="{{ route('candidate.messages') }}" aria-label="Tin nhắn">
                             <span class="icon-envelope" aria-hidden="true"></span>
+                            <span class="badge badge-primary" data-message-badge="{{ route('candidate.messages.unread') }}" hidden></span>
                         </a>
                         <div class="dropdown candidate-account mr-3">
                             <button class="btn btn-light rounded-circle p-0 candidate-avatar" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Tài khoản ứng viên">
@@ -75,10 +91,18 @@
                     @elseif (auth()->check())
                         <a href="{{ route(app(\App\Services\AuthService::class)->destination(auth()->user())) }}" class="text-white mr-3">{{ auth()->user()->name }}</a>
                     @else
-                        <a href="{{ route('login') }}" class="text-white mr-3">Đăng nhập</a>
-                        <a href="{{ route('register') }}" class="btn btn-primary border-width-2 mr-2">Đăng ký</a>
+                        <a href="{{ route('register') }}" class="text-white mr-3">
+                            <span class="icon-user-plus mr-2" aria-hidden="true"></span>Đăng ký
+                        </a>
+                        <a href="{{ route('login') }}" class="btn btn-primary border-width-2 mr-2 header-login-button">
+                            <span class="icon-sign-in mr-2" aria-hidden="true"></span>Đăng nhập
+                        </a>
                     @endif
-                    <a href="{{ route('employer') }}" class="btn btn-outline-white border-width-2">Nhà tuyển dụng</a>
+                    <a href="{{ route('employer') }}" class="recruiter-entry-button">
+                        <span class="recruiter-entry-caption">Dành cho</span>
+                        <span class="recruiter-entry-title">Nhà Tuyển Dụng</span>
+                        <span class="icon-external-link recruiter-entry-icon" aria-hidden="true"></span>
+                    </a>
                 </div>
                 <a href="#" class="site-menu-toggle js-menu-toggle d-inline-block d-xl-none mt-lg-2 ml-auto" aria-label="Mở danh mục">
                     <span class="icon-menu h3 m-0 p-0 mt-2" aria-hidden="true"></span>

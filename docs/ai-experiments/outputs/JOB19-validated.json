@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Linux",
+            "evidence": "Linux Administrator"
+        },
+        {
+            "text": "Bash",
+            "evidence": "Kiểm tra sao lưu và tự động hóa quản trị bằng Bash"
+        },
+        {
+            "text": "Nginx",
+            "evidence": "Vận hành Linux và Nginx"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Linux Administrator",
+            "evidence": "Linux Administrator Yêu cầu: Linux, Bash, Nginx."
+        }
+    ],
+    "experience_requirements": [
+        {
+            "text": "1–3 năm kinh nghiệm",
+            "evidence": "Yêu cầu 1–3 năm kinh nghiệm."
+        }
+    ],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học."
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Vận hành Linux và Nginx",
+            "evidence": "Vận hành Linux và Nginx."
+        },
+        {
+            "text": "Kiểm tra sao lưu và tự động hóa quản trị bằng Bash",
+            "evidence": "Kiểm tra sao lưu và tự động hóa quản trị bằng Bash"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 3,
+    "structured_requirements": {
+        "position": "Linux Administrator",
+        "specialization": "Linux Administrator",
+        "level": "Junior"
+    }
+}

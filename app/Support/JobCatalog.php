@@ -35,10 +35,14 @@ class JobCatalog
     }
 
     /** Nhận diện tên kỹ năng trong claim đã qua kiểm tra bằng chứng, không so cả câu với tên. */
-    public static function skillsInVerifiedClaims(array $claims): Collection
+    public static function skillsInVerifiedClaims(array $claims, bool $aliases = false): Collection
     {
-        return self::all('skills')->filter(function ($skill) use ($claims) {
-            $name = preg_quote($skill->name, '~');
+        return self::all('skills')->filter(function ($skill) use ($claims, $aliases) {
+            $names = [$skill->name];
+            if ($aliases) {
+                $names = array_merge($names, config('job-skill-aliases', [])[$skill->name] ?? []);
+            }
+            $name = '(?:'.implode('|', array_map(fn ($name) => preg_quote($name, '~'), $names)).')';
             $name = str_replace(' ', '\\s+', $name);
             // Biên Unicode tránh nhận Git từ GitHub, Java từ JavaScript hoặc C từ CSS.
             $pattern = '~(?<![\p{L}\p{N}_+#.])'.$name.'(?![\p{L}\p{N}_+#]|\.[\p{L}\p{N}])~iu';

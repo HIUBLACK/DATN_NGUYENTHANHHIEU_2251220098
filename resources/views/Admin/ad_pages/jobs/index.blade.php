@@ -68,13 +68,22 @@
                                 <div>Hạn bản đã duyệt: {{ $job->publishedVersion?->application_deadline?->format('d/m/Y') ?? 'Chưa có' }}</div>
                             </td>
                             <td>
-                                <span class="badge-table {{ $job->status->value === 'open' ? 'success' : ($job->status->value === 'blocked' ? 'failed' : 'pending') }}">{{ App\Support\JobInput::STATUSES[$job->status->value] }}</span>
+                                @if ($job->deleted_at)
+                                    <span class="badge-table failed">Đã xóa</span>
+                                @else
+                                    <span class="badge-table {{ $job->status->value === 'open' ? 'success' : ($job->status->value === 'blocked' ? 'failed' : 'pending') }}">
+                                        {{ App\Support\JobInput::STATUSES[$job->status->value] }}
+                                    </span>
+                                @endif
                             </td>
                             <td>
                                 @if ($job->latestVersion)
                                     <span class="badge-table {{ $job->latestVersion->review_status->value === 'approved' ? 'success' : 'pending' }}">V{{ $job->latestVersion->version_number }} · {{ App\Support\JobInput::REVIEWS[$job->latestVersion->review_status->value] }}</span>
                                 @endif
-                                <div>Bản công khai: {{ $job->publishedVersion ? 'V'.$job->publishedVersion->version_number : 'Chưa có' }}</div>
+                                <div>
+                                    {{ $job->deleted_at ? 'Bản đã duyệt gần nhất' : 'Bản công khai' }}
+                                    · {{ $job->publishedVersion ? 'V'.$job->publishedVersion->version_number : 'Chưa có' }}
+                                </div>
                             </td>
                             <td>
                                 <div class="admin-actions">

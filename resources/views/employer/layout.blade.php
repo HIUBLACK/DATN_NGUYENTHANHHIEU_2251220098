@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>{{ $title }} — VIEJOB Recruiter</title>
+        <title>{{ $title }} — VIEJOB</title>
         <link rel="icon" href="{{ asset('recruiter/images/favicon.ico') }}">
         <link rel="stylesheet" href="{{ asset('recruiter/libs/bootstrap/css/bootstrap.min.css') }}">
         <link rel="stylesheet" href="{{ asset('recruiter/libs/bootstrap-icons/bootstrap-icons.css') }}">
@@ -13,6 +13,9 @@
         <link rel="stylesheet" href="{{ asset('recruiter/css/theme.css') }}">
         @if ($page === 'job-form')
             <link rel="stylesheet" href="{{ asset('recruiter/css/job-review.css') }}">
+        @endif
+        @if ($page === 'messages')
+            <link rel="stylesheet" href="{{ asset('css/messaging.css') }}">
         @endif
     </head>
     <body data-preview-user="{{ auth()->id() }}" data-recruiter-page="{{ $page }}" data-real-jobs="{{ ($realJobs ?? false) ? '1' : '0' }}" data-real-applications="{{ ($realApplications ?? false) ? '1' : '0' }}" data-real-overview="{{ ($realOverview ?? false) ? '1' : '0' }}">
@@ -70,10 +73,14 @@
         @if ($realApplications ?? false)
             <script src="{{ asset('recruiter/js/application-actions.js') }}"></script>
         @endif
+        @if (in_array($page, ['applications', 'application-detail', 'job-detail'], true))
+            <script src="{{ asset('js/ai-status.js') }}" defer></script>
+        @endif
         @if ($page === 'job-form')
             <script src="{{ asset('recruiter/js/job-review.js') }}"></script>
         @endif
         <script src="{{ asset('js/auth-session.js') }}" data-logout-url="{{ route('logout') }}"></script>
         @include('shared.form-validation')
+        <script src="{{ asset('js/messaging.js') }}" defer></script>
     </body>
 </html>

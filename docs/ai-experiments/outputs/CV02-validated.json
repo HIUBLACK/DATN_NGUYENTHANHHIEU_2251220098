@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Java",
+            "evidence": "Java"
+        },
+        {
+            "text": "Spring Boot",
+            "evidence": "Spring Boot"
+        },
+        {
+            "text": "PostgreSQL",
+            "evidence": "PostgreSQL"
+        },
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Backend Java",
+            "evidence": "Backend Java Two years of professional experience"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Implemented payment services and transaction reconciliation",
+            "evidence": "Implemented payment services and transaction reconciliation"
+        },
+        {
+            "text": "Wrote integration tests",
+            "evidence": "Wrote integration tests"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [],
+    "rejected_claim_count": 0
+}

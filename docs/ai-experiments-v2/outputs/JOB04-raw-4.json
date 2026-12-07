@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T04:43:53.7653731Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack\", \"evidence\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack.\"},\n    {\"text\": \"Thành thạo PHP, Laravel, React, MySQL và Git\", \"evidence\": \"Thành thạo PHP, Laravel, React, MySQL và Git.\"},\n    {\"text\": \"Có khả năng thiết kế API, giao diện responsive, phân quyền và bảo trì ứng dụng\", \"evidence\": \"Có khả năng thiết kế API, giao diện responsive, phân quyền và bảo trì ứng dụng.\"},\n    {\"text\": \"Ưu tiên có kinh nghiệm Docker và TypeScript\", \"evidence\": \"Ưu tiên có kinh nghiệm Docker và TypeScript.\"},\n    {\"text\": \"Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho\", \"evidence\": \"Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho.\"},\n    {\"text\": \"Phát triển REST API, thiết kế cơ sở dữ liệu và xây dựng React components\", \"evidence\": \"Phát triển REST API, thiết kế cơ sở dữ liệu và xây dựng React components.\"},\n    {\"text\": \"Thực hiện kiểm thử tích hợp, xử lý lỗi và triển khai tính năng\", \"evidence\": \"Thực hiện kiểm thử tích hợp, xử lý lỗi và triển khai tính năng.\"}\n], \"professional_roles\": [\n    {\"text\": \"Lập trình viên Fullstack\", \"evidence\": \"Lập trình viên Fullstack\"}\n], \"experience_requirements\": [\n    {\"text\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack\", \"evidence\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack.\"},\n    {\"text\": \"Ưu tiên có kinh nghiệm Docker và TypeScript\", \"evidence\": \"Ưu tiên có kinh nghiệm Docker và TypeScript.\"}\n], \"education_certifications\": [\n    {\"text\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack\", \"evidence\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack.\"},\n    {\"text\": \"Ưu tiên có kinh nghiệm Docker và TypeScript\", \"evidence\": \"Ưu tiên có kinh nghiệm Docker và TypeScript.\"}\n], \"responsibilities\": [\n    {\"text\": \"Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho\", \"evidence\": \"Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho.\"},\n    {\"text\": \"Phát triển REST API, thiết kế cơ sở dữ liệu và xây dựng React components\", \"evidence\": \"Phát triển REST API, thiết kế cơ sở dữ liệu và xây dựng React components.\"},\n    {\"text\": \"Thực hiện kiểm thử tích hợp, xử lý lỗi và triển khai tính năng\", \"evidence\": \"Thực hiện kiểm thử tích hợp, xử lý lỗi và triển khai tính năng.\"}\n], \"other_requirements\": [\n    {\"text\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack\", \"evidence\": \"Có từ 2 năm kinh nghiệm phát triển web Fullstack.\"},\n    {\"text\": \"Ưu tiên có kinh nghiệm Docker và TypeScript\", \"evidence\": \"Ưu tiên có kinh nghiệm Docker và TypeScript.\"}\n]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9291655000,
+    "load_duration": 2151524800,
+    "prompt_eval_count": 585,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 254010000,
+    "eval_count": 725,
+    "eval_duration": 6876426000
+}

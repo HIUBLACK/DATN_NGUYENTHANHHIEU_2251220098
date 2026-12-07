@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:24:06.0619238Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"PHP\", \"evidence\": \"Kỹ nang: PHP\"}, {\"text\": \"Laravel\", \"evidence\": \"Kỹ nang: PHP, Laravel\"}, {\"text\": \"MySQL\", \"evidence\": \"Kỹ nang: PHP, Laravel, MySQL\"}, {\"text\": \"Git\", \"evidence\": \"Kỹ nang: PHP, Laravel, MySQL, Git\"}], \"professional_roles\": [{\"text\": \"Backend Developer\", \"evidence\": \"Backend Laravel Có 2 năm kinh nghiệm chuyên môn\"}], \"work_experience\": [{\"text\": \"Phát triển API đặt hang và xử lý giao dịch bán hàng\", \"evidence\": \"Phat triển API đặt hang và xử lý giao dịch bán hang\"}, {\"text\": \"Tối ưu truy vấn cơ sở dữ liệu\", \"evidence\": \"Tối ưu truy vấn cơ sở dữ liệu\"}], \"education\": [], \"certifications\": [], \"projects\": [{\"text\": \"Phát triển API đặt hang và xử lý giao dịch bán hàng\", \"evidence\": \"Phat triển API đặt hang và xử lý giao dịch bán hang\"}, {\"text\": \"Tối ưu truy vấn cơ sở dữ liệu\", \"evidence\": \"Tối ưu truy vấn cơ sở dữ liệu\"}], \"professional_summary\": []}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8181977900,
+    "load_duration": 5254758800,
+    "prompt_eval_count": 273,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 219711000,
+    "eval_count": 288,
+    "eval_duration": 2688929000
+}

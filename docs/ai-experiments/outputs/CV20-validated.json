@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "MySQL",
+            "evidence": "MySQL"
+        },
+        {
+            "text": "PostgreSQL",
+            "evidence": "PostgreSQL"
+        },
+        {
+            "text": "SQL",
+            "evidence": "SQL"
+        },
+        {
+            "text": "Linux",
+            "evidence": "Linux"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Database Administrator",
+            "evidence": "Database Administrator"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Maintained database backups and replication",
+            "evidence": "Maintained database backups and replication"
+        },
+        {
+            "text": "Diagnosed slow queries and recovery failures",
+            "evidence": "Diagnosed slow queries and recovery failures"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [
+        {
+            "text": "Maintained database backups and replication",
+            "evidence": "Maintained database backups and replication"
+        },
+        {
+            "text": "Diagnosed slow queries and recovery failures",
+            "evidence": "Diagnosed slow queries and recovery failures"
+        }
+    ],
+    "rejected_claim_count": 0
+}

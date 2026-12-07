@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "C++",
+            "evidence": "Develop Unreal gameplay in C++"
+        }
+    ],
+    "preferred_skills": [
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Unreal Game Developer",
+            "evidence": "Unreal Game Developer"
+        }
+    ],
+    "experience_requirements": [
+        {
+            "text": "1–3 years of experience",
+            "evidence": "Require 1–3 years of experience"
+        }
+    ],
+    "education_certifications": [
+        {
+            "text": "Bachelor degree",
+            "evidence": "Bachelor degree required"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Develop Unreal gameplay in C++",
+            "evidence": "Develop Unreal gameplay in C++"
+        },
+        {
+            "text": "Optimize multiplayer combat and rendering",
+            "evidence": "Optimize multiplayer combat and rendering"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 1,
+    "structured_requirements": {
+        "position": "Unreal Game Developer",
+        "specialization": "Unreal Game Developer",
+        "level": "Junior"
+    }
+}

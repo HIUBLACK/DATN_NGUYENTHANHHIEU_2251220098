@@ -1,0 +1,4 @@
+Automation QA
+Two years of professional experience.
+Skills: Automation Testing, Selenium, Java, CI/CD.
+Automated browser regression tests. Investigated flaky tests and published CI test reports.

@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "AWS",
+            "evidence": "Cloud Engineer Required skills: AWS"
+        },
+        {
+            "text": "Terraform",
+            "evidence": "Cloud Engineer Required skills: AWS, Terraform"
+        },
+        {
+            "text": "Linux",
+            "evidence": "Cloud Engineer Required skills: AWS, Terraform, Linux"
+        },
+        {
+            "text": "Docker",
+            "evidence": "Cloud Engineer Required skills: AWS, Terraform, Linux, Docker"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Cloud Engineer",
+            "evidence": "Cloud Engineer Required skills: AWS, Terraform, Linux, Docker"
+        }
+    ],
+    "experience_requirements": [],
+    "education_certifications": [],
+    "responsibilities": [
+        {
+            "text": "Design AWS infrastructure with Terraform",
+            "evidence": "Design AWS infrastructure with Terraform"
+        },
+        {
+            "text": "Manage network security and cloud cost",
+            "evidence": "Manage network security and cloud cost"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 1,
+    "structured_requirements": {
+        "position": "Cloud Engineer",
+        "specialization": "Cloud Engineer",
+        "level": "Junior"
+    }
+}

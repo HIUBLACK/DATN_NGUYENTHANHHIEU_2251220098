@@ -1,0 +1,43 @@
+Tiêu đề: Fullstack Laravel React Developer
+
+Vị trí đề xuất: Fullstack Laravel React Developer
+
+Cấp bậc: Middle
+
+Kinh nghiệm: 2–4 năm
+
+Mức lương tham khảo: 20–30 triệu
+
+Mô tả công việc: Xây dựng chức năng từ giao diện đến máy chủ cho hệ thống quản lý kho. Phát triển REST API, thiết kế cơ sở dữ liệu và xây dựng React components. Thực hiện kiểm thử tích hợp, xử lý lỗi và triển khai tính năng.
+
+Yêu cầu ứng viên: Có từ 2 năm kinh nghiệm phát triển web Fullstack. Thành thạo PHP, Laravel, React, MySQL và Git. Có khả năng thiết kế API, giao diện responsive, phân quyền và bảo trì ứng dụng. Ưu tiên có kinh nghiệm Docker và TypeScript.
+
+Quyền lợi: Làm việc toàn thời gian tại Đà Nẵng. Tham gia đào tạo nội bộ, được cấp thiết bị làm việc và hưởng chế độ nghỉ phép, bảo hiểm theo quy định.
+
+Mã kiểm thử: JOB04
+
+Số lượng: 1
+
+Hình thức làm việc: Tại văn phòng (Onsite)
+
+Địa điểm: Đà Nẵng (chọn phường hợp lệ trên form)
+
+Hạn nộp: Chọn cùng một ngày trong tương lai, ví dụ 31/01/2027 nếu còn hợp lệ.
+
+Chuyên môn đề xuất: Fullstack
+
+Lĩnh vực đề xuất: Phần mềm / Công nghệ thông tin (chọn mục phù hợp trong danh mục)
+
+Loại việc làm: Toàn thời gian
+
+Lương tối thiểu VND/tháng: 20000000
+
+Lương tối đa VND/tháng: 30000000
+
+Kinh nghiệm tối thiểu (năm): 2
+
+Kinh nghiệm tối đa (năm): 4
+
+Tên kỹ năng cần đối chiếu (không nhập form): PHP, Laravel, React, MySQL, Git; Docker, TypeScript
+
+Ghi chú kiểm thử: Chỉ lấy tên/alias trong mục yêu cầu; cả kỹ năng ghi là ưu tiên có thể được tính. Danh sách gợi ý chưa xác nhận với JobCatalog.

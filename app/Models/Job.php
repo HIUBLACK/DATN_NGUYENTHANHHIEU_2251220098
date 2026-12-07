@@ -28,9 +28,16 @@ class Job extends Model
             'published_version_id' => 'integer',
             'published_at' => 'datetime',
             'expires_at' => 'datetime',
+            'deleted_at' => 'datetime',
             'created_at' => 'datetime',
             'updated_at' => 'datetime',
         ];
+    }
+
+    /** Chỉ áp dụng ở truy vấn cần tin chưa xóa. Quan hệ lịch sử vẫn truy cập được. */
+    public function scopeNotDeleted(Builder $query): Builder
+    {
+        return $query->whereNull('jobs.deleted_at');
     }
 
     public function company(): BelongsTo
@@ -57,6 +64,18 @@ class Job extends Model
     {
         return $this->publishedVersion()->getQuery()
             ->where('job_versions.job_id', $this->getKey());
+    }
+
+    /** Hạn theo bản công khai, tính đến hết ngày tại Việt Nam. Bản nháp vẫn có thể sửa hạn. */
+    public function hasExpired(): bool
+    {
+        if ($this->expires_at !== null && $this->expires_at->lte(now())) {
+            return true;
+        }
+
+        $deadline = $this->publishedVersion?->application_deadline;
+
+        return $deadline !== null && $deadline->toDateString() < now('Asia/Ho_Chi_Minh')->toDateString();
     }
 
     public function applications(): HasMany

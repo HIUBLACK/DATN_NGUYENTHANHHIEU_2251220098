@@ -177,7 +177,6 @@ class CompanyService
             $company->public_id = $publicId;
             $company->recruiter_id = $user->id;
             $company->status = CompanyStatus::Active;
-            $company->slug = Str::limit(Str::slug($data['name']) ?: 'doanh-nghiep', 110, '').'-'.$publicId;
             $company->office_images = [];
         }
 

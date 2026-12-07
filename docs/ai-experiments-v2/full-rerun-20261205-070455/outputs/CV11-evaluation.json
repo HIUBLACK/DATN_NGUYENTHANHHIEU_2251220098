@@ -1,0 +1,28 @@
+[
+    {
+        "id": 4,
+        "application_id": 4,
+        "job_id": 1,
+        "job_version_id": 1,
+        "resume_snapshot_hash": "0b8dc157a1761e6c5369a1fbd4e92f1e7fd69a722625dc0875e2e21ab2b2c684",
+        "model_version": "application-v1:43c35bb8b2eff3c069ad9f00dbfdb03fc753de310383543746fdff011800d457",
+        "formula_version": "v2-required",
+        "score": "47.76",
+        "semantic_score": "57.38",
+        "skill_score": "33.33",
+        "matched_skills": "[{\"skill_id\":2,\"name\":\"Git\"},{\"skill_id\":105,\"name\":\"Docker\"}]",
+        "missing_skills": "[{\"skill_id\":100,\"name\":\"PHP\"},{\"skill_id\":101,\"name\":\"Laravel\"},{\"skill_id\":102,\"name\":\"MySQL\"},{\"skill_id\":104,\"name\":\"Redis\"}]",
+        "explanation": "Tìm thấy 2\/6 kỹ năng yêu cầu trong kết quả CV.\nKỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.\n60% điểm ngữ nghĩa + 40% điểm kỹ năng.\nCV snapshot revision 1; JobVersion 1; embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+        "evaluation_status": "completed",
+        "evaluated_at": "2026-12-05 07:10:14.000000",
+        "error_code": null,
+        "error_message": null,
+        "processing_token": "a39a9121-a881-4d5e-ab2a-ede96b902dd6",
+        "attempt_count": 1,
+        "started_at": "2026-12-05 07:10:12.279463",
+        "lease_expires_at": null,
+        "next_retry_at": null,
+        "created_at": "2026-12-05 07:10:12.263312",
+        "updated_at": "2026-12-05 07:10:14.043789"
+    }
+]

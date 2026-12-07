@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:07:20.6171172Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"PHP\", \"evidence\": \"PHP\"}, {\"text\": \"Laravel\", \"evidence\": \"Laravel\"}, {\"text\": \"Git\", \"evidence\": \"Git\"}, {\"text\": \"MongoDB\", \"evidence\": \"MongoDB\"}, {\"text\": \"RESTful API\", \"evidence\": \"RESTful API\"}, {\"text\": \"PHP and Laravel\", \"evidence\": \"PHP and Laravel\"}, {\"text\": \"Git\", \"evidence\": \"Git\"}, {\"text\": \"API creation and cancellation\", \"evidence\": \"API creation and cancellation\"}], \"professional_roles\": [{\"text\": \"Backend Developer\", \"evidence\": \"Backend Developer\"}, {\"text\": \"API developer\", \"evidence\": \"API developer\"}, {\"text\": \"Database developer\", \"evidence\": \"database developer\"}, {\"text\": \"Team collaboration\", \"evidence\": \"team collaboration\"}], \"work_experience\": [{\"text\": \"Develop RESTful API using PHP and Laravel\", \"evidence\": \"Develop RESTful API using PHP and Laravel\"}, {\"text\": \"Implement data validation and access control\", \"evidence\": \"implement data validation and access control\"}, {\"text\": \"Use MongoDB to store appointment information\", \"evidence\": \"Use MongoDB to store appointment information\"}, {\"text\": \"Implement search and status update functionality\", \"evidence\": \"implement search and status update functionality\"}, {\"text\": \"Manage code using Git and collaborate with the UI team\", \"evidence\": \"manage code using Git and collaborate with the UI team\"}], \"education\": [{\"text\": \"Cử nhân Kỹ thuật phần mềm\", \"evidence\": \"Cử nhân Kỹ thuật phần mềm\"}, {\"text\": \"2019–2023\", \"evidence\": \"2019–2023\"}], \"certifications\": [{\"text\": \"Git\", \"evidence\": \"Git\"}, {\"text\": \"PHP\", \"evidence\": \"PHP\"}], \"projects\": [{\"text\": \"Develop API for appointment creation, cancellation, and confirmation\", \"evidence\": \"Develop API for appointment creation, cancellation, and confirmation\"}], \"professional_summary\": [{\"text\": \"Junior Backend Developer with experience in API development and database management\", \"evidence\": \"Junior Backend Developer with experience in API development and database management\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7964703800,
+    "load_duration": 2983287000,
+    "prompt_eval_count": 469,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 212257000,
+    "eval_count": 512,
+    "eval_duration": 4757927000
+}

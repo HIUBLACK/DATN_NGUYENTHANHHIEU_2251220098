@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:27:36.3778779Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"technical_skills\": [\n    {\n      \"text\": \"Figma\",\n      \"evidence\": \"Skills: Figma, UX Research\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"UX Researcher\",\n      \"evidence\": \"UX Researcher Two years of professional experience\"\n    }\n  ],\n  \"work_experience\": [\n    {\n      \"text\": \"Interviewed product users and tested onboarding prototypes\",\n      \"evidence\": \"Interviewed product users and tested onboarding prototypes\"\n    },\n    {\n      \"text\": \"Summarized usability findings\",\n      \"evidence\": \"Summarized usability findings\"\n    }\n  ],\n  \"education\": [],\n  \"certifications\": [],\n  \"projects\": [],\n  \"professional_summary\": []\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3879664900,
+    "load_duration": 2100659400,
+    "prompt_eval_count": 255,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 172046000,
+    "eval_count": 165,
+    "eval_duration": 1596519000
+}

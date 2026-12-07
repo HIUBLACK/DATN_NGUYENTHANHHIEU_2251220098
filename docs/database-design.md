@@ -255,7 +255,7 @@ FK candidate_id→users.id; composite FK(resume_id,candidate_id)→resumes(id,ca
 
 ### 4.21 recommendation_items — mới
 
-`id ID`, `recommendation_run_id`, `job_id`, `job_version_id`, `score DECIMAL(5,2)`, `semantic_score DECIMAL(5,2)`, `skill_score DECIMAL(5,2)`, `matched_skills JSON`, `missing_skills JSON`, `explanation TEXT`, TS.
+`id ID`, `recommendation_run_id`, `job_id`, `job_version_id`, `score DECIMAL(5,2)`, `semantic_score DECIMAL(5,2)`, `skill_score DECIMAL(5,2)?`, `matched_skills JSON`, `missing_skills JSON`, `explanation TEXT`, TS.
 
 FK run→recommendation_runs.id; composite FK(job_id,job_version_id)→job_versions(job_id,id); UNIQUE(recommendation_run_id,job_id); INDEX(recommendation_run_id,score,id). CHECK điểm 0..100. JSON arrays {skill_id,name} giữ tên tại thời điểm tính, không thay FK danh mục. Một version/tin/run; nếu version public đã đổi thì item không hợp lệ cho danh sách gợi ý hiện tại, cần run mới.
 
@@ -724,3 +724,20 @@ Không mặc nhiên giữ dữ liệu cá nhân vô hạn. Trong MVP chưa có t
 Nguồn kỹ thuật kiểm tra giới hạn, không thay kết quả khảo sát repository. Kết quả migration và kiểm thử thực tế được ghi trong [báo cáo triển khai](database-implementation.md).
 
 
+## Dọn cột không sử dụng ngày 30/11/2026
+
+Migration `2026_11_30_100000_remove_unused_business_columns` bỏ `resume_skills.confidence_score`, `companies.slug` và `recommendation_runs.error_message`. Giữ 29 bảng, bao gồm 2 bảng nhắn tin bổ sung ngày 29/11/2026. Chi tiết kiểm thử nằm trong [báo cáo database](database-implementation.md).
+
+
+## Cập nhật 05/12/2026 — Kỹ năng do AI chốt và điểm ngữ nghĩa thuần
+
+Mục này thay thế quy tắc mới cho dữ liệu phát sinh sau triển khai; công thức v1 ở trên chỉ mô tả lịch sử.
+
+- Form tạo/chỉnh sửa tin không nhận kỹ năng thủ công. AI chỉ đồng bộ kỹ năng bắt buộc có bằng chứng và khớp tên/alias JobCatalog vào `job_version_skills` của đúng phiên bản; không thêm danh mục tự động.
+- `job_versions.ai_analysis_result.skill_resolution`: version `required-1`, state `required|none|insufficient`; lưu thêm mã kỹ năng bị loại, bị bỏ sót, mâu thuẫn và claim ngoài danh mục.
+- Có kỹ năng: `v2-required`, tổng = round(0.6 × semantic + 0.4 × skill, 2).
+- Rỗng đã xác minh: `v2-semantic-only`, tổng = round(semantic, 2), `skill_score=NULL`, hai mảng matched/missing rỗng. Thiếu bằng chứng hoặc lỗi AI không được dùng nhánh này.
+- Recommendation lưu phiên bản họ công thức `v2-required` tại `recommendation_runs` (một run có thể gồm hai phương pháp). Item lưu NULL và giải thích để phân biệt ngữ nghĩa thuần; không thêm cột/bảng.
+- Migration `2026_12_05_100000_allow_semantic_only_matching`: cho phép NULL ở `recommendation_items.skill_score`, thêm CHECK tổng bằng semantic và hai mảng rỗng khi NULL. CHECK không tham chiếu bảng cha; Service kiểm soát phiên bản run và nguồn dữ liệu.
+- CHECK `ai_check_2`: Evaluation completed vẫn phải đủ các trường kết quả; chỉ `v2-semantic-only` được có skill_score NULL, tổng bằng semantic và hai mảng rỗng. Các công thức còn lại phải có điểm kỹ năng.
+- Giữ lịch sử v1 và pivot cũ, không backfill. Không tự suy luận `none` từ dữ liệu lịch sử rỗng. Rollback bị chặn khi đã có điểm ngữ nghĩa thuần.

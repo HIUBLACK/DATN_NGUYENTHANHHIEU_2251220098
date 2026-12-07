@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "Unreal Engine",
+            "evidence": "Unreal Engine"
+        },
+        {
+            "text": "C++",
+            "evidence": "C++"
+        },
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Unreal Game Developer",
+            "evidence": "Unreal Game Developer"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Implemented multiplayer combat and animation systems",
+            "evidence": "Implemented multiplayer combat and animation systems"
+        },
+        {
+            "text": "Profiled rendering performance",
+            "evidence": "Profiled rendering performance"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [
+        {
+            "text": "Unreal Game Developer",
+            "evidence": "Unreal Game Developer"
+        }
+    ],
+    "rejected_claim_count": 2
+}

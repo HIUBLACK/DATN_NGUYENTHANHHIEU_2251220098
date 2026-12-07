@@ -6,7 +6,6 @@ use App\Models\Company;
 use App\Models\Job;
 use App\Models\JobVersion;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Str;
 
 trait JobFixtures
 {
@@ -14,7 +13,7 @@ trait JobFixtures
     {
         $company = new Company;
         $company->forceFill([
-            'recruiter_id' => $owner, 'slug' => (string) Str::uuid(), 'name' => 'Job Test Company',
+            'recruiter_id' => $owner, 'name' => 'Job Test Company',
             'email' => 'private@test.invalid', 'phone' => '0912345678', 'address' => 'Test address',
             'office_images' => [], 'status' => 'active',
         ])->save();
@@ -35,6 +34,17 @@ trait JobFixtures
             'industry_id' => 1, 'job_category_id' => 2,
             'job_level_id' => 3, 'job_specialization_id' => 2, 'skills' => [100],
         ];
+    }
+
+    /** Dựng pivot lịch sử độc lập với form mới để kiểm tra tương thích dữ liệu đã lưu. */
+    protected function legacySkillsFixture(JobVersion $version, array $ids = [100]): void
+    {
+        foreach ($ids as $id) {
+            (new \App\Models\JobVersionSkill)->forceFill([
+                'job_version_id' => $version->id, 'skill_id' => $id, 'is_required' => true,
+            ])->save();
+        }
+        $version->unsetRelation('skillRequirements');
     }
 
     protected function publishFixture(Job $job): JobVersion

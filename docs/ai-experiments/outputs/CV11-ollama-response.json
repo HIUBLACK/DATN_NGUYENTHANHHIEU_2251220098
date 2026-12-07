@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:26:08.9808746Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"technical_skills\": [\n    {\n      \"text\": \"Manual Testing\",\n      \"evidence\": \"Manual QA\"\n    },\n    {\n      \"text\": \"Testing\",\n      \"evidence\": \"Manual QA\"\n    },\n    {\n      \"text\": \"Jira\",\n      \"evidence\": \"Jira\"\n    },\n    {\n      \"text\": \"Postman\",\n      \"evidence\": \"Postman\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Manual QA\",\n      \"evidence\": \"Manual QA Có 2 năm kinh nghiệm chuyên môn\"\n    }\n  ],\n  \"work_experience\": [\n    {\n      \"text\": \"Kiểm thử quy trình thanh toán\",\n      \"evidence\": \"Kịch bản kiểm thử quy trình thanh toán\"\n    },\n    {\n      \"text\": \"Báo cáo và xác nhận lỗi phần mềm\",\n      \"evidence\": \"Báo cáo và xác nhận lỗi phần mềm\"\n    }\n  ],\n  \"education\": [],\n  \"certifications\": [],\n  \"projects\": [\n    {\n      \"text\": \"Kịch bản kiểm thử quy trình thanh toán\",\n      \"evidence\": \"Kịch bản kiểm thử quy trình thanh toán\"\n    },\n    {\n      \"text\": \"Báo cáo và xác nhận lỗi phần mềm\",\n      \"evidence\": \"Báo cáo và xác nhận lỗi phần mềm\"\n    }\n  ],\n  \"professional_summary\": [\n    {\n      \"text\": \"Kiểm thử quy trình thanh toán\",\n      \"evidence\": \"Kịch bản kiểm thử quy trình thanh toán\"\n    },\n    {\n      \"text\": \"Báo cáo và xác nhận lỗi phần mềm\",\n      \"evidence\": \"Báo cáo và xác nhận lỗi phần mềm\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6203581800,
+    "load_duration": 2535131500,
+    "prompt_eval_count": 270,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 169301000,
+    "eval_count": 378,
+    "eval_duration": 3489590000
+}

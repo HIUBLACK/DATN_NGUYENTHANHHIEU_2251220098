@@ -4,8 +4,9 @@ namespace App\Services;
 
 use App\Enums\JobReviewStatus;
 use App\Jobs\AIAnalyzeJobJob;
+use App\Models\Job;
 use App\Models\JobVersion;
-use App\Support\JobCatalog;
+use App\Models\JobVersionSkill;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Database\QueryException;
 use Illuminate\Http\Client\ConnectionException;
@@ -35,6 +36,11 @@ class AIJobAnalysisService
     public function enqueue(int $versionId): void
     {
         DB::transaction(function () use ($versionId) {
+            $reference = JobVersion::findOrFail($versionId);
+            $job = Job::lockForUpdate()->findOrFail($reference->job_id);
+            if ($job->deleted_at !== null) {
+                return;
+            }
             $version = JobVersion::lockForUpdate()->findOrFail($versionId);
             if ($version->review_status !== JobReviewStatus::Approved
                 || ! in_array($version->ai_analysis_status, [null, 'failed'], true)) {
@@ -60,10 +66,32 @@ class AIJobAnalysisService
         });
     }
 
+    /** Gọi khi đã khóa Job. Vô hiệu token để worker cũ dừng trước khi ghi kết quả hoặc thử lại. */
+    public function cancelForDeletedJob(Job $job): void
+    {
+        DB::table('job_versions')->where('job_id', $job->id)
+            ->whereIn('ai_analysis_status', ['pending', 'processing'])
+            ->update([
+                'ai_analysis_status' => 'failed',
+                'ai_error_code' => 'job_deleted',
+                'ai_processing_token' => null,
+                'ai_lease_expires_at' => null,
+                'ai_next_retry_at' => null,
+            ]);
+    }
+
     /** Nhận quyền xử lý trong transaction ngắn; gọi Ollama ngoài khóa database. */
     public function process(int $versionId, string $token): string
     {
         $version = DB::transaction(function () use ($versionId, $token) {
+            $reference = JobVersion::find($versionId);
+            if (! $reference) {
+                return 'missing';
+            }
+            $job = Job::lockForUpdate()->findOrFail($reference->job_id);
+            if ($job->deleted_at !== null) {
+                return 'ineligible';
+            }
             $version = JobVersion::lockForUpdate()->find($versionId);
             if ($version && $version->ai_processing_token === $token && $version->ai_analysis_status === 'failed') {
                 throw new RuntimeException('Job AI analysis is terminal.');
@@ -126,19 +154,28 @@ class AIJobAnalysisService
                 $result['extraction_outcome'] = 'verified_claims';
             }
             $stage = 'storage';
-            $result = $this->normalizeSkills($result, $structured);
+            $result = app(AIJobSkillService::class)->resolve($result, (string) $version->requirements);
             $result['structured_requirements'] = $structured;
             $saved = DB::transaction(function () use ($versionId, $token, $result) {
                 $current = JobVersion::lockForUpdate()->findOrFail($versionId);
                 if (! $this->eligible($current, $token) || $current->ai_analysis_status !== 'processing') {
                     return false;
                 }
-                // Chỉ ghi metadata của versionId này; không đổi pointer hoặc updated_at nghiệp vụ.
+                // Chỉ token hiện hành được đồng bộ pivot; không sửa nội dung hoặc published pointer.
+                $current->skillRequirements()->delete();
+                foreach ($result['required_skills'] as $claim) {
+                    $pivot = new JobVersionSkill;
+                    $pivot->forceFill([
+                        'job_version_id' => $current->id,
+                        'skill_id' => $claim['skill_id'], 'is_required' => true,
+                    ])->save();
+                }
+                // Ghi kết quả và pivot cùng transaction để không đọc dữ liệu nửa chừng.
                 $this->write($versionId, [
                     'ai_analysis_result' => json_encode($result, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE),
                     'ai_analysis_status' => 'completed',
                     'ai_analyzed_at' => now(),
-                    'ai_model_version' => mb_substr(config('ai.model').'/job-schema-1', 0, 100),
+                    'ai_model_version' => mb_substr(config('ai.model').'/job-schema-1/requirements-2', 0, 100),
                     'ai_error_code' => null,
                     'ai_lease_expires_at' => null,
                     'ai_next_retry_at' => null,
@@ -195,8 +232,6 @@ class AIJobAnalysisService
     /** Giữ nguyên dữ liệu danh mục thật, không để AI sửa yêu cầu Recruiter đã nhập. */
     private function structuredRequirements(JobVersion $version): array
     {
-        $version->load(['skillRequirements']);
-
         return [
             'job_version_id' => $version->id,
             'job_position_id' => $version->job_position_id,
@@ -209,11 +244,6 @@ class AIJobAnalysisService
             'location' => $version->location,
             'work_mode' => $version->work_mode,
             'employment_type' => $version->employment_type,
-            'skills' => $version->skills->map(fn ($skill) => [
-                'skill_id' => $skill->id,
-                'name' => $skill->name,
-                'is_required' => (bool) $skill->pivot->is_required,
-            ])->all(),
         ];
     }
 
@@ -222,40 +252,13 @@ class AIJobAnalysisService
     {
         $parts = [json_encode($structured, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR)];
         foreach (['title', 'position', 'requirements', 'description', 'experience_summary',
-            'experience_min', 'experience_max', 'benefits'] as $field) {
+            'experience_min', 'experience_max'] as $field) {
             if ($version->$field !== null && $version->$field !== '') {
                 $parts[] = $field.': '.$version->$field;
             }
         }
 
         return implode("\n", $parts);
-    }
-
-    /** Chỉ đối chiếu tên kỹ năng hiện có; yêu cầu có cấu trúc luôn được ưu tiên. */
-    private function normalizeSkills(array $result, array $structured): array
-    {
-        $names = collect(array_merge($result['required_skills'], $result['preferred_skills']))
-            ->map(fn ($item) => mb_strtolower(trim($item['text'])))->unique()->all();
-        $catalog = JobCatalog::matchingSkills($names)->keyBy(fn ($skill) => mb_strtolower(trim($skill->name)));
-        $declared = collect($structured['skills'])->keyBy('skill_id');
-        $normalized = ['required_skills' => [], 'preferred_skills' => []];
-        foreach (array_keys($normalized) as $section) {
-            foreach ($result[$section] as $item) {
-                $skill = $catalog->get(mb_strtolower(trim($item['text'])));
-                $item['skill_id'] = $skill?->id;
-                $target = $section;
-                if ($skill && $declared->has($skill->id)) {
-                    $target = $declared[$skill->id]['is_required'] ? 'required_skills' : 'preferred_skills';
-                }
-                $key = $skill ? 'id:'.$skill->id : 'text:'.mb_strtolower($item['text']);
-                $normalized[$target][$key] = $item;
-            }
-        }
-        foreach ($normalized as $section => $items) {
-            $result[$section] = array_values($items);
-        }
-
-        return $result;
     }
 
     /** Chỉ token hiện hành được ghi; V1 hoàn tất trễ vẫn lưu riêng, không chạm V2. */

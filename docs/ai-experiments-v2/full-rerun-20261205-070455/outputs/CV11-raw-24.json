@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:08:46.0545711Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"Linux\", \"evidence\": \"Linux\"}, {\"text\": \"Docker\", \"evidence\": \"Docker\"}, {\"text\": \"Kubernetes\", \"evidence\": \"Kubernetes\"}, {\"text\": \"Git\", \"evidence\": \"Git\"}, {\"text\": \"Jenkins\", \"evidence\": \"Jenkins\"}, {\"text\": \"Prometheus\", \"evidence\": \"Prometheus\"}], \"professional_roles\": [{\"text\": \"DevOps Engineer\", \"evidence\": \"DevOps Engineer\"}, {\"text\": \"System Administrator\", \"evidence\": \"Managed Linux environments and packaged web services using Docker\"}], \"work_experience\": [{\"text\": \"DevOps Engineer\", \"evidence\": \"DevOps Engineer\"}, {\"text\": \"System Administrator\", \"evidence\": \"Managed Linux environments and packaged web services using Docker\"}, {\"text\": \"CI\/CD Pipeline Maintainer\", \"evidence\": \"Maintained CI\/CD pipelines using Git and Jenkins\"}, {\"text\": \"Monitoring Configuration\", \"evidence\": \"Configured monitoring with Prometheus\"}, {\"text\": \"Incident Investigation\", \"evidence\": \"Investigated incidents and maintained deployment configuration\"}, {\"text\": \"Containerized Web Services\", \"evidence\": \"Packaged web services using Docker\"}, {\"text\": \"Kubernetes Deployment\", \"evidence\": \"Deployed applications to Kubernetes\"}, {\"text\": \"Synthetic CV Testing\", \"evidence\": \"Synthetic CV — testing only\"}], \"education\": [{\"text\": \"Bachelor of Computer Science\", \"evidence\": \"Bachelor of Computer Science, 2018-2022\"}], \"certifications\": [{\"text\": \"Certified Kubernetes Administrator\", \"evidence\": \"Certified Kubernetes Administrator (synthetic), 2025\"}], \"projects\": [{\"text\": \"Delivery platform\", \"evidence\": \"Delivery platform: automated build and deployment, monitored service health and improved rollback procedures\"}, {\"text\": \"Monitoring system\", \"evidence\": \"Configured monitoring with Prometheus\"}, {\"text\": \"CI\/CD pipeline\", \"evidence\": \"Maintained CI\/CD pipelines using Git and Jenkins\"}, {\"text\": \"Containerized web services\", \"evidence\": \"Packaged web services using Docker\"}], \"professional_summary\": [{\"text\": \"DevOps engineer with three years of experience operating containerized web services and automated delivery pipelines\", \"evidence\": \"DevOps engineer with three years of experience operating containerized web services and automated delivery pipelines\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8604845200,
+    "load_duration": 3446521300,
+    "prompt_eval_count": 430,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 210117000,
+    "eval_count": 521,
+    "eval_duration": 4936399000
+}

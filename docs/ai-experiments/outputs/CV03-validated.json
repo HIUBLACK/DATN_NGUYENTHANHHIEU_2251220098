@@ -1,0 +1,34 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "React",
+            "evidence": "Frontend React"
+        },
+        {
+            "text": "TypeScript",
+            "evidence": "Kỹ năng: React, TypeScript, CSS, HTML"
+        },
+        {
+            "text": "CSS",
+            "evidence": "Kỹ năng: React, TypeScript, CSS, HTML"
+        },
+        {
+            "text": "HTML",
+            "evidence": "Kỹ năng: React, TypeScript, CSS, HTML"
+        }
+    ],
+    "professional_roles": [],
+    "work_experience": [
+        {
+            "text": "Xây dựng giao diện quản lý khách hàng",
+            "evidence": "Xây dựng giao diện quản lý khách hàng. Kiểm tra hién thị trên điện thoại."
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [],
+    "rejected_claim_count": 2
+}

@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T04:47:19.670237Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"technical_skills\": [{\"text\": \"Python\", \"evidence\": \"Python\"}, {\"text\": \"SQL\", \"evidence\": \"SQL\"}, {\"text\": \"Excel\", \"evidence\": \"Excel\"}, {\"text\": \"Power BI\", \"evidence\": \"Power BI\"}], \"professional_roles\": [{\"text\": \"Data Analyst\", \"evidence\": \"Data Analyst\"}, {\"text\": \"Business Analyst\", \"evidence\": \"Báo cáo bán hàng\"}], \"work_experience\": [{\"text\": \"Làm sạch dữ liệu giao dịch bằng Python và SQL\", \"evidence\": \"Làm sạch dữ liệu giao dịch bằng Python và SQL\"}, {\"text\": \"Xây dựng dashboard doanh thu, tỷ lệ chuyển đổi và KPI bán hàng\", \"evidence\": \"Xây dựng dashboard doanh thu, tỷ lệ chuyển đổi và KPI bán hàng\"}, {\"text\": \"Phân tích xu hướng mua hàng, phân nhóm khách hàng và trình bày đề xuất cho bộ phận kinh doanh\", \"evidence\": \"Phân tích xu hướng mua hàng, phân nhóm khách hàng và trình bày đề xuất cho bộ phận kinh doanh\"}, {\"text\": \"Phân tích biến động doanh thu theo nhóm sản phẩm và thời gian\", \"evidence\": \"Phân tích biến động doanh thu theo nhóm sản phẩm và thời gian\"}], \"education\": [{\"text\": \"Cử nhân Hệ thống thông tin\", \"evidence\": \"Cử nhân Hệ thống thông tin, 2019–2023\"}], \"certifications\": [{\"text\": \"Microsoft Certified: Power BI Data Analyst Associate\", \"evidence\": \"Microsoft Certified: Power BI Data Analyst Associate (giả lập), 2025\"}], \"projects\": [{\"text\": \"Báo cáo bán hàng\", \"evidence\": \"Báo cáo bán hàng: phân tích biến động doanh thu theo nhóm sản phẩm và thời gian\"}], \"professional_summary\": [{\"text\": \"Data Analyst\", \"evidence\": \"Data Analyst\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8142929300,
+    "load_duration": 3451782100,
+    "prompt_eval_count": 498,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 338770000,
+    "eval_count": 437,
+    "eval_duration": 4333080000
+}

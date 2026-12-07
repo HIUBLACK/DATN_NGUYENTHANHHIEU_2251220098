@@ -1,0 +1,49 @@
+{
+    "status": "completed",
+    "score": 23.67,
+    "semantic_score": 39.45055540963382,
+    "skill_score": 0,
+    "matched_skills": [],
+    "missing_skills": [
+        {
+            "skill_id": 105,
+            "name": "Docker"
+        },
+        {
+            "skill_id": 114,
+            "name": "SQL"
+        },
+        {
+            "skill_id": 118,
+            "name": "Python"
+        },
+        {
+            "skill_id": 182,
+            "name": "Apache Spark"
+        },
+        {
+            "skill_id": 183,
+            "name": "Apache Airflow"
+        }
+    ],
+    "reasons": [
+        "Tìm thấy 0\/5 kỹ năng yêu cầu trong kết quả CV.",
+        "Kỹ năng chưa tìm thấy nghĩa là chưa có bằng chứng trong CV, không khẳng định ứng viên không có.",
+        "Điểm phù hợp không phải xác suất trúng tuyển.",
+        "60% điểm ngữ nghĩa + 40% điểm kỹ năng."
+    ],
+    "missing_data": [],
+    "candidate_id": 1,
+    "resume_id": 7,
+    "resume_revision_id": 7,
+    "resume_revision": 1,
+    "job_id": 8,
+    "job_version_id": 8,
+    "model_version": "embeddinggemma:300m@85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1\/career-4",
+    "formula_version": "v2-required",
+    "analysis_versions": {
+        "resume": "ollama\/qwen3:1.7b\/schema-1\/coverage-1",
+        "job": "qwen3:1.7b\/job-schema-1\/requirements-2"
+    },
+    "input_fingerprint": "ce74280cfb9ac6c6be6f7839385538e868f7045b060adcf8bcbdb7fd17b798dc"
+}

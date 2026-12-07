@@ -15,6 +15,10 @@ class RecruiterApplicationRequest extends FormRequest
 
     public function rules(): array
     {
+        if ($this->routeIs('recruiter.application-archive', 'recruiter.application-restore')) {
+            return ['updated_at' => ['required', 'date_format:Y-m-d H:i:s.u']];
+        }
+
         if ($this->routeIs('recruiter.application-note')) {
             return [
                 'content' => ['required', 'string', 'max:2000', 'regex:/[^\s\p{Z}]/u'],

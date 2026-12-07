@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:05:33.0157152Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"required_skills\": [\n    {\n      \"text\": \"PHP\",\n      \"evidence\": \"Sử dụng PHP và Laravel.\"\n    },\n    {\n      \"text\": \"HTML\",\n      \"evidence\": \"Sử dụng HTML, CSS, JavaScript và React.\"\n    },\n    {\n      \"text\": \"CSS\",\n      \"evidence\": \"Sử dụng HTML, CSS, JavaScript và React.\"\n    },\n    {\n      \"text\": \"JavaScript\",\n      \"evidence\": \"Sử dụng HTML, CSS, JavaScript và React.\"\n    },\n    {\n      \"text\": \"React\",\n      \"evidence\": \"Sử dụng HTML, CSS, JavaScript và React.\"\n    },\n    {\n      \"text\": \"Component\",\n      \"evidence\": \"Hiểu component, hooks, quản lý trạng thái và xử lý lỗi khi gọi API.\"\n    },\n    {\n      \"text\": \"Hooks\",\n      \"evidence\": \"Hiểu component, hooks, quản lý trạng thái và xử lý lỗi khi gọi API.\"\n    },\n    {\n      \"text\": \"State management\",\n      \"evidence\": \"Hiểu component, hooks, quản lý trạng thái và xử lý lỗi khi gọi API.\"\n    },\n    {\n      \"text\": \"Error handling\",\n      \"evidence\": \"Hiểu component, hooks, quản lý trạng thái và xử lý lỗi khi gọi API.\"\n    },\n    {\n      \"text\": \"TypeScript\",\n      \"evidence\": \"Ưu tiên biết TypeScript.\"\n    },\n    {\n      \"text\": \"REST API\",\n      \"evidence\": \"Tích hợp REST API.\"\n    },\n    {\n      \"text\": \"Form handling\",\n      \"evidence\": \"Xử lý biểu mẫu.\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Frontend Developer\",\n      \"evidence\": \"Lập trình viên Frontend\"\n    }\n  ],\n  \"experience_requirements\": [\n    {\n      \"text\": \"1 năm kinh nghiệm Frontend\",\n      \"evidence\": \"Có ít nhất 1 năm kinh nghiệm Frontend.\"\n    }\n  ],\n  \"education_certifications\": [],\n  \"responsibilities\": [\n    {\n      \"text\": \"Xây dựng giao diện quản lý sản phẩm và đơn hàng\",\n      \"evidence\": \"Xây dựng giao diện quản lý sản phẩm và đơn hàng.\"\n    },\n    {\n      \"text\": \"Tích hợp REST API\",\n      \"evidence\": \"Tích hợp REST API.\"\n    },\n    {\n      \"text\": \"Xử lý biểu mẫu\",\n      \"evidence\": \"Xử lý biểu mẫu.\"\n    },\n    {\n      \"text\": \"Trạng thái giao diện\",\n      \"evidence\": \"Trạng thái giao diện.\"\n    },\n    {\n      \"text\": \"Responsive layout\",\n      \"evidence\": \"Responsive layout.\"\n    },\n    {\n      \"text\": \"Kiểm tra khả năng sử dụng trên trình duyệt\",\n      \"evidence\": \"Kiểm tra khả năng sử dụng trên trình duyệt.\"\n    },\n    {\n      \"text\": \"Phối hợp với thiết kế UI\/UX\",\n      \"evidence\": \"Phối hợp với thiết kế UI\/UX.\"\n    }\n  ],\n  \"other_requirements\": []\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8770971200,
+    "load_duration": 2190655200,
+    "prompt_eval_count": 655,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 261043999,
+    "eval_count": 679,
+    "eval_duration": 6310718000
+}

@@ -1,0 +1,146 @@
+{
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "required_skills",
+        "professional_roles",
+        "experience_requirements",
+        "education_certifications",
+        "responsibilities",
+        "other_requirements"
+    ],
+    "properties": {
+        "required_skills": {
+            "type": "array",
+            "maxItems": 12,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "text",
+                    "evidence"
+                ],
+                "properties": {
+                    "text": {
+                        "type": "string",
+                        "maxLength": 160
+                    },
+                    "evidence": {
+                        "type": "string",
+                        "maxLength": 240
+                    }
+                }
+            }
+        },
+        "professional_roles": {
+            "type": "array",
+            "maxItems": 4,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "text",
+                    "evidence"
+                ],
+                "properties": {
+                    "text": {
+                        "type": "string",
+                        "maxLength": 160
+                    },
+                    "evidence": {
+                        "type": "string",
+                        "maxLength": 240
+                    }
+                }
+            }
+        },
+        "experience_requirements": {
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "text",
+                    "evidence"
+                ],
+                "properties": {
+                    "text": {
+                        "type": "string",
+                        "maxLength": 160
+                    },
+                    "evidence": {
+                        "type": "string",
+                        "maxLength": 240
+                    }
+                }
+            }
+        },
+        "education_certifications": {
+            "type": "array",
+            "maxItems": 6,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "text",
+                    "evidence"
+                ],
+                "properties": {
+                    "text": {
+                        "type": "string",
+                        "maxLength": 160
+                    },
+                    "evidence": {
+                        "type": "string",
+                        "maxLength": 240
+                    }
+                }
+            }
+        },
+        "responsibilities": {
+            "type": "array",
+            "maxItems": 12,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "text",
+                    "evidence"
+                ],
+                "properties": {
+                    "text": {
+                        "type": "string",
+                        "maxLength": 160
+                    },
+                    "evidence": {
+                        "type": "string",
+                        "maxLength": 240
+                    }
+                }
+            }
+        },
+        "other_requirements": {
+            "type": "array",
+            "maxItems": 4,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "text",
+                    "evidence"
+                ],
+                "properties": {
+                    "text": {
+                        "type": "string",
+                        "maxLength": 160
+                    },
+                    "evidence": {
+                        "type": "string",
+                        "maxLength": 240
+                    }
+                }
+            }
+        }
+    }
+}

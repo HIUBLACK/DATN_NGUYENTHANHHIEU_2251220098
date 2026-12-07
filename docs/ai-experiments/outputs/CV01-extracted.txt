@@ -1,0 +1,1 @@
+Backend Laravel Có 2 năm kinh nghiệm chuyên môn. Kỹ nang: PHP, Laravel, MySQL, Git. Phat triển API đặt hang và xử ly giao dịch bán hang. Tối ưu truy vấn cơ sở dữ liệu.

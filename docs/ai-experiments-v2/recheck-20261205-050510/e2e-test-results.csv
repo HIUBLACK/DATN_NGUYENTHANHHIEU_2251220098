@@ -1,0 +1,7 @@
+sample,check,type,status,details
+JOB07,create_submit,integration,PASS,RecruiterJobService
+JOB07,job_analysis,integration,FAIL,unsupported_ai_claim
+JOB09,create_submit,integration,PASS,RecruiterJobService
+JOB09,job_analysis,integration,FAIL,unsupported_ai_claim
+JOB11,create_submit,integration,PASS,RecruiterJobService
+JOB11,job_analysis,integration,PASS,completed

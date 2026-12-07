@@ -1,0 +1,48 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "PHP",
+            "evidence": "PHP"
+        },
+        {
+            "text": "Laravel",
+            "evidence": "Laravel"
+        },
+        {
+            "text": "MySQL",
+            "evidence": "MySQL"
+        },
+        {
+            "text": "Git",
+            "evidence": "Git"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [],
+    "experience_requirements": [],
+    "education_certifications": [
+        {
+            "text": "Tốt nghiệp đại học",
+            "evidence": "Tốt nghiệp đại học"
+        }
+    ],
+    "responsibilities": [
+        {
+            "text": "Xây dựng API thương mại điện tử",
+            "evidence": "Xây dựng API thương mại điện tử"
+        },
+        {
+            "text": "Duy trì tính nhất quán đơn hàng",
+            "evidence": "Duy trì tính nhất quán đơn hàng"
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 7,
+    "structured_requirements": {
+        "position": "Backend Laravel",
+        "specialization": "Backend Laravel",
+        "level": "Junior"
+    }
+}

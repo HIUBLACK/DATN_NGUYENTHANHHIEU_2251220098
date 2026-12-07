@@ -1,0 +1,15 @@
+Nguyen Bao Khang
+DevOps Engineer
+cv11@example.com  |  Da Nang, Viet Nam
+PROFESSIONAL SUMMARY
+DevOps engineer with three years of experience operating containerized web services and
+automated delivery pipelines.
+TECHNICAL SKILLS
+Linux, Docker, Kubernetes, Git, Jenkins, Prometheus
+WORK EXPERIENCE
+Jan 2023 – Dec 2025 | Sample Studio K | DevOps Engineer
+Managed Linux environments and packaged web services using Docker.
+Deployed applications to Kubernetes and maintained CI/CD pipelines using Git and Jenkins.
+Configured monitoring with Prometheus, investigated incidents and maintained deployment
+configuration.
+Synthetic CV — testing only	CV11

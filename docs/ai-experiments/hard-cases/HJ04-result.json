@@ -1,0 +1,21 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "required_skills": [],
+        "preferred_skills": [],
+        "professional_roles": [
+            {
+                "text": "Chuyên viên báo cáo kinh doanh",
+                "evidence": "Chuyên viên báo cáo kinh doanh"
+            }
+        ],
+        "experience_requirements": [],
+        "education_certifications": [],
+        "responsibilities": [],
+        "other_requirements": [],
+        "rejected_claim_count": 45
+    },
+    "seconds": 25.1872582
+}

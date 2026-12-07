@@ -1,3 +1,64 @@
+.job-form-intro {
+    border-top: 3px solid var(--bs-primary);
+}
+
+.job-form-groups {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+    margin-bottom: 1rem;
+}
+
+.job-form-section {
+    min-width: 0;
+    scroll-margin-top: 6rem;
+}
+
+.job-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 0.875rem;
+    border-bottom: 1px solid var(--bs-border-color);
+    font-weight: 700;
+}
+
+.job-form-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 2.375rem;
+    height: 2.375rem;
+    border-radius: 0.625rem;
+    background-color: var(--bs-primary-bg-subtle);
+    color: var(--bs-primary-text-emphasis);
+    font-size: 1.125rem;
+}
+
+.job-form-icon-lg {
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.25rem;
+}
+
+.job-form-shortcut {
+    border-color: var(--bs-border-color);
+    border-radius: 0.5rem;
+    color: var(--bs-primary-text-emphasis);
+}
+
+.job-form-shortcut:hover,
+.job-form-shortcut:focus-visible {
+    background-color: var(--bs-primary-bg-subtle);
+    color: var(--bs-primary-text-emphasis);
+}
+
+.job-form-section textarea {
+    min-height: 8rem;
+    resize: vertical;
+}
+
 .job-review-value {
     white-space: pre-wrap;
     overflow-wrap: anywhere;

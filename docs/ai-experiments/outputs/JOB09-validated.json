@@ -1,0 +1,22 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Docker",
+            "evidence": "DevOps Engineer Yêu cầu: Docker"
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [],
+    "experience_requirements": [],
+    "education_certifications": [],
+    "responsibilities": [],
+    "other_requirements": [],
+    "rejected_claim_count": 10,
+    "structured_requirements": {
+        "position": "DevOps Engineer",
+        "specialization": "DevOps Engineer",
+        "level": "Junior"
+    }
+}

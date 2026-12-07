@@ -20,14 +20,14 @@
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    width: min(950px, calc(100vw - 48px));
+    width: min(1100px, calc(100vw - 48px));
     display: grid;
-    grid-template-columns: 270px minmax(0, 1fr);
-    background: #fff;
+    grid-template-columns: 340px minmax(0, 1fr);
+    background: linear-gradient(135deg, #ffffff 0%, #f4faff 58%, #eaf5ff 100%);
     color: #24364b;
     border: 1px solid #e0e9f3;
     border-radius: 14px;
-    box-shadow: 0 16px 40px #102c4b26;
+    box-shadow: 0 16px 40px rgba(16, 79, 132, 0.2);
     z-index: 1050;
     overflow: hidden;
     text-align: left;
@@ -38,7 +38,7 @@
 }
 
 .job-mega-categories {
-    background: #f4f8fc;
+    background: linear-gradient(180deg, #e5f3ff 0%, #d6ebfb 100%);
     padding: 12px;
 }
 
@@ -54,17 +54,72 @@
     color: #24364b;
     font-size: 14px;
     font-weight: 600;
-    white-space: normal;
+    white-space: nowrap;
+}
+
+.job-mega .job-mega-category a::before,
+.job-mega .job-mega-options a::before {
+    display: inline-block;
+    margin-right: 9px;
+    color: #159dea;
+    font-family: "icomoon";
+    text-shadow: 0 0 8px rgba(21, 157, 234, 0.55);
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.job-mega .job-mega-category a::before {
+    content: "\f0b1";
+    width: 18px;
+    text-align: center;
+}
+
+.job-mega [data-job-category="industry"] a::before {
+    content: "\f1ad";
+}
+
+.job-mega [data-job-category="skill"] a::before {
+    content: "\f121";
+}
+
+.job-mega [data-job-category="specialtyId"] a::before {
+    content: "\f19d";
+}
+
+.job-mega [data-job-category="level"] a::before {
+    content: "\f0b1";
+}
+
+.job-mega [data-job-category="company"] a::before {
+    content: "\f1ad";
+}
+
+.job-mega [data-job-category="location"] a::before {
+    content: "\f041";
+}
+
+.job-mega .job-mega-options a::before {
+    content: "\f121";
+    font-size: 12px;
+}
+
+.job-mega .job-mega-category a:hover::before,
+.job-mega .job-mega-category a:focus-visible::before,
+.job-mega .job-mega-options a:hover::before,
+.job-mega .job-mega-options a:focus-visible::before {
+    color: #0069d1;
+    text-shadow: 0 0 11px rgba(0, 105, 209, 0.8);
 }
 
 .job-mega-category.is-active {
-    background: #e1efff;
+    background: linear-gradient(100deg, #c6e7ff 0%, #e8f6ff 100%);
     color: #0069d1;
+    box-shadow: inset 3px 0 0 #159dea, 0 4px 12px rgba(0, 105, 209, 0.1);
 }
 
 .job-mega-results {
     padding: 22px;
     min-width: 0;
+    background: rgba(255, 255, 255, 0.68);
 }
 
 .job-mega-title {
@@ -96,7 +151,7 @@
 
 .job-mega .job-mega-options a:hover,
 .job-mega .job-mega-options a:focus-visible {
-    background: #eaf4ff;
+    background: linear-gradient(100deg, #d9efff 0%, #f3faff 100%);
     color: #0069d1;
 }
 

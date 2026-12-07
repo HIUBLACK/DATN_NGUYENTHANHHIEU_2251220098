@@ -1,0 +1,36 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [],
+    "professional_roles": [
+        {
+            "text": "Automation QA",
+            "evidence": "Automation QA Two years of professional experience."
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Automated browser regression tests",
+            "evidence": "Automated browser regression tests."
+        },
+        {
+            "text": "Investigated flaky tests",
+            "evidence": "Investigated flaky tests and published Cl test reports."
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [
+        {
+            "text": "Cl test reports",
+            "evidence": "Investigated flaky tests and published Cl test reports."
+        }
+    ],
+    "professional_summary": [
+        {
+            "text": "Automation QA",
+            "evidence": "Automation QA Two years of professional experience."
+        }
+    ],
+    "rejected_claim_count": 4
+}

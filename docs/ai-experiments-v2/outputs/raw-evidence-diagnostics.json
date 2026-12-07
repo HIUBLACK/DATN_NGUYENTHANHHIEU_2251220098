@@ -1,0 +1,920 @@
+{
+    "CV06-raw-22.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 23
+        }
+    },
+    "CV08-raw-25.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 24
+        }
+    },
+    "JOB01-raw-1.json": {
+        "JOB01": {
+            "source_verified": 28,
+            "claims": 29
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 29
+        }
+    },
+    "JOB02-raw-2.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB02": {
+            "source_verified": 20,
+            "claims": 21
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 21
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 21
+        }
+    },
+    "JOB03-raw-3.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB03": {
+            "source_verified": 20,
+            "claims": 24
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 24
+        }
+    },
+    "JOB04-raw-4.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB04": {
+            "source_verified": 16,
+            "claims": 17
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 17
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 17
+        }
+    },
+    "JOB05-raw-5.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB05": {
+            "source_verified": 32,
+            "claims": 40
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 40
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 40
+        }
+    },
+    "JOB06-raw-6.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB06": {
+            "source_verified": 10,
+            "claims": 29
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 29
+        },
+        "JOB12": {
+            "source_verified": 3,
+            "claims": 29
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 29
+        }
+    },
+    "JOB07-raw-7.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 23
+        }
+    },
+    "JOB08-raw-8.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB08": {
+            "source_verified": 9,
+            "claims": 11
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 11
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 11
+        }
+    },
+    "JOB09-raw-9.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 24
+        }
+    },
+    "JOB10-raw-10.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB10": {
+            "source_verified": 25,
+            "claims": 36
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 36
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 36
+        }
+    },
+    "JOB10-raw-11.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 23
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 23
+        }
+    },
+    "JOB11-raw-12.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB11": {
+            "source_verified": 21,
+            "claims": 22
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 22
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 22
+        }
+    },
+    "JOB11-raw-13.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 24
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 24
+        }
+    },
+    "JOB12-raw-14.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 18
+        },
+        "JOB12": {
+            "source_verified": 13,
+            "claims": 18
+        },
+        "JOB13": {
+            "source_verified": 0,
+            "claims": 18
+        }
+    },
+    "JOB13-raw-15.json": {
+        "JOB01": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB02": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB03": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB04": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB05": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB06": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB07": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB08": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB09": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB10": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB11": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB12": {
+            "source_verified": 0,
+            "claims": 7
+        },
+        "JOB13": {
+            "source_verified": 4,
+            "claims": 7
+        }
+    }
+}

@@ -87,7 +87,7 @@ class ModelRelationshipsTest extends TestCase
         $specialization = JobCatalog::find('specializations', 1);
         $company = $this->persist(Company::class, [
             'recruiter_id' => $recruiter->id, 'industry_id' => $industry->id, 'name' => 'Company',
-            'slug' => (string) Str::uuid(), 'office_images' => [['path' => 'office/example.webp', 'caption' => 'Văn phòng']],
+            'office_images' => [['path' => 'office/example.webp', 'caption' => 'Văn phòng']],
             'email' => 'company@test.invalid', 'phone' => '0900000000', 'address' => 'Test address',
         ]);
         $job = $this->persist(Job::class, ['company_id' => $company->id]);
@@ -211,12 +211,15 @@ class ModelRelationshipsTest extends TestCase
         $graph = $this->resumeGraph();
         $other = $this->resumeGraph();
         $skill = JobCatalog::find('skills', 1);
-        $firstSkill = $this->persist(ResumeSkill::class, ['resume_id' => $graph['resume']->id, 'resume_revision' => 1, 'skill_id' => $skill->id, 'confidence_score' => '0.7500']);
+        $firstSkill = $this->persist(ResumeSkill::class, [
+            'resume_id' => $graph['resume']->id,
+            'resume_revision' => 1,
+            'skill_id' => $skill->id,
+        ]);
         $secondSkill = $this->persist(ResumeSkill::class, ['resume_id' => $graph['resume']->id, 'resume_revision' => 2, 'skill_id' => $skill->id]);
         $this->persist(ResumeSkill::class, ['resume_id' => $other['resume']->id, 'resume_revision' => 1, 'skill_id' => $skill->id]);
         $this->assertSame([$firstSkill->id], $graph['first']->skills()->pluck('id')->all());
         $this->assertSame([$secondSkill->id], $graph['second']->skills()->pluck('id')->all());
-        $this->assertSame('0.7500', $firstSkill->confidence_score);
         $this->assertTrue($firstSkill->revisionQuery()->first()->is($graph['first']));
         $this->assertTrue($firstSkill->resume->is($graph['resume']));
         $this->assertEquals($skill, $firstSkill->skill);

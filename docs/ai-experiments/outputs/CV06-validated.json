@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "technical_skills": [
+        {
+            "text": "SQL",
+            "evidence": "SQL"
+        },
+        {
+            "text": "Python",
+            "evidence": "Python"
+        },
+        {
+            "text": "Excel",
+            "evidence": "Excel"
+        },
+        {
+            "text": "Power BI",
+            "evidence": "Power BI"
+        }
+    ],
+    "professional_roles": [
+        {
+            "text": "Data Analyst",
+            "evidence": "Data Analyst"
+        }
+    ],
+    "work_experience": [
+        {
+            "text": "Analyzed rainfall and temperature records",
+            "evidence": "Analyzed rainfall and temperature records"
+        },
+        {
+            "text": "Built dashboards for air quality monitoring",
+            "evidence": "Built dashboards for air quality monitoring"
+        }
+    ],
+    "education": [],
+    "certifications": [],
+    "projects": [],
+    "professional_summary": [],
+    "rejected_claim_count": 2
+}

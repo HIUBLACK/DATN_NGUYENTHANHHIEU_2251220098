@@ -7,11 +7,13 @@
             id="{{ $passwordId }}"
             name="{{ $passwordName }}"
             minlength="8"
-            autocomplete="{{ $passwordAutocomplete ?? 'new-password' }}"
+            autocomplete="{{ ($preventPasswordAutofill ?? false) ? 'new-password' : ($passwordAutocomplete ?? 'new-password') }}"
             required
         >
         <div class="input-group-append">
-            <button type="button" class="btn btn-light" data-password-toggle="{{ $passwordId }}" aria-pressed="false">Hiện</button>
+            <button type="button" class="btn btn-light password-toggle" data-password-toggle="{{ $passwordId }}" aria-label="Hiện mật khẩu" title="Hiện mật khẩu" aria-pressed="false">
+                <span class="icon-eye bi bi-eye" aria-hidden="true"></span>
+            </button>
         </div>
     </div>
 </div>

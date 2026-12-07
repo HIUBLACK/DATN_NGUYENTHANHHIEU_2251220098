@@ -1,0 +1,4 @@
+Database Administrator
+Required skills: MySQL, PostgreSQL, SQL, Linux.
+Administer relational databases. Improve query performance and validate disaster recovery.
+Require 1–3 years of experience. Bachelor degree required. Benefits: insurance and annual bonus.

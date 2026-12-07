@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:06:41.8321573Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"Linux\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"},\n    {\"text\": \"Docker\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"},\n    {\"text\": \"Kubernetes\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"},\n    {\"text\": \"Git\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"},\n    {\"text\": \"Mạng\", \"evidence\": \"Hiểu mạng, logging, monitoring và triển khai tự động.\"},\n    {\"text\": \"Logging\", \"evidence\": \"Hiểu mạng, logging, monitoring và triển khai tự động.\"},\n    {\"text\": \"Monitoring\", \"evidence\": \"Hiểu mạng, logging, monitoring và triển khai tự động.\"},\n    {\"text\": \"Triển khai tự động\", \"evidence\": \"Hiểu mạng, logging, monitoring và triển khai tự động.\"},\n    {\"text\": \"Jenkins\", \"evidence\": \"Ưu tiên biết Jenkins hoặc Prometheus.\"},\n    {\"text\": \"Prometheus\", \"evidence\": \"Ưu tiên biết Jenkins hoặc Prometheus.\"},\n    {\"text\": \"Cải thiện quy trình phát hành\", \"evidence\": \"Xử lý sự cố, quản lý cấu hình và cải thiện quy trình phát hành.\"},\n    {\"text\": \"Quản lý cấu hình\", \"evidence\": \"Xử lý sự cố, quản lý cấu hình và cải thiện quy trình phát hành.\"}\n], \"professional_roles\": [{\"text\": \"DevOps Engineer\", \"evidence\": \"Kỹ sư DevOps\"}], \"experience_requirements\": [{\"text\": \"2 năm kinh nghiệm\", \"evidence\": \"Có ít nhất 2 năm kinh nghiệm DevOps hoặc vận hành hệ thống.\"}], \"education_certifications\": [], \"responsibilities\": [{\"text\": \"Xây dựng và vận hành CI\/CD cho ứng dụng web\", \"evidence\": \"Xây dựng và vận hành CI\/CD cho ứng dụng web.\"}, {\"text\": \"Quản lý môi trường Linux\", \"evidence\": \"Quản lý môi trường Linux, đóng gói dịch vụ, triển khai lên Kubernetes và giám sát hệ thống.\"}, {\"text\": \"Triển khai lên Kubernetes\", \"evidence\": \"Quản lý môi trường Linux, đóng gói dịch vụ, triển khai lên Kubernetes và giám sát hệ thống.\"}, {\"text\": \"Giám sát hệ thống\", \"evidence\": \"Quản lý môi trường Linux, đóng gói dịch vụ, triển khai lên Kubernetes và giám sát hệ thống.\"}, {\"text\": \"Xử lý sự cố\", \"evidence\": \"Xử lý sự cố, quản lý cấu hình và cải thiện quy trình phát hành.\"}, {\"text\": \"Quản lý cấu hình\", \"evidence\": \"Xử lý sự cố, quản lý cấu hình và cải thiện quy trình phát hành.\"}, {\"text\": \"Cải thiện quy trình phát hành\", \"evidence\": \"Xử lý sự cố, quản lý cấu hình và cải thiện quy trình phát hành.\"}], \"other_requirements\": [{\"text\": \"Linux\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"}, {\"text\": \"Docker\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"}, {\"text\": \"Kubernetes\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"}, {\"text\": \"Git\", \"evidence\": \"Sử dụng Linux, Docker, Kubernetes và Git.\"}]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9734855900,
+    "load_duration": 2304736000,
+    "prompt_eval_count": 656,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 261099000,
+    "eval_count": 757,
+    "eval_duration": 7160089000
+}

@@ -1,0 +1,4 @@
+Backend Java
+Two years of professional experience.
+Skills: Java, Spring Boot, PostgreSQL, Git.
+Implemented payment services and transaction reconciliation. Wrote integration tests.

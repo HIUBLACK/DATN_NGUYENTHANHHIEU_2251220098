@@ -1,0 +1,8 @@
+﻿{
+    "samples":  125,
+    "gpu_peak_percent":  94,
+    "vram_peak_mib":  2185,
+    "related_working_set_peak_bytes":  539992064,
+    "first_utc":  "2026-12-04T08:24:49.2737752Z",
+    "last_utc":  "2026-12-04T08:29:09.4099462Z"
+}

@@ -14,7 +14,8 @@ class AdminJobModerationController extends Controller
     public function index(Request $request)
     {
         $filters = $request->validate(['q' => ['nullable', 'string', 'max:150'], 'status' => ['nullable', 'in:'.implode(',', array_keys(JobInput::STATUSES))]]);
-        $query = JobVersion::with('job.company')->where('review_status', 'pending');
+        $query = JobVersion::with('job.company')->where('review_status', 'pending')
+            ->whereHas('job', fn ($job) => $job->notDeleted());
         if ($filters['q'] ?? null) {
             $term = '%'.addcslashes(trim($filters['q']), '%_\\').'%';
             $query->where(function ($query) use ($term) {

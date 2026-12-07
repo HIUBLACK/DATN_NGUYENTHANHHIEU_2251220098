@@ -65,6 +65,48 @@ try {
         }
         $migrationOptions['--path'] = array_values(array_filter(glob('database/migrations/*.php'), fn ($path) => $path !== $catalogMigration));
     }
+    $screeningMigration = 'database/migrations/2026_11_29_120000_add_ai_screening_settings.php';
+    $pendingScreening = ! $original->table('migrations')->where('migration', basename($screeningMigration, '.php'))->exists();
+    if ($pendingScreening) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$screeningMigration]));
+    }
+    $evaluationMigration = 'database/migrations/2026_11_29_130000_add_ai_evaluation_enabled_to_users.php';
+    $pendingEvaluation = ! $original->table('migrations')->where('migration', basename($evaluationMigration, '.php'))->exists();
+    if ($pendingEvaluation) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$evaluationMigration]));
+    }
+    $messagingMigration = 'database/migrations/2026_11_29_140000_create_messaging_tables.php';
+    $pendingMessaging = ! $original->table('migrations')->where('migration', basename($messagingMigration, '.php'))->exists();
+    if ($pendingMessaging) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$messagingMigration]));
+    }
+    $cleanupMigration = 'database/migrations/2026_11_30_100000_remove_unused_business_columns.php';
+    $pendingCleanup = ! $original->table('migrations')->where('migration', basename($cleanupMigration, '.php'))->exists();
+    if ($pendingCleanup) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$cleanupMigration]));
+    }
+    $jobDeletionMigration = 'database/migrations/2026_11_30_110000_add_recruiter_job_soft_deletion.php';
+    $pendingJobDeletion = ! $original->table('migrations')->where('migration', basename($jobDeletionMigration, '.php'))->exists();
+    if ($pendingJobDeletion) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$jobDeletionMigration]));
+    }
+    $applicationArchiveMigration = 'database/migrations/2026_11_30_120000_add_recruiter_archive_to_applications.php';
+    $pendingApplicationArchive = ! $original->table('migrations')->where('migration', basename($applicationArchiveMigration, '.php'))->exists();
+    if ($pendingApplicationArchive) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$applicationArchiveMigration]));
+    }
+    $semanticOnlyMigration = 'database/migrations/2026_12_05_100000_allow_semantic_only_matching.php';
+    $pendingSemanticOnly = ! $original->table('migrations')->where('migration', basename($semanticOnlyMigration, '.php'))->exists();
+    if ($pendingSemanticOnly) {
+        $paths = $migrationOptions['--path'] ?? glob('database/migrations/*.php');
+        $migrationOptions['--path'] = array_values(array_diff($paths, [$semanticOnlyMigration]));
+    }
     if (Artisan::call('migrate', $migrationOptions) !== 0) {
         throw new RuntimeException('Cannot prepare model test schema.');
     }
@@ -118,6 +160,18 @@ try {
     if (schemaDefinitions($testConnection) !== $before) {
         throw new RuntimeException('Live schema differs from migrations; report drift before testing models.');
     }
+    if ($pendingSemanticOnly && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$semanticOnlyMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply semantic-only migration on isolated database.');
+    }
+    if ($pendingScreening && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$screeningMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply screening migration on isolated database.');
+    }
+    if ($pendingEvaluation && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$evaluationMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply evaluation settings migration on isolated database.');
+    }
+    if ($pendingMessaging && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$messagingMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply messaging migration on isolated database.');
+    }
     if ($pendingAddress && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$addressMigration], '--force' => true]) !== 0) {
         throw new RuntimeException('Cannot apply address migration on isolated database.');
     }
@@ -144,6 +198,15 @@ try {
     if ($pendingJobDrafts && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$jobDraftMigration], '--force' => true]) !== 0) {
         throw new RuntimeException('Cannot apply pending draft migration on isolated database.');
     }
+    if ($pendingCleanup && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$cleanupMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply unused-column cleanup on isolated database.');
+    }
+    if ($pendingJobDeletion && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$jobDeletionMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply job deletion migration on isolated database.');
+    }
+    if ($pendingApplicationArchive && Artisan::call('migrate', ['--database' => 'models_test', '--path' => [$applicationArchiveMigration], '--force' => true]) !== 0) {
+        throw new RuntimeException('Cannot apply application archive migration on isolated database.');
+    }
     $phpArguments = in_array('--with-gd', $argv, true) ? ['-d', 'extension=gd'] : [];
     $testArguments = in_array('--moderation', $argv, true) ? ['--filter', 'JobModerationTest|RecruiterJobTest|AdminPageTest|AuthenticationTest|PoliciesTest|GooglePreparationTest|GooglePasswordSetupTest|PasswordRecoveryTest'] : [];
     if (in_array('--matching', $argv, true)) {
@@ -155,6 +218,15 @@ try {
     if (in_array('--evaluation', $argv, true)) {
         $testArguments = ['--filter', 'AIApplicationEvaluationTest|RecruiterApplicationsTest|AIMatchingTest|AIRecommendationTest|ResumeAnalysisTest'];
     }
+    if (in_array('--screening', $argv, true)) {
+        $testArguments = ['--filter', 'AIApplicationEvaluationTest|RecruiterApplicationsTest|CandidateApplicationsTest|RecruiterPageTest|PoliciesTest'];
+    }
+    if (in_array('--messaging', $argv, true)) {
+        $testArguments = ['--filter', 'MessagingTest|CandidateApplicationsTest|RecruiterApplicationsTest|PoliciesTest'];
+    }
+    if (in_array('--cv-ocr', $argv, true)) {
+        $testArguments = ['--filter', 'ResumeAnalysisTest|AIMatchingTest|AIApplicationEvaluationTest'];
+    }
     if (in_array('--address', $argv, true)) {
         $testArguments = ['--filter', 'VietnamAddressTest|CompanyProfileTest|RecruiterJobTest|JobModerationTest|PoliciesTest'];
     }
@@ -162,7 +234,7 @@ try {
         $testArguments = ['--filter', 'ResumeAnalysisTest|AuthenticationTest|PoliciesTest'];
     }
     if (in_array('--job-analysis', $argv, true)) {
-        $testArguments = ['--filter', 'AIJobAnalysisTest|ResumeAnalysisTest|JobModerationTest|RecruiterJobTest'];
+        $testArguments = ['--filter', 'AIExtractionQualityTest|AIJobAnalysisTest|ResumeAnalysisTest|JobModerationTest|RecruiterJobTest'];
     }
     if (in_array('--static-catalog', $argv, true)) {
         $testArguments = ['--filter', 'StaticJobCatalogTest|CompanyProfileTest|RecruiterJobTest|JobModerationTest|AIJobAnalysisTest|ResumeAnalysisTest|CandidateSavedJobsTest|AdminJobsTest|AdminPageTest|JobDraftSchemaTest|JobDiscoveryTest|CandidatePreviewTest'];
@@ -194,16 +266,56 @@ try {
     if (in_array('--admin-jobs', $argv, true)) {
         $testArguments = ['--filter', 'AdminJobsTest|AdminPageTest|AdminManagementTest|RecruiterJobTest|JobModerationTest'];
     }
+    if (in_array('--job-deletion', $argv, true)) {
+        $testArguments = ['--filter', 'RecruiterJobDeletionTest|RecruiterJobTest|JobModerationTest|AdminJobsTest|CandidateApplicationsTest|CandidateSavedJobsTest|AIRecommendationTest|AIJobAnalysisTest|AIApplicationEvaluationTest|MessagingTest|RecruiterDashboardTest'];
+    }
+    if (in_array('--application-archive', $argv, true)) {
+        $testArguments = ['--filter', 'RecruiterApplicationsTest|RecruiterJobDeletionTest|RecruiterDashboardTest|CandidateApplicationsTest|AdminManagementTest|AIApplicationEvaluationTest|MessagingTest'];
+    }
+    if (in_array('--ai-experiment', $argv, true)) {
+        $testArguments = ['--filter', 'AIExperimentTest', '--log-junit', 'docs/ai-experiments/live-tests.xml'];
+    }
+    if (in_array('--ai-experiment-regression', $argv, true)) {
+        $testArguments = ['--filter', 'AIExtractionQualityTest|ResumeAnalysisTest|AIJobAnalysisTest|AIMatchingTest|AIRecommendationTest|AIApplicationEvaluationTest',
+            '--log-junit', 'docs/ai-experiments/regression-tests.xml'];
+    }
+    if (in_array('--ai-queue-experiment', $argv, true)) {
+        $testArguments = ['--filter', 'AIRecommendationQueueExperimentTest', '--log-junit', 'docs/ai-experiments/queue-tests.xml'];
+    }
+    if (in_array('--ai-hard-experiment', $argv, true)) {
+        $testArguments = ['--filter', 'AIHardCasesExperimentTest', '--log-junit', 'docs/ai-experiments/hard-tests.xml'];
+    }
+    if (in_array('--required-skills', $argv, true)) {
+        $testArguments = ['--filter', 'AIRequiredSkillsTest|AIMatchingTest|AIJobAnalysisTest|AIRecommendationTest|AIApplicationEvaluationTest|RecruiterJobTest|JobModerationTest|AIExtractionQualityTest|ResumeAnalysisTest'];
+    }
+    if (in_array('--job-skills-only', $argv, true)) {
+        $testArguments = ['--filter', 'AIRequiredSkillsTest|test_semantic_only_result_is_saved|test_semantic_only_evaluation_is_saved|test_result_syncs_verified_skills|test_skills_formula_rounding'];
+    }
+    if (in_array('--ai-v2', $argv, true)) {
+        $junit = in_array('--job-recheck', $argv, true) || in_array('--full-rerun', $argv, true)
+            ? 'storage/logs/job-recheck-tests.xml' : 'docs/ai-experiments-v2/live-tests.xml';
+        $testArguments = ['--filter', 'AIExperimentV2Test', '--log-junit', $junit];
+    }
+    if (in_array('--ai-v2-regression', $argv, true)) {
+        $testArguments = ['--filter', 'AIRequiredSkillsTest|AIExtractionQualityTest|ResumeAnalysisTest|AIJobAnalysisTest|AIMatchingTest|AIRecommendationTest|AIApplicationEvaluationTest|CandidateApplicationsTest|JobModerationTest',
+            '--log-junit', 'docs/ai-experiments-v2/regression-tests.xml'];
+    }
     $process = new Process([PHP_BINARY, ...$phpArguments, 'vendor/phpunit/phpunit/phpunit', '--configuration', $testConfiguration, '--fail-on-empty-test-suite', ...$testArguments], base_path(), [
         'APP_ENV' => 'testing', 'DB_URL' => false, 'DB_CONNECTION' => 'mysql',
         'DB_DATABASE' => $database, 'DB_HOST' => $configuration['host'], 'DB_PORT' => (string) $configuration['port'],
         'DB_USERNAME' => $configuration['username'], 'DB_PASSWORD' => (string) $configuration['password'],
         'CACHE_STORE' => 'array', 'SESSION_DRIVER' => 'array', 'QUEUE_CONNECTION' => 'sync',
         'AI_JOB_LIVE_PROBE' => in_array('--job-stability-live', $argv, true) ? '1' : '0',
+        'AI_EXPERIMENT_LIVE' => in_array('--ai-experiment', $argv, true) ? '1' : '0',
+        'AI_QUEUE_EXPERIMENT' => in_array('--ai-queue-experiment', $argv, true) ? '1' : '0',
+        'AI_HARD_EXPERIMENT' => in_array('--ai-hard-experiment', $argv, true) ? '1' : '0',
+        'AI_EXPERIMENT_V2' => in_array('--ai-v2', $argv, true) ? '1' : '0',
+        'AI_V2_JOB_RECHECK' => in_array('--job-recheck', $argv, true) ? '1' : '0',
+        'AI_V2_FULL_RERUN' => in_array('--full-rerun', $argv, true) ? '1' : '0',
         'MAIL_MAILER' => 'array', 'MAIL_HOST' => 'smtp.test.invalid', 'MAIL_PORT' => '2525',
         'MAIL_USERNAME' => '', 'MAIL_PASSWORD' => '', 'MAIL_URL' => '', 'PASSWORD_RECOVERY_ENABLED' => 'false',
     ]);
-    $process->setTimeout(300);
+    $process->setTimeout(in_array('--ai-experiment', $argv, true) || in_array('--ai-v2', $argv, true) ? 14400 : 300);
     $process->run(function (string $type, string $output): void {
         echo $output;
     });

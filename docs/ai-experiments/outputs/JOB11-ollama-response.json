@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:26:15.2806354Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"required_skills\": [\n    {\n      \"text\": \"Manual QA\",\n      \"evidence\": \"Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.\"\n    },\n    {\n      \"text\": \"Testing\",\n      \"evidence\": \"Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.\"\n    },\n    {\n      \"text\": \"Jira\",\n      \"evidence\": \"Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.\"\n    },\n    {\n      \"text\": \"Postman\",\n      \"evidence\": \"Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.\"\n    }\n  ],\n  \"preferred_skills\": [\n    {\n      \"text\": \"Functional Testing\",\n      \"evidence\": \"Kiểm thử chức năng ứng dụng bán hàng.\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Manual Tester\",\n      \"evidence\": \"Manual QA Yêu cầu: Manual Testing, Testing, Jira, Postman.\"\n    }\n  ],\n  \"experience_requirements\": [\n    {\n      \"text\": \"1–3 years of experience\",\n      \"evidence\": \"Yêu cầu 1–3 năm kinh nghiệm.\"\n    }\n  ],\n  \"education_certifications\": [\n    {\n      \"text\": \"Tốt nghiệp đại học\",\n      \"evidence\": \"Tốt nghiệp đại học.\"\n    }\n  ],\n  \"responsibilities\": [\n    {\n      \"text\": \"Kiểm thử chức năng ứng dụng bán hàng\",\n      \"evidence\": \"Kiểm thử chức năng ứng dụng bán hàng.\"\n    },\n    {\n      \"text\": \"Quản lý lỗi và kiểm tra API bằng Postman\",\n      \"evidence\": \"Quản lý lỗi và kiểm tra API bằng Postman.\"\n    }\n  ],\n  \"other_requirements\": [\n    {\n      \"text\": \"Bảo hiểm và thưởng cuối năm\",\n      \"evidence\": \"Phúc lợi: bảo hiểm và thưởng cuối năm.\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6294705000,
+    "load_duration": 2152149500,
+    "prompt_eval_count": 312,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 185337000,
+    "eval_count": 431,
+    "eval_duration": 3949638000
+}

@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const fields = [
         ['title', 'Tiêu đề'], ['job_position_id', 'Vị trí công việc'],
         ['industry_id', 'Lĩnh vực'], ['job_specialization_id', 'Chuyên môn'],
-        ['job_level_id', 'Cấp bậc'], ['skills', 'Kỹ năng yêu cầu'],
+        ['job_level_id', 'Cấp bậc'],
         ['salary_min', 'Lương tối thiểu'], ['salary_max', 'Lương tối đa'],
         ['province_code', 'Tỉnh/thành phố'], ['ward_code', 'Xã/phường/đặc khu'], ['location', 'Số nhà, tên đường'],
         ['work_mode', 'Hình thức làm việc'], ['employment_type', 'Loại công việc'],

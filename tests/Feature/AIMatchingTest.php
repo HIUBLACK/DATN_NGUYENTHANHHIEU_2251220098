@@ -54,6 +54,7 @@ class AIMatchingTest extends AuthenticatedDemoTestCase
         $this->companyFixture($owner->id);
         $job = app(RecruiterJobService::class)->create($owner, $this->completeInput());
         $version = $this->publishFixture($job);
+        $this->legacySkillsFixture($version);
         $version->forceFill([
             'ai_analysis_status' => 'completed',
             'ai_analysis_result' => array_fill_keys(array_keys(AIOllamaService::JOB_SECTIONS), []),
@@ -85,7 +86,8 @@ class AIMatchingTest extends AuthenticatedDemoTestCase
         $this->assertSame(68.0, $service->totalScore(80, $skills['skill_score']));
         $third = $service->matchSkills([100], [100, 101, 102]);
         $this->assertSame(61.33, $service->totalScore(80, $third['skill_score']));
-        $this->assertSame(48.0, $service->totalScore(80, $service->matchSkills([], [])['skill_score']));
+        $this->assertNull($service->totalScore(80, $service->matchSkills([], [])['skill_score']));
+        $this->assertSame(80.0, $service->totalScore(80, null, true));
         $this->assertNull($service->matchSkills([999999], [100])['skill_score']);
         $this->expectException(\InvalidArgumentException::class);
         $service->totalScore(101, 0);
@@ -101,7 +103,7 @@ class AIMatchingTest extends AuthenticatedDemoTestCase
         $this->assertNull($result['score']);
         $this->assertNull($result['semantic_score']);
         $this->assertNull($result['model_version']);
-        $this->assertSame('v1', $result['formula_version']);
+        $this->assertSame('v2-required', $result['formula_version']);
         $this->assertSame($revision->id, $result['resume_revision_id']);
         $this->assertSame($version->id, $result['job_version_id']);
         $this->assertSame($result, $service->forCandidate($candidate, $job->id));
@@ -265,6 +267,9 @@ class AIMatchingTest extends AuthenticatedDemoTestCase
         ]));
         $this->assertNull(app(AIMatchingService::class)->forCandidate($candidate, $job->id)['score']);
         $version->skillRequirements()->delete();
+        $analysis = $version->ai_analysis_result;
+        $analysis['skill_resolution'] = ['version' => 'required-1', 'state' => 'none'];
+        $version->forceFill(['ai_analysis_result' => $analysis])->save();
         $result = app(AIMatchingService::class)->forCandidate($candidate, $job->id);
         $this->assertSame('insufficient_data', $result['status']);
         $this->assertSame('embedding_input_missing', $result['error_code']);

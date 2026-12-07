@@ -1,0 +1,49 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "technical_skills": [
+            {
+                "text": "SQL",
+                "evidence": "SQL"
+            },
+            {
+                "text": "Python",
+                "evidence": "Python"
+            },
+            {
+                "text": "Excel",
+                "evidence": "Excel"
+            }
+        ],
+        "professional_roles": [
+            {
+                "text": "Student",
+                "evidence": "Student"
+            }
+        ],
+        "work_experience": [],
+        "education": [
+            {
+                "text": "Student",
+                "evidence": "Student"
+            }
+        ],
+        "certifications": [
+            {
+                "text": "Student",
+                "evidence": "Student"
+            }
+        ],
+        "projects": [],
+        "professional_summary": [
+            {
+                "text": "Student",
+                "evidence": "Student"
+            }
+        ],
+        "rejected_claim_count": 2
+    },
+    "seconds": 5.141954
+}

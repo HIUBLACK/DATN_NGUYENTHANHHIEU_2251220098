@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "extraction_version": "coverage-1",
+    "required_skills": [
+        {
+            "text": "Python",
+            "evidence": "Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL."
+        },
+        {
+            "text": "SQL",
+            "evidence": "Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL."
+        },
+        {
+            "text": "Kafka",
+            "evidence": "Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL."
+        },
+        {
+            "text": "PostgreSQL",
+            "evidence": "Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL."
+        }
+    ],
+    "preferred_skills": [],
+    "professional_roles": [
+        {
+            "text": "Data Engineer",
+            "evidence": "Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL."
+        }
+    ],
+    "experience_requirements": [],
+    "education_certifications": [],
+    "responsibilities": [
+        {
+            "text": "Maintain streaming data pipelines",
+            "evidence": "Data Engineer Required skills: Python, SQL, Kafka, PostgreSQL. Maintain streaming data pipelines."
+        }
+    ],
+    "other_requirements": [],
+    "rejected_claim_count": 3,
+    "structured_requirements": {
+        "position": "Data Engineer",
+        "specialization": "Data Engineer",
+        "level": "Junior"
+    }
+}

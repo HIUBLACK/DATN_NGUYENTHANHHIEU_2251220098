@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-04T08:24:12.3810492Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"required_skills\": [\n    {\n      \"text\": \"PHP\",\n      \"evidence\": \"PHP\"\n    },\n    {\n      \"text\": \"Laravel\",\n      \"evidence\": \"Laravel\"\n    },\n    {\n      \"text\": \"MySQL\",\n      \"evidence\": \"MySQL\"\n    },\n    {\n      \"text\": \"Git\",\n      \"evidence\": \"Git\"\n    }\n  ],\n  \"preferred_skills\": [\n    {\n      \"text\": \"API development\",\n      \"evidence\": \"Xây dựng API thương mại điện tử\"\n    },\n    {\n      \"text\": \"Database optimization\",\n      \"evidence\": \"Duy trì tính nhất quán đơn hàng và tối ưu MySQL\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Backend Developer\",\n      \"evidence\": \"Backend Laravel\"\n    }\n  ],\n  \"experience_requirements\": [\n    {\n      \"text\": \"1–3 years of experience\",\n      \"evidence\": \"Yêu cầu 1–3 năm kinh nghiệm\"\n    }\n  ],\n  \"education_certifications\": [\n    {\n      \"text\": \"Tốt nghiệp đại học\",\n      \"evidence\": \"Tốt nghiệp đại học\"\n    }\n  ],\n  \"responsibilities\": [\n    {\n      \"text\": \"Xây dựng API thương mại điện tử\",\n      \"evidence\": \"Xây dựng API thương mại điện tử\"\n    },\n    {\n      \"text\": \"Duy trì tính nhất quán đơn hàng\",\n      \"evidence\": \"Duy trì tính nhất quán đơn hàng\"\n    },\n    {\n      \"text\": \"Tối ưu MySQL\",\n      \"evidence\": \"Tối ưu MySQL\"\n    }\n  ],\n  \"other_requirements\": [\n    {\n      \"text\": \"Bảo hiểm\",\n      \"evidence\": \"Phúc lợi: bảo hiểm và thưởng cuối năm\"\n    },\n    {\n      \"text\": \"Thưởng cuối năm\",\n      \"evidence\": \"Phúc lợi: bảo hiểm và thưởng cuối năm\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6297455100,
+    "load_duration": 2238529100,
+    "prompt_eval_count": 310,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 199132000,
+    "eval_count": 430,
+    "eval_duration": 3851805000
+}

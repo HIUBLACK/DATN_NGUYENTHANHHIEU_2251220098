@@ -1,0 +1,390 @@
+/* Candidate font family and sizes only; retain the existing layout. */
+@font-face {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("../fonts/lexend-variable.ttf") format("truetype");
+}
+
+body {
+    font-family: "Lexend", Arial, sans-serif;
+    font-size: 1rem;
+}
+
+main {
+    background:
+        linear-gradient(118deg, transparent 0 24%, rgba(0, 105, 209, 0.12) 24.1%, transparent 24.3%),
+        linear-gradient(28deg, transparent 0 67%, rgba(21, 157, 234, 0.13) 67.1%, transparent 67.3%),
+        repeating-linear-gradient(148deg, transparent 0 118px, rgba(0, 105, 209, 0.075) 119px, transparent 120px),
+        radial-gradient(ellipse 65% 24% at 10% 0%, rgba(95, 197, 255, 0.18), transparent 72%),
+        #ffffff;
+    background-attachment: fixed;
+}
+
+.site-section,
+.jobs-results-section,
+.job-detail-page {
+    background-color: transparent;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4 {
+    font-family: inherit;
+}
+
+h1,
+.h1 {
+    font-size: 2rem;
+}
+
+h2,
+.h2,
+.section-title {
+    font-size: 1.5rem;
+}
+
+h3,
+.h3 {
+    font-size: 1.25rem;
+}
+
+h4,
+.h4 {
+    font-size: 1.125rem;
+}
+
+.lead,
+.form-control,
+.btn,
+.btn-lg,
+.home-section p,
+.jobs-search-intro {
+    font-size: 1rem;
+}
+
+.small,
+small,
+.btn-sm,
+.badge,
+.custom-breadcrumbs,
+.site-navbar .site-navigation .site-menu > li > a,
+.site-navbar .right-cta-menu a,
+.home-section .popular-keywords h3,
+.home-section .popular-keywords .keywords li a,
+.search-job-meta,
+.search-job-skills,
+.search-job-status,
+.search-job-identity p,
+.job-detail-facts strong,
+.site-footer {
+    font-size: 0.875rem;
+}
+
+.home-register-cta {
+    background-color: rgba(0, 45, 92, 0.56);
+    background-blend-mode: multiply;
+}
+
+.home-register-cta .btn-primary {
+    background-color: #087fe0;
+    border-color: #087fe0;
+}
+
+.home-register-cta .btn-primary:hover,
+.home-register-cta .btn-primary:focus {
+    background-color: #0069d1;
+    border-color: #0069d1;
+}
+
+.home-statistics-section {
+    position: relative;
+    isolation: isolate;
+}
+
+.home-statistics-section::after {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 400' preserveAspectRatio='none'%3E%3Cpath d='M-80 115 C170 15 280 205 520 105 S850 10 1080 110 S1330 210 1520 80' fill='none' stroke='white' stroke-opacity='.82' stroke-width='4'/%3E%3Cpath d='M-80 155 C170 55 280 245 520 145 S850 50 1080 150 S1330 250 1520 120' fill='none' stroke='white' stroke-opacity='.62' stroke-width='3'/%3E%3Cpath d='M-80 315 C170 215 280 405 520 305 S850 210 1080 310 S1330 410 1520 280' fill='none' stroke='white' stroke-opacity='.72' stroke-width='4'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    filter: drop-shadow(0 1px 2px rgba(0, 39, 94, 0.35));
+    content: '';
+    pointer-events: none;
+}
+
+
+.site-mobile-menu .site-nav-wrap > li > a,
+.home-section .search-jobs-form .form-control,
+.home-section .search-jobs-form .btn {
+    font-size: 1rem;
+}
+
+.site-navbar .site-logo .site-brand,
+.home-section h1,
+.section-hero.inner-page h1,
+.jobs-search-section h1,
+.job-detail-title {
+    font-size: 1.75rem;
+}
+
+.search-job-identity h3,
+.job-listing h2 {
+    font-size: 1.125rem;
+}
+
+.job-detail-heading,
+.job-detail-salary,
+.company-profile h3 {
+    font-size: 1.25rem;
+}
+
+/* Keep every job row aligned around the same logo frame. */
+.job-listings {
+    border: 0;
+    overflow: visible;
+    background: transparent;
+}
+
+.job-listings .job-listing {
+    min-height: 150px;
+    align-items: stretch;
+    margin-bottom: 16px;
+    border: 1px solid #e1edf7;
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 5px 16px rgba(0, 64, 128, 0.06);
+}
+
+.job-listings .job-listing:last-child {
+    margin-bottom: 0;
+}
+
+.job-listings .job-listing .job-listing-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 150px;
+    width: 150px;
+    height: 150px;
+    padding: 18px;
+    background: #f7fbff;
+    border-right: 1px solid #e1edf7;
+}
+
+.job-listings .job-listing .job-listing-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.job-listings .job-listing .job-listing-logo > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #0069d1;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.job-listings .job-listing-about {
+    align-items: center;
+    min-width: 0;
+    margin-left: 24px !important;
+    margin-right: 24px !important;
+}
+
+.job-listings .job-listing-position,
+.job-listings .job-listing-location,
+.job-listings .job-listing-meta {
+    min-width: 0;
+}
+
+.job-listings .job-listing-position h2 {
+    line-height: 1.45;
+}
+
+.job-listings .job-listing-location {
+    padding: 0 16px;
+}
+
+.job-listings .job-listing-meta {
+    flex: 0 0 120px;
+    text-align: right;
+}
+
+@media (max-width: 575.98px) {
+    .job-listings .job-listing {
+        display: block !important;
+    }
+
+    .job-listings .job-listing .job-listing-logo {
+        width: 100%;
+        height: 120px;
+        min-height: 120px;
+        border-right: 0;
+        border-bottom: 1px solid #e1edf7;
+    }
+
+    .job-listings .job-listing-about {
+        margin: 16px !important;
+    }
+
+    .job-listings .job-listing-location,
+    .job-listings .job-listing-meta {
+        padding: 0;
+        text-align: left;
+    }
+}
+
+/* Bring the primary menu closer to the wordmark and use a lighter, larger label. */
+@media (min-width: 1200px) {
+    .site-navbar .site-navigation {
+        left: 20%;
+        transform: translateX(0);
+    }
+
+    .site-navbar .site-navigation .site-menu > li > a {
+        padding-right: 14px;
+        padding-left: 14px;
+        font-size: 1.0625rem;
+        font-weight: 500;
+    }
+
+    .site-navbar .site-navigation .job-mega-toggle {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .home-section h1,
+    .section-hero.inner-page h1,
+    .jobs-search-section h1,
+    .job-detail-title {
+        font-size: 1.5rem;
+    }
+}
+.site-navbar .recruiter-entry-button {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 50px;
+    box-sizing: border-box;
+    justify-content: center;
+    gap: 2px;
+    padding: 7px 18px 7px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    text-align: left;
+    text-decoration: none;
+    line-height: 1.25;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.site-navbar .header-login-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    box-sizing: border-box;
+    padding: 7px 18px;
+    border-radius: 9px;
+    white-space: nowrap;
+}
+
+.site-navbar .recruiter-entry-button:hover,
+.site-navbar .recruiter-entry-button:focus-visible {
+    background: rgba(255, 255, 255, 0.26);
+    color: #fff;
+}
+
+.recruiter-entry-caption {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.recruiter-entry-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.recruiter-entry-icon {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 10px;
+}
+.site-wrap {
+    background-image: var(--site-hero-image);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.site-footer {
+    background: rgba(8, 24, 40, 0.55);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    color: #e4eaf0;
+}
+
+.site-footer ul li a,
+.site-footer .copyright {
+    color: #d5dfe9;
+}
+
+.site-footer ul li a:hover {
+    color: #fff;
+}
+.site-footer.candidate-footer {
+    padding: 4rem 0 2rem;
+}
+
+.candidate-footer .footer-brand {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.candidate-footer .footer-brand img {
+    display: block;
+    height: auto;
+}
+
+.candidate-footer .footer-description {
+    max-width: 280px;
+    margin-top: 12px;
+    color: #d5dfe9;
+}
+
+.candidate-footer h3 {
+    margin-bottom: 1rem;
+}
+
+.candidate-footer ul li {
+    margin-bottom: 0.4rem;
+}
+
+@media (max-width: 991.98px) {
+    .site-footer.candidate-footer {
+        padding: 3rem 0 1.5rem;
+    }
+}

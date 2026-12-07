@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T07:08:06.5998841Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\n  \"technical_skills\": [\n    {\n      \"text\": \"C#\",\n      \"evidence\": \"C#\"\n    },\n    {\n      \"text\": \"Unity\",\n      \"evidence\": \"Unity\"\n    },\n    {\n      \"text\": \"Git\",\n      \"evidence\": \"Git\"\n    }\n  ],\n  \"professional_roles\": [\n    {\n      \"text\": \"Game Developer\",\n      \"evidence\": \"Game Developer\"\n    }\n  ],\n  \"work_experience\": [\n    {\n      \"text\": \"Implemented character controllers, collision detection and gameplay mechanics using C# and Unity.\",\n      \"evidence\": \"Implemented character controllers, collision detection and gameplay mechanics using C# and Unity.\"\n    },\n    {\n      \"text\": \"Worked with object-oriented programming, game physics, animation and scene management.\",\n      \"evidence\": \"Worked with object-oriented programming, game physics, animation and scene management.\"\n    },\n    {\n      \"text\": \"Optimized game assets, fixed gameplay bugs and used Git for collaboration.\",\n      \"evidence\": \"Optimized game assets, fixed gameplay bugs and used Git for collaboration.\"\n    }\n  ],\n  \"education\": [\n    {\n      \"text\": \"Bachelor of Computer Science\",\n      \"evidence\": \"Bachelor of Computer Science\"\n    }\n  ],\n  \"certifications\": [],\n  \"projects\": [\n    {\n      \"text\": \"2D platformer: designed movement, collision, enemy behavior and level transitions.\",\n      \"evidence\": \"2D platformer: designed movement, collision, enemy behavior and level transitions.\"\n    }\n  ],\n  \"professional_summary\": [\n    {\n      \"text\": \"Game developer with two years of experience implementing gameplay mechanics in 2D and 3D games.\",\n      \"evidence\": \"Game developer with two years of experience implementing gameplay mechanics in 2D and 3D games.\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6651926600,
+    "load_duration": 2721475000,
+    "prompt_eval_count": 389,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 210811000,
+    "eval_count": 395,
+    "eval_duration": 3709319000
+}

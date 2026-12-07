@@ -1,0 +1,17 @@
+{
+    "model": "qwen3:1.7b",
+    "created_at": "2026-12-05T04:44:21.8457459Z",
+    "message": {
+        "role": "assistant",
+        "content": "{\"required_skills\": [\n    {\"text\": \"Có ít nhất 1 năm kinh nghiệm phát triển game\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm phát triển game.\"},\n    {\"text\": \"Sử dụng C#\", \"evidence\": \"Sử dụng C#\"},\n    {\"text\": \"Sử dụng Unity\", \"evidence\": \"Sử dụng Unity\"},\n    {\"text\": \"Sử dụng Git\", \"evidence\": \"Sử dụng Git\"},\n    {\"text\": \"Hiểu lập trình hướng đối tượng\", \"evidence\": \"Hiểu lập trình hướng đối tượng\"},\n    {\"text\": \"Hiểu vật lý trò chơi\", \"evidence\": \"Hiểu vật lý trò chơi\"},\n    {\"text\": \"Hiểu animation\", \"evidence\": \"Hiểu animation\"},\n    {\"text\": \"Hiểu vòng đời đối tượng\", \"evidence\": \"Hiểu vòng đời đối tượng\"},\n    {\"text\": \"Có sản phẩm game đã hoàn thành\", \"evidence\": \"Ưu tiên có sản phẩm game đã hoàn thành\"},\n    {\"text\": \"Phát triển trò chơi 2D và 3D\", \"evidence\": \"Phát triển trò chơi 2D và 3D\"},\n    {\"text\": \"Xây dựng gameplay\", \"evidence\": \"xây dựng gameplay\"},\n    {\"text\": \"Điều khiển nhân vật\", \"evidence\": \"điều khiển nhân vật\"}\n], \"professional_roles\": [\n    {\"text\": \"Lập trình viên Game\", \"evidence\": \"Lập trình viên Game\"}\n], \"experience_requirements\": [\n    {\"text\": \"Có ít nhất 1 năm kinh nghiệm phát triển game\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm phát triển game.\"},\n    {\"text\": \"Sử dụng C#\", \"evidence\": \"Sử dụng C#\"},\n    {\"text\": \"Sử dụng Unity\", \"evidence\": \"Sử dụng Unity\"},\n    {\"text\": \"Sử dụng Git\", \"evidence\": \"Sử dụng Git\"}\n], \"education_certifications\": [\n    {\"text\": \"Có ít nhất 1 năm kinh nghiệm phát triển game\", \"evidence\": \"Có ít nhất 1 năm kinh nghiệm phát triển game.\"},\n    {\"text\": \"Sử dụng C#\", \"evidence\": \"Sử dụng C#\"},\n    {\"text\": \"Sử dụng Unity\", \"evidence\": \"Sử dụng Unity\"},\n    {\"text\": \"Sử dụng Git\", \"evidence\": \"Sử dụng Git\"}\n], \"responsibilities\": [\n    {\"text\": \"Phát triển trò chơi 2D và 3D\", \"evidence\": \"Phát triển trò chơi 2D và 3D\"},\n    {\"text\": \"Xây dựng gameplay\", \"evidence\": \"xây dựng gameplay\"},\n    {\"text\": \"Điều khiển nhân vật\", \"evidence\": \"điều khiển nhân vật\"},\n    {\"text\": \"Xử lý va chạm\", \"evidence\": \"xử lý va chạm\"},\n    {\"text\": \"Tối ưu tài nguyên\", \"evidence\": \"Tối ưu tài nguyên\"},\n    {\"text\": \"Sửa lỗi cơ chế trò chơi\", \"evidence\": \"Sửa lỗi cơ chế trò chơi\"},\n    {\"text\": \"Phối hợp với nhóm thiết kế màn chơi\", \"evidence\": \"Phối hợp với nhóm thiết kế màn chơi\"}\n], \"other_requirements\": [\n    {\"text\": \"Có sản phẩm game đã hoàn thành\", \"evidence\": \"Ưu tiên có sản phẩm game đã hoàn thành\"}\n]}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9677276500,
+    "load_duration": 2095834100,
+    "prompt_eval_count": 569,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 234370000,
+    "eval_count": 769,
+    "eval_duration": 7337438000
+}

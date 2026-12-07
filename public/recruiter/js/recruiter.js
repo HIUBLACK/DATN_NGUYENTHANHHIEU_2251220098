@@ -366,7 +366,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
         renderNotifications();
     } else if (page === 'account') {
-        document.getElementById('reset-recruiter-demo').addEventListener('click', function () {
+        document.getElementById('reset-recruiter-demo')?.addEventListener('click', function () {
             confirmAction('Đặt lại tin, hồ sơ ứng tuyển và thông báo demo trong tab? Hồ sơ doanh nghiệp và ảnh đã lưu trong phiên được giữ nguyên.', function () {
                 state = structuredClone(seed);
                 persist('Đã đặt lại dữ liệu Recruiter demo của tab này.');

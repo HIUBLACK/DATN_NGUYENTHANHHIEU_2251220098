@@ -1,0 +1,57 @@
+{
+    "status": "validated_not_quality_verified",
+    "analysis": {
+        "schema_version": 1,
+        "extraction_version": "coverage-1",
+        "technical_skills": [
+            {
+                "text": "SQL",
+                "evidence": "SQL"
+            },
+            {
+                "text": "Python",
+                "evidence": "Python"
+            },
+            {
+                "text": "Excel",
+                "evidence": "Excel"
+            }
+        ],
+        "professional_roles": [
+            {
+                "text": "Business analyst",
+                "evidence": "Business analyst"
+            }
+        ],
+        "work_experience": [
+            {
+                "text": "Investigated why shoppers stopped buying",
+                "evidence": "Investigated why shoppers stopped buying"
+            },
+            {
+                "text": "Built weekly reports on repeat purchases",
+                "evidence": "Built weekly reports on repeat purchases"
+            }
+        ],
+        "education": [],
+        "certifications": [],
+        "projects": [
+            {
+                "text": "Investigated why shoppers stopped buying",
+                "evidence": "Investigated why shoppers stopped buying"
+            },
+            {
+                "text": "Built weekly reports on repeat purchases",
+                "evidence": "Built weekly reports on repeat purchases"
+            }
+        ],
+        "professional_summary": [
+            {
+                "text": "Business analyst",
+                "evidence": "Business analyst"
+            }
+        ],
+        "rejected_claim_count": 2
+    },
+    "seconds": 8.7035558
+}
